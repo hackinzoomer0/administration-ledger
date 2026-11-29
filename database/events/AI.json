@@ -2204,6 +2204,51 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The statement shows an oversight priority. A hearing, bill or agency decision would establish a change in policy or authority."
+    },
+    {
+      "id": "ai-2026-11-28-taiwan-local-vote",
+      "date": "2026-11-28",
+      "precision": "day",
+      "issues": [
+        "AI",
+        "TAR"
+      ],
+      "kind": "chron",
+      "actor": "Taiwan voters",
+      "text": "Taiwan’s governing party gains local offices while the opposition keeps Taipei",
+      "context": "Preliminary results reported by Central News Agency and Reuters show that the governing Democratic Progressive Party doubled its city and county leadership posts from five to ten, including a win in Taichung. The opposition Kuomintang retained Taipei. President Lai Ching-te hailed the election and Kuomintang chair Cheng Li-wun called for a review and preparations for the 2028 national contests. Reuters reported that Beijing reiterated its claim to Taiwan. The election commission’s results page returned no readable totals in this review.",
+      "source": "https://uk.marketscreener.com/news/china-says-reunification-cannot-be-stopped-after-taiwan-election-ce7851ded889fe2c",
+      "url": "https://uk.marketscreener.com/news/china-says-reunification-cannot-be-stopped-after-taiwan-election-ce7851ded889fe2c",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: The split result gives both parties local offices to organize from. The stronger national-policy signals will come from actual decisions on defense and industrial policy.",
+      "origin": "daily shared intake",
+      "added": "2026-11-29",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Taiwan’s vote does not establish a change in a tracked US faction’s authority."
+    },
+    {
+      "id": "ai-2026-11-28-taiwan-nuclear-referendum",
+      "date": "2026-11-28",
+      "precision": "day",
+      "issues": [
+        "AI"
+      ],
+      "kind": "chron",
+      "actor": "Taiwan voters",
+      "text": "Taiwan voters back ending the island’s nuclear power phaseout",
+      "context": "The Associated Press reported that voters backed ending the nuclear-free policy in a referendum alongside the local elections. Kuomintang chair Cheng Li-wun urged rapid restarts. President Lai Ching-te had already said nuclear power could be considered. The vote leaves reactor safety reviews, operating decisions and the timing of any new electricity supply open.",
+      "source": "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767",
+      "url": "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: The vote gives advocates of nuclear generation leverage in Taiwan’s electricity debate. Any benefit to advanced chipmakers depends on safe, authorized operation and power actually reaching the grid.",
+      "origin": "daily shared intake",
+      "added": "2026-11-29",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Taiwan’s vote does not establish a change in a tracked US faction’s authority."
     }
   ]
 }

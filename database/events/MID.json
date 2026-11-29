@@ -3345,12 +3345,12 @@
       "kind": "chron",
       "actor": "U.S. Air Force",
       "text": "News outlets report an intrusion into an Air Force cloud computing system",
-      "context": "Federal News Network cited a person familiar with the incident who corroborated parts of Reuters’ account. The Air Force declined to discuss the status of specific systems in a statement to CBS News. The scope of any exposed data, the cause and the response remain unclear.",
+      "context": "Federal News Network cited a person familiar with the incident who corroborated parts of Reuters’ report about an intrusion into the Air Force’s Cloud One computing system. The Air Force declined to discuss specific systems in a statement to CBS News. On November 28, the Associated Press cited an unnamed person who said Pentagon personnel had contained the threat and that classified and mission-critical systems were unaffected. What data were exposed and who supervised the response remain open.",
       "source": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/",
       "url": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/",
       "tier": "reported",
       "weight": 3,
-      "rationale": "My reading: The reports give lawmakers grounds to ask the Pentagon which systems were affected and who was responsible for the response. They establish no personal decision by Defense Secretary Pete Hegseth.",
+      "rationale": "My reading: The AP account narrows the likely immediate disruption. Congress can still ask the Pentagon what was exposed, when officials knew and who supervised the response. The reports establish no personal decision by Defense Secretary Pete Hegseth.",
       "origin": "daily shared intake",
       "added": "2026-11-28",
       "by": [],
@@ -3378,6 +3378,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The ruling concerns preliminary relief and supplies no evidence of a change in which officials direct advertising."
+    },
+    {
+      "id": "mid-2026-11-27-carr-says-nbc-will-stop-airing-israel-aid-ad",
+      "date": "2026-11-27",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "chron",
+      "actor": "Federal Communications Commission Chair Brendan Carr",
+      "text": "Brendan Carr says NBC will stop airing an ad opposing U.S. military aid to Israel",
+      "context": "Carr said Friday that NBC would stop airing the advertisement after it ran during a Saturday Night Live Thanksgiving special. Business Insider reported that NBCUniversal was reviewing its ad process after advocacy groups objected. The advertiser sought to mobilize viewers against a new military aid agreement. The material reviewed established no FCC order compelling NBC to act.",
+      "source": "https://www.upi.com/Top_News/US/2026/11/28/fcc-nmilitary-aid/8671795920588/",
+      "url": "https://www.upi.com/Top_News/US/2026/11/28/fcc-nmilitary-aid/8671795920588/",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: Carr publicized the broadcaster’s decision shortly after a court blocked an early FCC license review for ABC. Public pressure and the commission’s formal licensing powers are separate routes. The available reports leave the effect of Carr’s intervention on NBC’s decision open.",
+      "origin": "daily shared intake",
+      "added": "2026-11-29",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Carr’s statement does not establish a new order or a shift in the commission’s authority."
     }
   ]
 }

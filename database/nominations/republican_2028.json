@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "title": "2028 Republican nomination candidate wargame",
-  "as_of_date": "2026-11-28",
+  "as_of_date": "2026-11-29",
   "timezone": "America/Chicago",
   "scope": {
     "candidates": [
@@ -3447,6 +3447,14 @@
       "accessed_on": "2026-11-28",
       "publisher": "Axios",
       "description": "Thune’s statement on export oversight and separately attributed reporting about Republican reactions to Trump’s role in Huang’s return."
+    },
+    {
+      "id": "daily-20261129-cloud-ap",
+      "url": "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82",
+      "publication_date": "2026-11-28",
+      "accessed_on": "2026-11-29",
+      "publisher": "Associated Press",
+      "description": "An unnamed person familiar with the Air Force Cloud One breach told AP that the Pentagon contained it and that classified and mission-critical systems were unaffected."
     }
   ],
   "roster_authorization": {
@@ -35009,6 +35017,360 @@
               ],
               "event_ids": [
                 "ai-2026-11-28-thune-calls-for-chip-export-oversight"
+              ]
+            }
+          ],
+          "prediction_updates": []
+        }
+      },
+      {
+        "id": "2026-11-29-daily",
+        "date": "2026-11-29",
+        "run_id": "2026-11-29",
+        "type": "daily_review",
+        "summary": "The November 23 Republican nomination estimates carry forward. An Associated Press account narrows the apparent disruption from the Air Force breach. Its source was unnamed, and neither the scope of exposure nor how Republican voters assign responsibility is clear. The weekly review should test whether voters credit officials who explain how they would fix problems inside the administration or candidates who press for congressional scrutiny.",
+        "probabilities_pct": {
+          "jd_vance": 29.3,
+          "marco_rubio": 12.6,
+          "ron_desantis": 18.55,
+          "ted_cruz": 8.4,
+          "john_mcentee": 6.1,
+          "rand_paul": 10.6,
+          "brian_kemp": 11.5,
+          "thomas_massie": 2.95
+        },
+        "assessments": {
+          "jd_vance": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. Vance can make a case for fixing federal failures from inside the administration. The reported containment narrows the apparent disruption. How Republican voters assign responsibility remains open.",
+            "review_status": "partial",
+            "source_ids": [
+              "daily_vance_brand_20261107",
+              "weekly_vance_debate_poll",
+              "daily_20261116_vance",
+              "weekly-20261116-poll",
+              "weekly-20261116-reuters",
+              "daily-20261121-succ",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "daily-20261120-echelon",
+              "daily-20261124-qatar",
+              "daily-20261124-hassan",
+              "daily-20261124-vitol",
+              "daily-20261125-post",
+              "daily-20261125-nvstock",
+              "daily-20261125-nvreaction",
+              "daily-20261126-vance",
+              "daily-20261126-axios",
+              "daily-20261126-hearing",
+              "daily-20261126-interviews",
+              "daily-20261127-port",
+              "daily-20261127-portclip",
+              "daily-20261127-axios",
+              "daily-20261128-cloud",
+              "daily-20261128-thune-axios",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "irn-2026-11-04-vance-postelection-war-critique",
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "ven-2026-11-24-hassan-requests-vitol-records",
+              "irn-2026-11-24-vance-rubio-meet-qatar",
+              "suc-2026-11-25-post-examines-midterm-turnout",
+              "ai-2026-11-25-trump-disclosures-and-huang-reaction",
+              "ai-2026-11-25-vance-downplays-huang-pardon",
+              "suc-2026-11-25-portnoy-prefers-desantis",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-10-hegseth-judiciary-referral",
+              "ai-2026-11-28-thune-calls-for-chip-export-oversight"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "vance",
+                "direction": "both",
+                "mechanism": "The existing finance role, fundraiser and organization build a candidate channel; his public war postmortem gives the lane a distinct succession argument without proving voter conversion.",
+                "event_ids": [
+                  "suc-2025-03-58b7aa",
+                  "suc-2026-08-19-b59801",
+                  "suc-2025-12-18-766631",
+                  "irn-2026-11-04-vance-postelection-war-critique",
+                  "suc-2026-11-20-vance-and-rubio-join-trump-briefing"
+                ],
+                "source_ids": [
+                  "daily-20261121-succ"
+                ]
+              },
+              {
+                "faction_id": "tech-right",
+                "direction": "faction_to_nominee",
+                "mechanism": "Historical patronage supplies access, but continued support and policy agreement must be assessed separately.",
+                "event_ids": [
+                  "suc-2026-09-24-11ac54"
+                ],
+                "source_ids": []
+              },
+              {
+                "faction_id": "tech-right",
+                "direction": "both",
+                "mechanism": "Vance’s public defense gives Nvidia allies a prominent advocate. That puts his judgment under scrutiny among Republicans who favor tighter export enforcement.",
+                "source_ids": [
+                  "daily-20261126-vance",
+                  "daily-20261126-axios",
+                  "daily-20261126-hearing",
+                  "daily-20261126-interviews"
+                ],
+                "event_ids": [
+                  "ai-2026-11-25-vance-downplays-huang-pardon"
+                ]
+              }
+            ]
+          },
+          "marco_rubio": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. Rubio can cite the Pentagon’s reported containment when discussing executive competence. No reviewed source established a role for him in the Air Force response or a change in support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_2015_debate",
+              "griffin_rubio",
+              "causal_rubio_denial",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "daily-20261121-succ",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "daily-20261120-echelon",
+              "daily-20261124-qatar",
+              "daily-20261124-mofa",
+              "daily-20261127-port",
+              "daily-20261127-portclip",
+              "daily-20261127-axios",
+              "daily-20261128-cloud",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "irn-2026-11-24-vance-rubio-meet-qatar",
+              "suc-2026-11-25-portnoy-prefers-desantis",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-10-hegseth-judiciary-referral"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "hawks",
+                "direction": "both",
+                "mechanism": "State/NSC access and donor preference preserve a rival route; public war defense gives hawks an alternative to Vance but limits separation from administration costs.",
+                "event_ids": [
+                  "suc-2025-12-7eb8a2",
+                  "suc-2026-07-30e83e",
+                  "irn-2026-11-04-vance-postelection-war-critique",
+                  "suc-2026-11-20-vance-and-rubio-join-trump-briefing"
+                ],
+                "source_ids": [
+                  "daily-20261121-succ"
+                ]
+              }
+            ]
+          },
+          "ron_desantis": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence about whether favorable public attention will translate into organizers or committed donors.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_desantis_campaign",
+              "weekly_ap_entry_recovered",
+              "desantis_donors",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "weekly-20261123-desantis-book",
+              "daily-20261127-port",
+              "daily-20261127-portclip",
+              "daily-20261127-axios",
+              "daily-20261127-fl"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-25-portnoy-prefers-desantis",
+              "mid-2026-11-26-trump-approves-florida-flood-relief"
+            ],
+            "faction_links": []
+          },
+          "ted_cruz": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence about named campaign organizers or commitments from foreign-policy donors.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_2015_debate",
+              "cruz_donor_positioning",
+              "weekly_ap_entry_recovered",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "weekly-20261116-paul",
+              "daily-20261125-post"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-25-post-examines-midterm-turnout"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "hawks",
+                "direction": "both",
+                "mechanism": "Donor-facing positioning distinguishes him from Vance; the same hawkish networks also court Rubio, so factional preference is not an exclusive candidate coalition.",
+                "event_ids": [
+                  "suc-2025-12-47212e"
+                ],
+                "source_ids": [
+                  "cruz_donor_positioning"
+                ]
+              }
+            ]
+          },
+          "john_mcentee": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence that his past White House staffing role is producing a state campaign organization.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_mcentee_interview",
+              "project2025",
+              "mcentee_withdrawal",
+              "weekly_tencent_ld2",
+              "weekly-20261116-mcentee",
+              "weekly-20261116-reuters",
+              "weekly-20261123-mcentee-axios"
+            ],
+            "event_ids": [],
+            "faction_links": [
+              {
+                "faction_id": "maximalists",
+                "direction": "both",
+                "mechanism": "Historical personnel recruitment offers an executive-control capability relevant to this faction’s goals; that is a policy-channel analogy, not evidence that its current leaders support his nomination.",
+                "event_ids": [],
+                "source_ids": [
+                  "project2025"
+                ]
+              },
+              {
+                "faction_id": "vance",
+                "direction": "nominee_to_faction",
+                "mechanism": "His actual 2020 withdrawal directive work could contest an exclusive claim to demonstrated restraint; no current endorsement, alliance or bloc of primary votes follows.",
+                "event_ids": [],
+                "source_ids": [
+                  "mcentee_withdrawal"
+                ]
+              }
+            ]
+          },
+          "rand_paul": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. His earlier votes for congressional limits give him a record to cite if he seeks Pentagon disclosure. No new action by him on the breach was verified.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_paul_massie_support",
+              "weekly_2015_debate",
+              "paul_official_positions",
+              "paul_entry_cbs_2026",
+              "weekly-20261116-paul",
+              "weekly-20261116-reuters",
+              "daily-20261120-iran-senate-vote",
+              "daily-20261128-cloud",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "irn-2026-11-19-iran-senate-vote",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-10-hegseth-judiciary-referral"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "dissenters",
+                "direction": "both",
+                "mechanism": "Existing policy dissent and oversight channels support an analytical campaign argument; inclusion in the forecast does not establish an endorsement, new faction alignment or voter transfer.",
+                "source_ids": [
+                  "paul_official_positions",
+                  "paul_entry_cbs_2026",
+                  "paul_protect_freedom",
+                  "daily-20261120-iran-senate-vote"
+                ],
+                "event_ids": [
+                  "irn-2026-11-19-iran-senate-vote"
+                ]
+              }
+            ]
+          },
+          "brian_kemp": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence that his state-level relationships are becoming a national primary organization.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_kemp_debate",
+              "kemp_2026_ajc",
+              "kemp_2026_tax_relief",
+              "weekly-20261116-kemp",
+              "weekly-20261116-poll",
+              "weekly-20261116-reuters"
+            ],
+            "event_ids": [],
+            "faction_links": []
+          },
+          "thomas_massie": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. His earlier vote against sending the Hegseth resolution to committee gives him a record of seeking an immediate decision. The intake verified no fresh floor action on his disclosure petition.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_paul_massie_support",
+              "massie_2026_war_powers",
+              "massie_2026_hegseth",
+              "massie_entry_2026",
+              "weekly-20261116-massie",
+              "weekly-20261116-reuters",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "massie_2026_funding",
+              "daily-20261125-house",
+              "daily-20261128-cloud",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "mid-2026-11-10-hegseth-judiciary-referral",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "mid-2026-11-25-ap-calls-broderick-race",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "dissenters",
+                "direction": "both",
+                "mechanism": "Existing policy dissent and oversight channels support an analytical campaign argument; inclusion in the forecast does not establish an endorsement, new faction alignment or voter transfer.",
+                "source_ids": [
+                  "massie_entry_2026",
+                  "massie_2026_war_powers",
+                  "massie_2026_hegseth",
+                  "massie_2026_funding"
+                ],
+                "event_ids": []
+              }
+            ]
+          }
+        },
+        "gaps": [
+          "Limited checks of donor activity, state organizing and primary voter reaction.",
+          "The November 23 estimates may be stale if voters or organizers change their response to the midterm losses or the administration’s handling of federal failures."
+        ],
+        "wargame_ref": "2026-11-23-weekly",
+        "monitoring": {
+          "summary": "The November 23 Republican nomination estimates carry forward. An Associated Press account narrows the apparent disruption from the Air Force breach. Its source was unnamed, and neither the scope of exposure nor how Republican voters assign responsibility is clear. The weekly review should test whether voters credit officials who explain how they would fix problems inside the administration or candidates who press for congressional scrutiny.",
+          "developments": [
+            {
+              "finding": "An Associated Press source said the Pentagon contained the Air Force Cloud One intrusion and that classified and mission-critical systems were unaffected.",
+              "implication": "Vance and Rubio can argue that the administration can fix problems internally. Rand Paul and Massie can point to their prior congressional checks and ask for records. Voter response remains open.",
+              "weekly_question": "Would a Pentagon account of containment persuade Republican voters, or would their confidence depend on Congress verifying the response? Check what candidates say and whether voters, donors or organizers act on it.",
+              "source_ids": [
+                "daily-20261129-cloud-ap"
+              ],
+              "event_ids": [
+                "mid-2026-11-27-air-force-cloud-one-breach-reported",
+                "mid-2026-11-10-hegseth-judiciary-referral"
               ]
             }
           ],

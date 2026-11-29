@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "research_as_of": "2026-11-28",
-  "last_substantive_change": "2026-11-28",
+  "research_as_of": "2026-11-29",
+  "last_substantive_change": "2026-11-29",
   "review": {
-    "date": "2026-11-28",
-    "run_id": "2026-11-28",
+    "date": "2026-11-29",
+    "run_id": "2026-11-29",
     "type": "daily_review",
-    "scope": "Focused November 27–28 intake. Checked major news, court filings, congressional schedules, official Alaska results, Iowa sampling, reported federal service failures, and selected developments in Iran, Ukraine and Venezuela. Coverage of individual case dockets, private reactions, Taiwan’s full results, candidate donors and state-level organizing was limited."
+    "scope": "Focused November 28–29 review of US military, congressional, regulatory and court developments, Taiwan’s elections, and selected international decisions. Separate court dockets, private reactions, voter opinion and candidate organizing received limited coverage."
   },
   "administration": {
-    "headline": "The U.S. enforces its Iran blockade as a new lawsuit challenges immigration subpoenas",
-    "summary": "President Donald Trump is continuing major parts of his agenda after Republicans lost control of Congress. U.S. Central Command says it disabled a commercial ship to enforce the Iran blockade, while Trump’s terms for ending the war remain open. In Washington, the ACLU is asking a federal judge to halt subpoenas that plaintiffs say seek to identify anonymous ICE critics. A separate judge denied Democrats a longer preliminary ban on taxpayer-funded ads promoting Trump. Incoming congressional leaders can use hearings to press the administration on the reported Air Force cloud intrusion and the Army’s warnings before the Iowa explosives disposal. The EPA’s first lab results found no rise in lead in the untreated water sources it tested. Those sources were outside the plume from the Army’s detonation. Trump’s demand to investigate economic statistics gives him an explanation for Republican losses. The Commerce Department’s formal response remains unverified. Senate Republican leader John Thune also called for bipartisan oversight of advanced chip exports to China after Nvidia brought back Jensen Huang. That gives Republicans a specific way to challenge the administration on technology policy.",
+    "headline": "The Pentagon faces questions about an Air Force breach as regulators close United Fidelity Bank",
+    "summary": "An unnamed Associated Press source said the Pentagon contained an intrusion into an Air Force cloud system and that classified and mission-critical systems were unaffected. Congress still has reason to ask what data the intruders reached and who supervised the response. In a separate action, federal banking regulators closed United Fidelity and arranged for First Citizens to take over substantially all deposits. On Iran, the reported Gulf of Oman operation remains evidence that President Trump is enforcing the blockade as negotiations continue. At home, courts are weighing specific limits on the administration, including a request to halt subpoenas that plaintiffs say target anonymous immigration enforcement critics. In Taiwan, voters backed ending a nuclear phaseout, while the governing party gained local offices and the opposition retained Taipei. Any new power supply for its chip industry depends on subsequent decisions to restart reactors. Federal Communications Commission chair Brendan Carr separately said NBC would stop showing an ad opposing U.S. military aid to Israel after advocacy groups objected. The available evidence leaves the role of federal pressure open.",
     "contests": [
       {
         "id": "white-house-access",
@@ -196,8 +196,8 @@
         "issue_id": "MID",
         "title": "House sends the bid to impeach Defense Secretary Pete Hegseth to committee",
         "status": "contested",
-        "summary": "The House referred articles against Defense Secretary Pete Hegseth to Judiciary. Reporting on restrictions concerning Canada and negotiations over Iran spending gives lawmakers additional subjects for oversight.",
-        "assessment": "The incoming Democratic House majority can schedule oversight and can afford to lose some members’ votes. Reports of an intrusion into the Air Force’s Cloud One computing system give lawmakers a new reason to ask the Pentagon what it knew and when it acted. The initial Iowa water tests narrow safety questions at the sampled sources, while lawmakers’ criticism keeps attention on the Army’s warnings. Neither development establishes a new vote commitment or a personal decision by Hegseth.",
+        "summary": "The House sent the bid to impeach Defense Secretary Pete Hegseth to the Judiciary Committee. The committee can seek Pentagon records. A new report suggests the Air Force cloud breach had limited operational effects, with the scope of exposure still open.",
+        "assessment": "The incoming Democratic House majority can schedule hearings and seek records about the Air Force intrusion and the Army’s Iowa warnings. An unnamed Associated Press source said the Pentagon contained the breach and that classified and mission-critical systems were unaffected. Lawmakers can still ask who knew about the breach and when they responded. The House referral remains the last verified action on the resolution involving Defense Secretary Pete Hegseth.",
         "authority": "The Judiciary Committee controls what happens next to this resolution. The House can adopt articles of impeachment. The Senate would decide conviction in a separate proceeding.",
         "leverage": "Trump publicly backs Hegseth. Massie can point voters who want Congress to check the president’s war powers to a recorded vote.",
         "change": "The Clerk’s recorded referral stands. No later adoption or trial coalition was verified.",
@@ -232,14 +232,14 @@
           "dissenters",
           "party"
         ],
-        "reviewed_at": "2026-11-28"
+        "reviewed_at": "2026-11-29"
       }
     ]
   },
   "nomination": {
     "headline": "Vance leads, but rivals could win Republicans unhappy with Trump’s record.",
     "summary": "The November 23 forecast carries forward. Barstool Sports founder Dave Portnoy publicly favored Florida Governor Ron DeSantis over Vice President JD Vance and Secretary of State Marco Rubio. His remarks show how one media figure weighs ties to Trump. Whether voters, donors and organizers make the same comparison remains open.",
-    "snapshot_id": "2026-11-28-daily",
+    "snapshot_id": "2026-11-29-daily",
     "candidates": [
       {
         "candidate_id": "jd_vance",

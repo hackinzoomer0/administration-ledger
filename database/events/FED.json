@@ -1438,6 +1438,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The demand does not establish a formal inquiry or a change in statistical authority."
+    },
+    {
+      "id": "fed-2026-11-27-regulators-close-united-fidelity",
+      "date": "2026-11-27",
+      "precision": "day",
+      "issues": [
+        "FED"
+      ],
+      "kind": "chron",
+      "actor": "Office of the Comptroller of the Currency",
+      "text": "Federal regulators close United Fidelity Bank and transfer most deposits to First Citizens",
+      "context": "The Office of the Comptroller of the Currency closed the Indiana bank on November 27 and appointed the Federal Deposit Insurance Corporation as receiver. The FDIC arranged for First Citizens to assume substantially all deposits and purchase substantially all assets. The FDIC reported approximately $5.9 billion in assets at the end of September.",
+      "source": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+      "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The transfer gives most depositors a successor bank. The closure supports a finding about this institution. It supplies little evidence by itself about other banks or decisions by the Federal Reserve.",
+      "origin": "daily shared intake",
+      "added": "2026-11-29",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The bank-specific receivership does not establish a shift in control over monetary policy."
     }
   ]
 }

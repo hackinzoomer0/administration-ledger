@@ -1,0 +1,1853 @@
+{
+  "date": "2026-11-29",
+  "type": "daily_review",
+  "added": "2026-11-29",
+  "scope": "Focused November 28–29 review of US military, congressional, regulatory and court developments, Taiwan’s elections, and selected international decisions. Separate court dockets, private reactions, voter opinion and candidate organizing received limited coverage.",
+  "summary": "New evidence narrows the likely operational disruption from the Air Force breach. Federal regulators closed United Fidelity and arranged for First Citizens to take over substantially all deposits. Taiwan’s governing party gained local offices and voters backed ending the nuclear phaseout. Brendan Carr said NBC would stop airing an ad opposing US military aid to Israel. Open items include Iowa water and blast warning records, Spain election results, OPEC+ production decision, Sweden Centre Party coalition decision, RAF Lakenheath drone attribution, Kuwait drone strike attribution, Duterte trial opening, FinCEN service restoration, Formal Commerce GDP inquiry, and Massie floor vote and Drew Lynch records. Separate district court dockets and a new Venezuela assembly disposition were not verified.",
+  "coverage": {
+    "sourcesRead": [
+      "https://tmneeste.producer.immergo.tv/story/370532142/ap-news-summary-at-210-am-est-1",
+      "https://www.devdiscourse.com/article/international/4013526-reuters-news-schedule-1000-pm-gmt600-am-sgt",
+      "https://www.cbsnews.com/chicago/news/federal-regulators-shut-down-united-fidelity/?intcid=CNR-02-0623",
+      "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+      "https://apnews.com/article/a01d066d778855d919761cc77e1b0b00",
+      "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82",
+      "https://focustaiwan.tw/politics/202611290002",
+      "https://uk.marketscreener.com/news/china-says-reunification-cannot-be-stopped-after-taiwan-election-ce7851ded889fe2c",
+      "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767",
+      "https://apnews.com/article/5a6f4ba4bfe9fe792a948db90cd299fb",
+      "https://www.epa.gov/newsreleases/epa-provides-update-sampling-following-yesterdays-controlled-detonation-iowa-army",
+      "https://www.forth.news/lists/centcom/ChTo4Yr2S93hKA8KWAFHp",
+      "https://apnews.com/article/d441ffe5114eb065d18a2a90a4b3a19c",
+      "https://www.ine.es/dyngs/Prensa/en/EG2026.htm",
+      "https://www.opec.org/pr-detail/605-7-june-2026.html",
+      "https://www.upi.com/Top_News/US/2026/11/28/fcc-nmilitary-aid/8671795920588/",
+      "https://www.aol.com/articles/no-more-israel-ad-aired-171935000.html",
+      "https://www.itv.com/news/anglia/2026-11-28/us-forces-repelled-suspected-iranian-drone-attack-at-raf-base",
+      "https://www.investing.com/news/world-news/us-air-force-responds-to-suspected-drone-activity-over-raf-lakenheath-base-in-uk-5026457",
+      "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+      "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea",
+      "https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november",
+      "https://apnews.com/article/86803ee7840063326621e63be5ef78bf",
+      "https://clerk.house.gov/Votes",
+      "https://clerk.house.gov/DischargePetition/2026083127?Page=3",
+      "https://oversightdemocrats.house.gov/news",
+      "https://www.govinfo.gov/content/pkg/CREC-2026-11-10/pdf/CREC-2026-11-10-dailydigest.pdf",
+      "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-11-11/pdf/CCAL-119scal-2026-11-11-pt0.pdf",
+      "https://www.supremecourt.gov/opinions/slipopinion/26",
+      "https://www.whitehouse.gov/briefings-statements/",
+      "https://www.whitehouse.gov/presidential-actions/",
+      "https://www.justice.gov/news",
+      "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november",
+      "https://home.treasury.gov/news/press-releases",
+      "https://www.fincen.gov/news/",
+      "https://www.oig.doc.gov/",
+      "https://time.com/article/2026/11/27/trump-thanksgiving-truth-social-economic-data-growth-estimate-revision-election/"
+    ],
+    "queries": [
+      "November 29 2026 Commerce GDP inquiry Massie Epstein floor vote Drew Lynch November EPA Cloud One Republican reactions",
+      "November 29 2026 Hegseth Cloud One response hearing Senate impeachment House Judiciary",
+      "November 29 2026 FCC confirms NBC will pull ad criticizing US aid to Israel The Hill official Carr November 28",
+      "November 29 2026 Taiwan election private blame Cheng resignation Lai Taichung Reuters Taiwan local",
+      "November 29 2026 EPA Iowa blast new samples Air Force Cloud One Pentagon Hegseth official response Congress FinCEN BOI outage",
+      "November 29 2026 OPEC plus meeting outcome Reuters Spain election vote Taiwan CEC November 29 latest",
+      "November 29 2026 November 28 Venezuela Rodriguez assembly repeal law opposition latest Machado Reuters AP",
+      "OPEC 42 ministerial meeting result output production November 29 2026 Reuters official",
+      "November 29 2026 Sweden Centre Party Kristersson coalition decision Centerpartiet extrastämma",
+      "November 29 2026 Trump White House midterm Stephen Miller Vance Rubio election blame decision statement Reuters CBS"
+    ],
+    "lookbackDays": 1,
+    "perIssue": {
+      "AI": "reviewed",
+      "EPS": "limited check",
+      "FED": "reviewed",
+      "IMM": "limited check",
+      "IRN": "limited check",
+      "MID": "reviewed",
+      "RUS": "limited check",
+      "SUC": "limited check",
+      "TAR": "limited check",
+      "VEN": "limited check"
+    },
+    "blocked": [
+      "https://info.cec.gov.tw/vote2026/"
+    ],
+    "gaps": [
+      "Individual court dockets, private leadership and voter reaction, donor and state organizing, and new Venezuela assembly action received limited coverage.",
+      "Official Taiwan certification remained inaccessible.",
+      "Iowa water and blast warning records",
+      "Spain election results",
+      "OPEC+ production decision",
+      "Sweden Centre Party coalition decision",
+      "RAF Lakenheath drone attribution",
+      "Kuwait drone strike attribution",
+      "Duterte trial opening",
+      "FinCEN service restoration",
+      "Formal Commerce GDP inquiry",
+      "Massie floor vote and Drew Lynch records"
+    ],
+    "deviations": [
+      "Focused shared intake and lightweight nomination monitoring."
+    ],
+    "propagation": [
+      "Shared evidence for the administration, nomination and personnel assessments."
+    ],
+    "outcome_watch": [
+      {
+        "outcome": "Gulf of Oman blockade enforcement",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "The Friday release concerns the November 26 operation already recorded.",
+        "source_receipt_ids": [
+          "ba80d2e54e4d9dd3592fa8ad",
+          "2c42ce47099a8d5d85a04cfd"
+        ]
+      },
+      {
+        "outcome": "United Fidelity Bank receivership",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "OCC closure and FDIC transfer documented. Customer access still needs implementation checks.",
+        "source_receipt_ids": [
+          "ee575046f87da704235bbe11",
+          "af38a7eb69c9c6225045826d",
+          "d2716a513a0fb262f93de7db"
+        ]
+      },
+      {
+        "outcome": "Iowa water and blast warning records",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "Early sampling and criticism are documented. Warning dispatch and results in the plume remain open. Check EPA and local records.",
+        "source_receipt_ids": [
+          "b7a3a6b932b1b8541ac2660c",
+          "9eff1c2c123dda1a2df2294c",
+          "5142bde542eb20caf6cf103f",
+          "396a5f45ca87e9e369a309e2"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "World Liberty token drop",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Reuters and the Washington Post reported a sharp price drop. Cause, government action and effects on political support remain unclear.",
+        "source_receipt_ids": [
+          "b7a3a6b932b1b8541ac2660c",
+          "1e0441c56424f8e1294b556f"
+        ]
+      },
+      {
+        "outcome": "Taiwan local election results and party reactions",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "CNA and Reuters reported the broad results and public reactions. Official certification and private blame received limited coverage.",
+        "source_receipt_ids": [
+          "c37d72276c704b1cdd5fd351",
+          "51248a683eefea4066be0b08",
+          "2feffae87bf64aa6b1230de3",
+          "6d3c96e545a76dff69de94e4"
+        ]
+      },
+      {
+        "outcome": "Taiwan nuclear power referendum",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "AP reported the referendum result and KMT response. Reactor approvals and power delivery are still open.",
+        "source_receipt_ids": [
+          "6640cf5a40bd07b93387ebcb",
+          "2feffae87bf64aa6b1230de3"
+        ]
+      },
+      {
+        "outcome": "Report of Air Force cloud breach containment",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Added AP’s attributed account to the existing episode. Scope, responsibility and an official report remain open.",
+        "source_receipt_ids": [
+          "b99d72d941f0b06008acb97e",
+          "4fb3058682f7dd4bd75f6947",
+          "396a5f45ca87e9e369a309e2"
+        ]
+      },
+      {
+        "outcome": "Spain election results",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "Voting verified. Check the official count for seats and subsequent coalition negotiations.",
+        "source_receipt_ids": [
+          "5c09cf14651aa26dc162333a",
+          "eb9bbbe721c7d6849388a6db",
+          "adf8930add1a51f011aeec06",
+          "3f74616f67d4e4d8abb1c763"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "OPEC+ production decision",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "The official calendar confirms the meeting. Check the communiqué for allocations and dates.",
+        "source_receipt_ids": [
+          "fa9dc3516aef9a2fc162176a",
+          "adf8930add1a51f011aeec06",
+          "f53907f1c26577ecd7957555"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Sweden Centre Party coalition decision",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "The Centre Party leadership recommended supporting Ulf Kristersson. A party council decision remains open and parliament scheduled its vote for November 30. Check the party’s statement and the parliamentary result.",
+        "source_receipt_ids": [
+          "b7a3a6b932b1b8541ac2660c",
+          "2b10bc14707c695d81e6cd1a",
+          "ee431939b435db377b05f2cc",
+          "b1e753f34dfbbeb18c5100c4",
+          "1ab551362fa00116782c130a"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Carr’s statement on NBC’s Israel aid advertisement",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Carr publicized an airtime decision. Separate reporting traced advocacy complaints and NBC’s review. No formal order was established.",
+        "source_receipt_ids": [
+          "43a1046ef1860b97dbe4de8f",
+          "49f37c97ccdea02c46371f18",
+          "3eb07e479d89c0726ce9482e"
+        ]
+      },
+      {
+        "outcome": "RAF Lakenheath drone attribution",
+        "status": "unreviewed",
+        "date": "2026-11-29",
+        "finding": "Read the November 13 response and later reporting. The timing is established, but Iranian responsibility remains unverified. Check UK and US official statements.",
+        "source_receipt_ids": [
+          "e196690402183d6c56a750d0",
+          "8b31135bc51d1cf44ecf0c74"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Kuwait drone strike attribution",
+        "status": "unreviewed",
+        "date": "2026-11-29",
+        "finding": "Kuwait attributed drones to Iran, while Iran denied responsibility for the fatalities. Check Italian and Kuwaiti investigative findings.",
+        "source_receipt_ids": [
+          "e2e5522e44fdbb554276c042"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Russian and Ukrainian strikes continue",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Local officials reported fresh casualties. The report supplies no change in US support or agreement on the Black Sea proposal.",
+        "source_receipt_ids": [
+          "b61e063836e058872920f55a"
+        ]
+      },
+      {
+        "outcome": "Duterte trial opening",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "The ICC schedules opening for November 30. Check whether trial opens and whether related US policy changes.",
+        "source_receipt_ids": [
+          "f01d7bf3fbc3b2c32e35f28d",
+          "814b7bb19910ec92c292e6aa"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "FinCEN service restoration",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "FinCEN and Treasury indexes did not establish restored service. Check agency service notices and filing relief.",
+        "source_receipt_ids": [
+          "a7cf88df1a549d302fc0136b",
+          "9e405ca375214ace3b145906",
+          "396a5f45ca87e9e369a309e2"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Formal Commerce GDP inquiry",
+        "status": "unreviewed",
+        "date": "2026-11-29",
+        "finding": "Inspector general page and independent reporting did not establish a formal inquiry. Check Commerce and congressional notices.",
+        "source_receipt_ids": [
+          "45fead2effd4accab514a8b3",
+          "4326873e2384e188b970b54f",
+          "debd64bed31915973be52384"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Massie floor vote and Drew Lynch records",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "The available public registers showed the mechanisms. Check the House calendar when Congress returns and committee releases for a vote or production.",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "fc4071d9757c891f815acc21",
+          "b71a7c9a739c4e10cfecb41b",
+          "debd64bed31915973be52384"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "House and Senate control and Hegseth referral",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Carried the November 28 control assessment. Congressional records confirm the November 10 referral and this check found no subsequent adoption or Senate trial.",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "412de04e2eda771f5ee25bd9",
+          "f508ae96e23648accaa50662"
+        ]
+      },
+      {
+        "outcome": "Supreme Court and executive orders",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Refreshed the Court and White House indexes. Individual district dockets were outside the index check.",
+        "source_receipt_ids": [
+          "1d4d232a46a1bfb35ab5673d",
+          "8f9cb24a508fef8ef361a0ad",
+          "8c11a8f53692849358a3d9f9"
+        ]
+      },
+      {
+        "outcome": "Venezuela opposition access and US military policy",
+        "status": "unreviewed",
+        "date": "2026-11-29",
+        "finding": "The November 28 repeal proposal remains the latest verified basis. A new assembly disposition or US order was not established in the focused check.",
+        "source_receipt_ids": [
+          "8f9cb24a508fef8ef361a0ad",
+          "8c11a8f53692849358a3d9f9",
+          "ddd24a7a1a662892c044b85e",
+          "232d575142926c4e39e91659"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Advanced chip export oversight and industrial tariffs",
+        "status": "pending",
+        "date": "2026-11-29",
+        "finding": "Thune’s November 28 position carries forward. Official indexes did not establish a final industrial tariff schedule or a new export oversight action.",
+        "source_receipt_ids": [
+          "255d42a1c2513c0d2a47b366",
+          "8c11a8f53692849358a3d9f9"
+        ],
+        "next_check": "2026-11-30"
+      },
+      {
+        "outcome": "Pakistan says it will send troops to defend Saudi Arabia",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "Reviewed reports on the deployment announcement and send-off. This strengthens Saudi Arabia’s options under a regional pact. The available accounts left the troops’ eventual duties and any new U.S. commitment open.",
+        "source_receipt_ids": [
+          "0f5cf4a6dc56f2abedb1e4c0",
+          "4eb7d237e62584527fd92136"
+        ]
+      },
+      {
+        "outcome": "Vance and Rubio’s positions after the Republican midterm losses",
+        "status": "reviewed",
+        "date": "2026-11-29",
+        "finding": "The Atlantic compared Vance’s public argument about the cost of the Iran war with Rubio’s defense of the administration’s approach. The review found no fresh assignment, endorsement or evidence of how primary voters reacted.",
+        "source_receipt_ids": [
+          "93900a20fe721601f97aab5d",
+          "54d64bdbac0be02da7b9d098"
+        ]
+      }
+    ],
+    "major_news": {
+      "opening": {
+        "source_receipt_ids": [
+          "ba80d2e54e4d9dd3592fa8ad",
+          "b7a3a6b932b1b8541ac2660c"
+        ],
+        "story_ids": [
+          "iran",
+          "bank",
+          "iowa",
+          "crypto",
+          "taiwan",
+          "sweden",
+          "spain"
+        ]
+      },
+      "closing": {
+        "source_receipt_ids": [
+          "ba80d2e54e4d9dd3592fa8ad",
+          "b7a3a6b932b1b8541ac2660c",
+          "d2716a513a0fb262f93de7db",
+          "43a1046ef1860b97dbe4de8f",
+          "b99d72d941f0b06008acb97e",
+          "6640cf5a40bd07b93387ebcb",
+          "b61e063836e058872920f55a"
+        ],
+        "story_ids": [
+          "iran",
+          "bank",
+          "iowa",
+          "crypto",
+          "taiwan",
+          "nuclear",
+          "cloud",
+          "spain",
+          "opec",
+          "sweden",
+          "fcc",
+          "uk",
+          "kuwait",
+          "ukraine",
+          "duterte",
+          "fincen",
+          "gdp",
+          "eps",
+          "pakistan",
+          "succession"
+        ]
+      },
+      "stories": {
+        "iran": {
+          "headline": "Gulf of Oman blockade enforcement",
+          "status": "already_covered",
+          "reason": "The Friday release concerns the November 26 operation already recorded.",
+          "source_receipt_ids": [
+            "ba80d2e54e4d9dd3592fa8ad",
+            "2c42ce47099a8d5d85a04cfd"
+          ],
+          "prior_reference": "2026-11-28 daily review and irn-2026-11-27-us-says-it-disabled-pacific-archer"
+        },
+        "bank": {
+          "headline": "United Fidelity Bank receivership",
+          "status": "reflected",
+          "reason": "OCC closure and FDIC transfer documented. Customer access still needs implementation checks.",
+          "source_receipt_ids": [
+            "ee575046f87da704235bbe11",
+            "af38a7eb69c9c6225045826d",
+            "d2716a513a0fb262f93de7db"
+          ]
+        },
+        "iowa": {
+          "headline": "Iowa water and blast warning records",
+          "status": "pending",
+          "reason": "Early sampling and criticism are documented. Warning dispatch and results in the plume remain open. Check EPA and local records.",
+          "source_receipt_ids": [
+            "b7a3a6b932b1b8541ac2660c",
+            "9eff1c2c123dda1a2df2294c",
+            "5142bde542eb20caf6cf103f",
+            "396a5f45ca87e9e369a309e2"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "crypto": {
+          "headline": "World Liberty token drop",
+          "status": "held",
+          "reason": "Reuters and the Washington Post reported a sharp price drop. Cause, government action and effects on political support remain unclear.",
+          "source_receipt_ids": [
+            "b7a3a6b932b1b8541ac2660c",
+            "1e0441c56424f8e1294b556f"
+          ]
+        },
+        "taiwan": {
+          "headline": "Taiwan local election results and party reactions",
+          "status": "reflected",
+          "reason": "CNA and Reuters reported the broad results and public reactions. Official certification and private blame received limited coverage.",
+          "source_receipt_ids": [
+            "c37d72276c704b1cdd5fd351",
+            "51248a683eefea4066be0b08",
+            "2feffae87bf64aa6b1230de3",
+            "6d3c96e545a76dff69de94e4"
+          ]
+        },
+        "nuclear": {
+          "headline": "Taiwan nuclear power referendum",
+          "status": "reflected",
+          "reason": "AP reported the referendum result and KMT response. Reactor approvals and power delivery are still open.",
+          "source_receipt_ids": [
+            "6640cf5a40bd07b93387ebcb",
+            "2feffae87bf64aa6b1230de3"
+          ]
+        },
+        "cloud": {
+          "headline": "Report of Air Force cloud breach containment",
+          "status": "reflected",
+          "reason": "Added AP’s attributed account to the existing episode. Scope, responsibility and an official report remain open.",
+          "source_receipt_ids": [
+            "b99d72d941f0b06008acb97e",
+            "4fb3058682f7dd4bd75f6947",
+            "396a5f45ca87e9e369a309e2"
+          ]
+        },
+        "spain": {
+          "headline": "Spain election results",
+          "status": "pending",
+          "reason": "Voting verified. Check the official count for seats and subsequent coalition negotiations.",
+          "source_receipt_ids": [
+            "5c09cf14651aa26dc162333a",
+            "eb9bbbe721c7d6849388a6db",
+            "adf8930add1a51f011aeec06",
+            "3f74616f67d4e4d8abb1c763"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "opec": {
+          "headline": "OPEC+ production decision",
+          "status": "pending",
+          "reason": "The official calendar confirms the meeting. Check the communiqué for allocations and dates.",
+          "source_receipt_ids": [
+            "fa9dc3516aef9a2fc162176a",
+            "adf8930add1a51f011aeec06",
+            "f53907f1c26577ecd7957555"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "sweden": {
+          "headline": "Sweden Centre Party coalition decision",
+          "status": "pending",
+          "reason": "The Centre Party leadership recommended supporting Ulf Kristersson. A party council decision remains open and parliament scheduled its vote for November 30. Check the party’s statement and the parliamentary result.",
+          "source_receipt_ids": [
+            "b7a3a6b932b1b8541ac2660c",
+            "2b10bc14707c695d81e6cd1a",
+            "ee431939b435db377b05f2cc",
+            "b1e753f34dfbbeb18c5100c4",
+            "1ab551362fa00116782c130a"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "fcc": {
+          "headline": "Carr’s statement on NBC’s Israel aid advertisement",
+          "status": "reflected",
+          "reason": "Carr publicized an airtime decision. Separate reporting traced advocacy complaints and NBC’s review. No formal order was established.",
+          "source_receipt_ids": [
+            "43a1046ef1860b97dbe4de8f",
+            "49f37c97ccdea02c46371f18",
+            "3eb07e479d89c0726ce9482e"
+          ]
+        },
+        "uk": {
+          "headline": "RAF Lakenheath drone attribution",
+          "status": "unverified",
+          "reason": "Read the November 13 response and later reporting. The timing is established, but Iranian responsibility remains unverified. Check UK and US official statements.",
+          "source_receipt_ids": [
+            "e196690402183d6c56a750d0",
+            "8b31135bc51d1cf44ecf0c74"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "kuwait": {
+          "headline": "Kuwait drone strike attribution",
+          "status": "unverified",
+          "reason": "Kuwait attributed drones to Iran, while Iran denied responsibility for the fatalities. Check Italian and Kuwaiti investigative findings.",
+          "source_receipt_ids": [
+            "e2e5522e44fdbb554276c042"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "ukraine": {
+          "headline": "Russian and Ukrainian strikes continue",
+          "status": "held",
+          "reason": "Local officials reported fresh casualties. The report supplies no change in US support or agreement on the Black Sea proposal.",
+          "source_receipt_ids": [
+            "b61e063836e058872920f55a"
+          ]
+        },
+        "duterte": {
+          "headline": "Duterte trial opening",
+          "status": "pending",
+          "reason": "The ICC schedules opening for November 30. Check whether trial opens and whether related US policy changes.",
+          "source_receipt_ids": [
+            "f01d7bf3fbc3b2c32e35f28d",
+            "814b7bb19910ec92c292e6aa"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "fincen": {
+          "headline": "FinCEN service restoration",
+          "status": "pending",
+          "reason": "FinCEN and Treasury indexes did not establish restored service. Check agency service notices and filing relief.",
+          "source_receipt_ids": [
+            "a7cf88df1a549d302fc0136b",
+            "9e405ca375214ace3b145906",
+            "396a5f45ca87e9e369a309e2"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "gdp": {
+          "headline": "Formal Commerce GDP inquiry",
+          "status": "unverified",
+          "reason": "Inspector general page and independent reporting did not establish a formal inquiry. Check Commerce and congressional notices.",
+          "source_receipt_ids": [
+            "45fead2effd4accab514a8b3",
+            "4326873e2384e188b970b54f",
+            "debd64bed31915973be52384"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "eps": {
+          "headline": "Massie floor vote and Drew Lynch records",
+          "status": "pending",
+          "reason": "The available public registers showed the mechanisms. Check the House calendar when Congress returns and committee releases for a vote or production.",
+          "source_receipt_ids": [
+            "724c6ce8cf804d694b3be475",
+            "fc4071d9757c891f815acc21",
+            "b71a7c9a739c4e10cfecb41b",
+            "debd64bed31915973be52384"
+          ],
+          "next_check": "2026-11-30"
+        },
+        "pakistan": {
+          "headline": "Pakistan says it will send troops to defend Saudi Arabia",
+          "status": "held",
+          "reason": "Reviewed reports on the deployment announcement and send-off. This strengthens Saudi Arabia’s options under a regional pact. The available accounts left the troops’ eventual duties and any new U.S. commitment open.",
+          "source_receipt_ids": [
+            "0f5cf4a6dc56f2abedb1e4c0",
+            "4eb7d237e62584527fd92136"
+          ]
+        },
+        "succession": {
+          "headline": "Vance and Rubio’s positions after the Republican midterm losses",
+          "status": "held",
+          "reason": "The Atlantic compared Vance’s public argument about the cost of the Iran war with Rubio’s defense of the administration’s approach. The review found no fresh assignment, endorsement or evidence of how primary voters reacted.",
+          "source_receipt_ids": [
+            "93900a20fe721601f97aab5d",
+            "54d64bdbac0be02da7b9d098"
+          ]
+        }
+      }
+    }
+  },
+  "reviewed_episode_ids": [
+    "mid-2026-11-27-air-force-cloud-one-breach-reported",
+    "fed-2026-11-27-regulators-close-united-fidelity",
+    "ai-2026-11-28-taiwan-local-vote",
+    "ai-2026-11-28-taiwan-nuclear-referendum",
+    "mid-2026-11-27-carr-says-nbc-will-stop-airing-israel-aid-ad",
+    "irn-2026-11-27-us-says-it-disabled-pacific-archer",
+    "mid-2026-11-10-hegseth-judiciary-referral"
+  ],
+  "changed_entries": [
+    "Four new events and one updated Air Force episode.",
+    "Three issue assessments and the current administration assessment.",
+    "Linked nomination and personnel reviews, including the Guilfoyle records follow-up."
+  ],
+  "unresolved_claims": [
+    "Iowa water and blast warning records",
+    "Spain election results",
+    "OPEC+ production decision",
+    "Sweden Centre Party coalition decision",
+    "RAF Lakenheath drone attribution",
+    "Kuwait drone strike attribution",
+    "Duterte trial opening",
+    "FinCEN service restoration",
+    "Formal Commerce GDP inquiry",
+    "Massie floor vote and Drew Lynch records",
+    "Individual court dockets, private leadership and voter reaction, donor and state organizing, and new Venezuela assembly action received limited coverage.",
+    "Official Taiwan certification remained inaccessible."
+  ],
+  "evidence_needed": [
+    "Official orders, published results, release and notice records, agency account of the breach and public congressional dispositions."
+  ],
+  "assessment_audit": {
+    "major_developments": [
+      {
+        "finding": "AP reports that the Pentagon contained the Air Force cloud breach",
+        "event_ids": [
+          "mid-2026-11-27-air-force-cloud-one-breach-reported"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/MID"
+        ],
+        "reason": "The account narrows the likely disruption while leaving exposure and responsibility open."
+      },
+      {
+        "finding": "Federal regulators close United Fidelity Bank",
+        "event_ids": [
+          "fed-2026-11-27-regulators-close-united-fidelity"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/FED"
+        ],
+        "reason": "Most deposits have a successor institution."
+      },
+      {
+        "finding": "Taiwan’s governing party gains local offices and voters back ending the nuclear phaseout",
+        "event_ids": [
+          "ai-2026-11-28-taiwan-local-vote",
+          "ai-2026-11-28-taiwan-nuclear-referendum"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/AI"
+        ],
+        "reason": "Both parties keep important local offices. Reactor approvals govern any new power for chipmakers."
+      },
+      {
+        "finding": "Brendan Carr says NBC will stop airing an ad opposing US military aid to Israel",
+        "event_ids": [
+          "mid-2026-11-27-carr-says-nbc-will-stop-airing-israel-aid-ad"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "Carr publicized the decision and the available sources leave the role of his intervention open."
+      }
+    ],
+    "issue_coverage": {
+      "AI": {
+        "status": "reviewed",
+        "reason": "Taiwan’s referendum gives advocates of nuclear power a public mandate to end the phaseout. Whether the island’s chipmakers gain a new source of electricity depends on safety reviews, operating decisions and actual grid supply. The local election strengthened the governing party outside Taipei, while the opposition retained the capital."
+      },
+      "EPS": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      },
+      "FED": {
+        "status": "reviewed",
+        "reason": "Bank regulators closed United Fidelity and transferred substantially all deposits to First Citizens. That protects access for most customers of this bank. The transaction is separate from the Federal Reserve’s rate decisions and the dispute over Commerce growth statistics."
+      },
+      "IMM": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      },
+      "IRN": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      },
+      "MID": {
+        "status": "reviewed",
+        "reason": "An Associated Press source said Pentagon personnel contained the Air Force Cloud One breach and classified and mission-critical systems were unaffected. An official account of exposure and responsibility remains open. FCC chair Brendan Carr separately said NBC would stop airing an ad opposing U.S. military aid to Israel. The evidence leaves the role of his intervention open."
+      },
+      "RUS": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      },
+      "SUC": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      },
+      "TAR": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      },
+      "VEN": {
+        "status": "carried",
+        "reason": "Limited shared check. Prior maintained conclusions carry forward."
+      }
+    },
+    "summary_changed": true,
+    "summary_reason": "The reported limits of the breach and the documented bank transfer change what readers should know about the immediate effects of federal actions.",
+    "dated_assumptions": [
+      {
+        "assumption": "Gulf of Oman blockade enforcement",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "The Friday release concerns the November 26 operation already recorded."
+      },
+      {
+        "assumption": "United Fidelity Bank receivership",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "OCC closure and FDIC transfer documented. Customer access still needs implementation checks."
+      },
+      {
+        "assumption": "Iowa water and blast warning records",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "Early sampling and criticism are documented. Warning dispatch and results in the plume remain open. Check EPA and local records."
+      },
+      {
+        "assumption": "World Liberty token drop",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "Reuters and the Washington Post reported a sharp price drop. Cause, government action and effects on political support remain unclear."
+      },
+      {
+        "assumption": "Taiwan local election results and party reactions",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "CNA and Reuters reported the broad results and public reactions. Official certification and private blame received limited coverage."
+      },
+      {
+        "assumption": "Taiwan nuclear power referendum",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "AP reported the referendum result and KMT response. Reactor approvals and power delivery are still open."
+      },
+      {
+        "assumption": "Report of Air Force cloud breach containment",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "Added AP’s attributed account to the existing episode. Scope, responsibility and an official report remain open."
+      },
+      {
+        "assumption": "Spain election results",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "Voting verified. Check the official count for seats and subsequent coalition negotiations."
+      },
+      {
+        "assumption": "OPEC+ production decision",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "The official calendar confirms the meeting. Check the communiqué for allocations and dates."
+      },
+      {
+        "assumption": "Sweden Centre Party coalition decision",
+        "date": "2026-11-29",
+        "status": "unreviewed",
+        "reason": "Reuters flagged the decision. The outcome was not established. Check the party statement and Swedish reporting."
+      },
+      {
+        "assumption": "Carr’s statement on NBC’s Israel aid advertisement",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "Carr publicized an airtime decision. Separate reporting traced advocacy complaints and NBC’s review. No formal order was established."
+      },
+      {
+        "assumption": "RAF Lakenheath drone attribution",
+        "date": "2026-11-29",
+        "status": "unreviewed",
+        "reason": "Read the November 13 response and later reporting. The timing is established, but Iranian responsibility remains unverified. Check UK and US official statements."
+      },
+      {
+        "assumption": "Kuwait drone strike attribution",
+        "date": "2026-11-29",
+        "status": "unreviewed",
+        "reason": "Kuwait attributed drones to Iran, while Iran denied responsibility for the fatalities. Check Italian and Kuwaiti investigative findings."
+      },
+      {
+        "assumption": "Russian and Ukrainian strikes continue",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "Local officials reported fresh casualties. The report supplies no change in US support or agreement on the Black Sea proposal."
+      },
+      {
+        "assumption": "Duterte trial opening",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "The ICC schedules opening for November 30. Check whether trial opens and whether related US policy changes."
+      },
+      {
+        "assumption": "FinCEN service restoration",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "FinCEN and Treasury indexes did not establish restored service. Check agency service notices and filing relief."
+      },
+      {
+        "assumption": "Formal Commerce GDP inquiry",
+        "date": "2026-11-29",
+        "status": "unreviewed",
+        "reason": "Inspector general page and independent reporting did not establish a formal inquiry. Check Commerce and congressional notices."
+      },
+      {
+        "assumption": "Massie floor vote and Drew Lynch records",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "The available public registers showed the mechanisms. Check the House calendar when Congress returns and committee releases for a vote or production."
+      },
+      {
+        "assumption": "House and Senate control and Hegseth referral",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "Carried the November 28 control assessment. Congressional records confirm the November 10 referral and this check found no subsequent adoption or Senate trial."
+      },
+      {
+        "assumption": "Supreme Court and executive orders",
+        "date": "2026-11-29",
+        "status": "verified",
+        "reason": "Refreshed the Court and White House indexes. Individual district dockets were outside the index check."
+      },
+      {
+        "assumption": "Venezuela opposition access and US military policy",
+        "date": "2026-11-29",
+        "status": "unreviewed",
+        "reason": "The November 28 repeal proposal remains the latest verified basis. A new assembly disposition or US order was not established in the focused check."
+      },
+      {
+        "assumption": "Advanced chip export oversight and industrial tariffs",
+        "date": "2026-11-29",
+        "status": "pending",
+        "reason": "Thune’s November 28 position carries forward. Official indexes did not establish a final industrial tariff schedule or a new export oversight action."
+      }
+    ],
+    "challenges": [
+      {
+        "alternative": "The Air Force breach disrupted classified or critical operations.",
+        "finding": "An AP source disputes that scope. Official details remain open.",
+        "consequence": "Keep oversight questions and narrow the claim about immediate disruption."
+      }
+    ]
+  },
+  "research_review": {
+    "standard": "question_review_v1",
+    "priorities": [
+      {
+        "id": "iowa-disposal",
+        "question": "What did EPA measure and who got warning before the Iowa blast?",
+        "importance": "Public safety and warning responsibilities can change separately.",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "current_answer": "EPA’s initial tests provide reassurance for sampled untreated sources outside the plume. The timing of direct warnings remains open.",
+        "explanations": [
+          {
+            "explanation": "The first samples narrow immediate water concerns at the tested locations.",
+            "weight": "dominant",
+            "reason": "EPA published a before-and-after comparison and located the sources outside the plume.",
+            "discriminating_observation": "Compare paired measurements inside the exposure area."
+          },
+          {
+            "explanation": "Earlier permit notices reached official offices while warning about the operation itself may have arrived later.",
+            "weight": "credible",
+            "reason": "EPA told AP about government recipients, while Ernst and Turek criticized communication.",
+            "discriminating_observation": "Obtain dated dispatch and receipt records for each type of notice."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "More paired lab results become public.",
+            "likelihood": "high",
+            "impact": "high",
+            "reason": "EPA is processing additional samples.",
+            "assessment_effect": "Reassess exposure and the need for government response."
+          }
+        ],
+        "status": "partial",
+        "outcome": "EPA’s initial tests provide reassurance for sampled untreated sources outside the plume. The timing of direct warnings remains open.",
+        "next_action": "Check EPA lab releases and dated notice records.",
+        "next_check": "2026-11-30",
+        "source_receipt_ids": [
+          "9eff1c2c123dda1a2df2294c",
+          "5142bde542eb20caf6cf103f",
+          "396a5f45ca87e9e369a309e2"
+        ]
+      },
+      {
+        "id": "cloud-accountability",
+        "question": "Does the reported Cloud One intrusion change oversight or personnel risks?",
+        "importance": "A military system failure could expose gaps in Pentagon supervision.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/MID"
+        ],
+        "current_answer": "The AP source’s account of containment and unaffected critical systems is credible evidence of limited immediate disruption. An official account of data exposure, timeline and responsibility is still needed.",
+        "explanations": [
+          {
+            "explanation": "The incident was contained before it disrupted critical systems.",
+            "weight": "credible",
+            "reason": "AP attributed that account to an unnamed person familiar with the incident.",
+            "discriminating_observation": "A named Pentagon statement or a report to Congress documenting the timeline and systems affected."
+          },
+          {
+            "explanation": "A specific reported intrusion creates a case for oversight.",
+            "weight": "dominant",
+            "reason": "A separate source corroborated parts of the account and the service declined to discuss its systems.",
+            "discriminating_observation": "Seek an official investigation or testimony."
+          },
+          {
+            "explanation": "The event reflects a common cause across earlier federal outages.",
+            "weight": "limited",
+            "reason": "The intake established neither a common mechanism nor a common actor.",
+            "discriminating_observation": "Look for a public investigation tying incidents together."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "A named committee requests Cloud One records.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "The incoming majority has scheduling leverage and concrete questions to ask.",
+            "assessment_effect": "Reassess which officials face scrutiny."
+          },
+          {
+            "development": "The president replaces a senior official in response.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "This intake found no formal job action or attributed presidential decision.",
+            "assessment_effect": "Reassess control of Pentagon decisions."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The AP source’s account of containment and unaffected critical systems is credible evidence of limited immediate disruption. An official account of data exposure, timeline and responsibility is still needed.",
+        "next_action": "Check Pentagon and committee statements for scope, responsibility, repair and personnel action.",
+        "next_check": "2026-11-30",
+        "source_receipt_ids": [
+          "b99d72d941f0b06008acb97e",
+          "4fb3058682f7dd4bd75f6947",
+          "396a5f45ca87e9e369a309e2"
+        ]
+      },
+      {
+        "id": "gdp-revision",
+        "question": "Did the GDP release schedule move and did Commerce open an inquiry?",
+        "importance": "Formal scrutiny could affect federal statistical independence.",
+        "affected_assessments": [
+          "assessments/issues/FED"
+        ],
+        "current_answer": "The prior BEA schedule supports a routine release. This intake did not verify a formal inquiry.",
+        "explanations": [
+          {
+            "explanation": "A routine estimate explains the release timing.",
+            "weight": "dominant",
+            "reason": "The dated schedule documented in the November 27 review preceded the election.",
+            "discriminating_observation": "Check inquiry terms or records showing departures from normal practice."
+          },
+          {
+            "explanation": "The bureau chose a later release date to hide growth.",
+            "weight": "contradicted",
+            "reason": "The published schedule preceded the election.",
+            "discriminating_observation": "A separate claim about input manipulation requires separate evidence."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Commerce publicly identifies an investigator.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "Trump asked for an inquiry, but a formal notice was not found and the agency index was blocked.",
+            "assessment_effect": "Update the assessment of political oversight of the bureau."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The prior BEA schedule supports a routine release. This intake did not verify a formal inquiry.",
+        "next_action": "Check Commerce and its inspector general for a notice.",
+        "next_check": "2026-11-30",
+        "source_receipt_ids": [
+          "45fead2effd4accab514a8b3",
+          "4326873e2384e188b970b54f",
+          "debd64bed31915973be52384"
+        ]
+      },
+      {
+        "id": "epstein-records-catchup",
+        "question": "Has Massie secured a floor vote or has Drew Lynch produced records?",
+        "importance": "Either outcome could change the House’s leverage over disclosure.",
+        "affected_assessments": [
+          "assessments/issues/EPS"
+        ],
+        "current_answer": "The original demand and petition are documented. No vote or public response was established.",
+        "explanations": [
+          {
+            "explanation": "Petition leverage and the records request are still the public milestones.",
+            "weight": "dominant",
+            "reason": "The Clerk and committee records show the mechanisms but the targeted checks did not verify execution.",
+            "discriminating_observation": "Find a roll call, public production or compulsory action."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "House members obtain a floor vote or a formal production response.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "The petition has a procedural route and the committee can pursue records.",
+            "assessment_effect": "Reassess congressional access to records."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The original demand and petition are documented. No vote or public response was established.",
+        "next_action": "Check House votes and committee releases when Congress returns.",
+        "next_check": "2026-11-30",
+        "source_receipt_ids": [
+          "fc4071d9757c891f815acc21",
+          "724c6ce8cf804d694b3be475",
+          "b71a7c9a739c4e10cfecb41b",
+          "debd64bed31915973be52384"
+        ]
+      },
+      {
+        "id": "bank-depositor-access",
+        "question": "Who decides whether customers of a closed bank retain access to deposits?",
+        "importance": "The decision determines how customers can keep receiving and making payments.",
+        "affected_assessments": [
+          "assessments/issues/FED"
+        ],
+        "current_answer": "The OCC closed United Fidelity and the FDIC arranged a transfer of substantially all deposits to First Citizens.",
+        "explanations": [
+          {
+            "explanation": "A bank-specific receivership and transfer protects continuity for most depositors.",
+            "weight": "dominant",
+            "reason": "The FDIC announced the agreement and identified the successor bank.",
+            "discriminating_observation": "Check FDIC or First Citizens notices for transfer exceptions and customer access."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Customers experience persistent access problems or regulators disclose losses affecting other institutions.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "The agreement establishes the transfer, while customer access and spillovers require separate evidence.",
+            "assessment_effect": "Reassess the practical continuity of payments and whether the episode has wider consequences."
+          }
+        ],
+        "status": "answered",
+        "outcome": "The OCC and FDIC made different decisions. The successor bank will handle substantially all deposits under the FDIC agreement.",
+        "next_action": "Check FDIC and First Citizens notices for implementation.",
+        "next_check": "2026-11-30",
+        "source_receipt_ids": [
+          "ee575046f87da704235bbe11",
+          "af38a7eb69c9c6225045826d",
+          "d2716a513a0fb262f93de7db"
+        ]
+      }
+    ],
+    "prior_dispositions": {
+      "iowa-disposal": "Continued as an active question with new source attempts.",
+      "cloud-accountability": "Continued as an active question with new source attempts.",
+      "gdp-revision": "Continued as an active question with new source attempts.",
+      "epstein-records-catchup": "Continued as an active question with new source attempts.",
+      "anonymous-critics": "Deferred to the next district docket check. Prior filed motion remains the basis for the finding."
+    },
+    "coverage_debt": {
+      "AI": {
+        "last_verified": "2026-11-29",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Reviewed Thune’s statement to Axios. The December hearings and export enforcement decisions remain open."
+      },
+      "EPS": {
+        "last_verified": "2026-11-19",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Refreshed House and committee sources. A vote and records production remain unresolved.",
+        "escalation": "Target floor dispositions and production records after the recess. Current policy remains carried.",
+        "attempt_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "b71a7c9a739c4e10cfecb41b",
+          "fc4071d9757c891f815acc21",
+          "debd64bed31915973be52384"
+        ]
+      },
+      "FED": {
+        "last_verified": "2026-11-29",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Checked Trump’s GDP demand and the inspector general index. Commerce access was blocked."
+      },
+      "IMM": {
+        "last_verified": "2026-11-28",
+        "next_action": "Refresh docket 1:26-cv-04054.",
+        "next_check": "2026-11-30",
+        "reason": "Broad indexes received a limited check. The actual district docket and interim relief remain open."
+      },
+      "IRN": {
+        "last_verified": "2026-11-28",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Reviewed Central Command’s reported blockade action. Separate strike and tanker attribution remain open."
+      },
+      "MID": {
+        "last_verified": "2026-11-29",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Reviewed official Alaska results, congressional activity, Iowa lab results, Air Force response and the advertising order."
+      },
+      "RUS": {
+        "last_verified": "2026-11-28",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Reviewed Ukraine’s Black Sea proposal. Consent, financing and any new U.S. aid decision remain open."
+      },
+      "SUC": {
+        "last_verified": "2026-11-27",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Reviewed shared developments for candidate implications. Donor and voter coverage was limited."
+      },
+      "TAR": {
+        "last_verified": "2026-11-27",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Checked USTR’s index for action. No comprehensive tariff schedule comparison."
+      },
+      "VEN": {
+        "last_verified": "2026-11-28",
+        "next_action": "Refresh official decisions and the open checks from this review.",
+        "next_check": "2026-11-30",
+        "reason": "Reviewed the repeal announcement and distinguished it from the existing military deal."
+      }
+    },
+    "discovery_question": "Who decides whether customers of a closed bank retain access to deposits?",
+    "discovery_disposition": "OCC closure and FDIC transfer establish separate responsibilities. Implementation is the next check.",
+    "premise_reconciliation": "Compared the new observations with the maintained issue and personnel assessments. Reported Cloud One containment narrows the immediate disruption, while responsibility and exposure remain open. The Taiwan vote opens a route to more generation through separate decisions. The bank transfer concerns one institution.",
+    "source_receipts": [
+      {
+        "kind": "source",
+        "value": "https://tmneeste.producer.immergo.tv/story/370532142/ap-news-summary-at-210-am-est-1",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Sunday wire roundup, including the Gulf of Oman enforcement account.",
+        "reporting_origin": "Associated Press",
+        "id": "ba80d2e54e4d9dd3592fa8ad"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.devdiscourse.com/article/international/4013526-reuters-news-schedule-1000-pm-gmt600-am-sgt",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Wire schedule flagged Iowa sampling, World Liberty and Sweden’s coalition decision.",
+        "reporting_origin": "Reuters",
+        "id": "b7a3a6b932b1b8541ac2660c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.cbsnews.com/chicago/news/federal-regulators-shut-down-united-fidelity/?intcid=CNR-02-0623",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Saturday follow-up on the bank closure.",
+        "reporting_origin": "CBS News",
+        "id": "d2716a513a0fb262f93de7db"
+      },
+      {
+        "kind": "source",
+        "value": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "OCC closed United Fidelity on November 27 and FDIC transferred substantially all deposits and assets to First Citizens.",
+        "reporting_origin": "FDIC",
+        "id": "ee575046f87da704235bbe11"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/a01d066d778855d919761cc77e1b0b00",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Reported the largest US bank failure by assets since 2024.",
+        "reporting_origin": "Associated Press",
+        "id": "af38a7eb69c9c6225045826d"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/ea8437e0d7d1017838713ef11c984f82",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "An unnamed person said Cloud One mitigation occurred and classified and mission-critical systems were unaffected.",
+        "reporting_origin": "Associated Press",
+        "id": "b99d72d941f0b06008acb97e"
+      },
+      {
+        "kind": "source",
+        "value": "https://focustaiwan.tw/politics/202611290002",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Lai welcomed the democratic process. Cheng pledged to review the results and prepare for 2028.",
+        "reporting_origin": "Central News Agency",
+        "id": "c37d72276c704b1cdd5fd351"
+      },
+      {
+        "kind": "source",
+        "value": "https://uk.marketscreener.com/news/china-says-reunification-cannot-be-stopped-after-taiwan-election-ce7851ded889fe2c",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "DPP doubled its local governments, KMT held Taipei and Beijing reiterated its position.",
+        "reporting_origin": "Reuters",
+        "id": "51248a683eefea4066be0b08"
+      },
+      {
+        "kind": "source",
+        "value": "https://info.cec.gov.tw/vote2026/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "blocked",
+        "result": "Page returned no readable totals. CNA and Reuters provided preliminary results independently.",
+        "reporting_origin": "Taiwan Central Election Commission",
+        "id": "2feffae87bf64aa6b1230de3"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/e4ca5bd52b6f53aed44626aa22ae4767",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Taiwan voters backed ending the nuclear phaseout. The KMT urged quick restarts.",
+        "reporting_origin": "Associated Press",
+        "id": "6640cf5a40bd07b93387ebcb"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/5a6f4ba4bfe9fe792a948db90cd299fb",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "A lawyer for the Iowa Sierra Club said sampling near the blast still mattered. Initial findings do not establish notice delivery.",
+        "reporting_origin": "Associated Press",
+        "id": "9eff1c2c123dda1a2df2294c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.epa.gov/newsreleases/epa-provides-update-sampling-following-yesterdays-controlled-detonation-iowa-army",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Published sample collection and testing account after the blast.",
+        "reporting_origin": "Environmental Protection Agency",
+        "id": "5142bde542eb20caf6cf103f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.forth.news/lists/centcom/ChTo4Yr2S93hKA8KWAFHp",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Statement described a November 26 enforcement operation released Friday.",
+        "reporting_origin": "US Central Command",
+        "id": "2c42ce47099a8d5d85a04cfd"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/d441ffe5114eb065d18a2a90a4b3a19c",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "General election voting account. No final distribution of seats in this source.",
+        "reporting_origin": "Associated Press",
+        "id": "5c09cf14651aa26dc162333a"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.ine.es/dyngs/Prensa/en/EG2026.htm",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Confirmed November 29 election calendar.",
+        "reporting_origin": "Spain National Statistics Institute",
+        "id": "eb9bbbe721c7d6849388a6db"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.opec.org/pr-detail/605-7-june-2026.html",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Scheduled ministerial meeting for November 29. This notice predates the decision.",
+        "reporting_origin": "OPEC",
+        "id": "fa9dc3516aef9a2fc162176a"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.upi.com/Top_News/US/2026/11/28/fcc-nmilitary-aid/8671795920588/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Carr said NBC would stop airing the ad about military aid to Israel.",
+        "reporting_origin": "UPI",
+        "id": "43a1046ef1860b97dbe4de8f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.aol.com/articles/no-more-israel-ad-aired-171935000.html",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Reported NBC review and outside complaints. Carr’s public statement does not establish a formal FCC order.",
+        "reporting_origin": "Business Insider",
+        "id": "49f37c97ccdea02c46371f18"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.washingtonpost.com/business/2026/11/28/trump-backed-crypto-token-plunges-by-more-than-50-percent-overnight/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Visible report confirmed large overnight decline. Cause and policy effects remained unclear.",
+        "reporting_origin": "Washington Post",
+        "id": "1e0441c56424f8e1294b556f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.itv.com/news/anglia/2026-11-28/us-forces-repelled-suspected-iranian-drone-attack-at-raf-base",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Reports concerned the November 13 incident. Iranian responsibility was reported as suspected.",
+        "reporting_origin": "ITV News",
+        "id": "e196690402183d6c56a750d0"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.investing.com/news/world-news/us-air-force-responds-to-suspected-drone-activity-over-raf-lakenheath-base-in-uk-5026457",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "US Air Force confirmed a response to suspected unauthorized drones in November.",
+        "reporting_origin": "Reuters",
+        "id": "8b31135bc51d1cf44ecf0c74"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/522676f17532b878878ff7a4347d0e31",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Kuwait described drones from Iran, while Tehran denied responsibility for the deaths.",
+        "reporting_origin": "Associated Press",
+        "id": "e2e5522e44fdbb554276c042"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/7402f1781700ef73454a2042c18c89ea",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Local officials reported deaths in continuing strikes. No new US aid or signed ceasefire shown.",
+        "reporting_origin": "Associated Press",
+        "id": "b61e063836e058872920f55a"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Duterte trial scheduled for November 30.",
+        "reporting_origin": "International Criminal Court",
+        "id": "f01d7bf3fbc3b2c32e35f28d"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/86803ee7840063326621e63be5ef78bf",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Reported upcoming trial and victims’ families’ response.",
+        "reporting_origin": "Associated Press",
+        "id": "814b7bb19910ec92c292e6aa"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/Votes",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Checked public vote index for a new impeachment or disclosure disposition.",
+        "reporting_origin": "House Clerk",
+        "id": "724c6ce8cf804d694b3be475"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/DischargePetition/2026083127?Page=3",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Public petition register carries signatures. It does not document a floor vote.",
+        "reporting_origin": "House Clerk",
+        "id": "b71a7c9a739c4e10cfecb41b"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/news",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Refreshed November 28 check. No readable announcement located establishing a Lynch production or subpoena.",
+        "reporting_origin": "House Oversight Democrats",
+        "id": "fc4071d9757c891f815acc21"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.govinfo.gov/content/pkg/CREC-2026-11-10/pdf/CREC-2026-11-10-dailydigest.pdf",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "House voted 211–204 to refer Hegseth resolution to Judiciary.",
+        "reporting_origin": "Congressional Record",
+        "id": "f508ae96e23648accaa50662"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-11-11/pdf/CCAL-119scal-2026-11-11-pt0.pdf",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Congressional calendar used to screen upcoming Senate activity.",
+        "reporting_origin": "US Senate",
+        "id": "412de04e2eda771f5ee25bd9"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.supremecourt.gov/opinions/slipopinion/26",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Slip opinion index checked for relevant new judgments.",
+        "reporting_origin": "US Supreme Court",
+        "id": "1d4d232a46a1bfb35ab5673d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/briefings-statements/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Briefing index screened for official announcements.",
+        "reporting_origin": "White House",
+        "id": "8f9cb24a508fef8ef361a0ad"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/presidential-actions/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Presidential actions screened for a relevant new order.",
+        "reporting_origin": "White House",
+        "id": "8c11a8f53692849358a3d9f9"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.justice.gov/news",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Announcements screened for relevant enforcement or personnel update.",
+        "reporting_origin": "Justice Department",
+        "id": "72cf9cc6674fa15ea336a6ae"
+      },
+      {
+        "kind": "source",
+        "value": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "November index screened for a replacement of the industrial tariff proposal.",
+        "reporting_origin": "US Trade Representative",
+        "id": "255d42a1c2513c0d2a47b366"
+      },
+      {
+        "kind": "source",
+        "value": "https://home.treasury.gov/news/press-releases",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Release index screened for service and policy announcements.",
+        "reporting_origin": "US Treasury",
+        "id": "9e405ca375214ace3b145906"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.fincen.gov/news/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "News index checked for restoration and public incident disclosure.",
+        "reporting_origin": "Financial Crimes Enforcement Network",
+        "id": "a7cf88df1a549d302fc0136b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.oig.doc.gov/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Public index checked for a formal inquiry into GDP release.",
+        "reporting_origin": "Commerce Inspector General",
+        "id": "45fead2effd4accab514a8b3"
+      },
+      {
+        "kind": "source",
+        "value": "https://time.com/article/2026/11/27/trump-thanksgiving-truth-social-economic-data-growth-estimate-revision-election/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "read",
+        "result": "Distinguished Lutnick’s praise of the revision from Trump’s allegations and earlier release dates.",
+        "reporting_origin": "TIME",
+        "id": "4326873e2384e188b970b54f"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 Commerce GDP inquiry Massie Epstein floor vote Drew Lynch November EPA Cloud One Republican reactions",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Surfaced existing GDP reporting and no decisive update on a formal inquiry or production.",
+        "reporting_origin": "Web search",
+        "id": "debd64bed31915973be52384"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 Hegseth Cloud One response hearing Senate impeachment House Judiciary",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Surfaced official records of the November 10 referral.",
+        "reporting_origin": "Web search",
+        "id": "4fb3058682f7dd4bd75f6947"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 FCC confirms NBC will pull ad criticizing US aid to Israel The Hill official Carr November 28",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Found UPI and alternative reporting.",
+        "reporting_origin": "Web search",
+        "id": "3eb07e479d89c0726ce9482e"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 Taiwan election private blame Cheng resignation Lai Taichung Reuters Taiwan local",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Located attributed public statements. Private reactions remain unverified.",
+        "reporting_origin": "Web search",
+        "id": "6d3c96e545a76dff69de94e4"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 EPA Iowa blast new samples Air Force Cloud One Pentagon Hegseth official response Congress FinCEN BOI outage",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Located AP breach mitigation account and Iowa reporting.",
+        "reporting_origin": "Web search",
+        "id": "396a5f45ca87e9e369a309e2"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 OPEC plus meeting outcome Reuters Spain election vote Taiwan CEC November 29 latest",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Located Taiwan reporting and leads on the scheduled votes and meeting.",
+        "reporting_origin": "Web search",
+        "id": "adf8930add1a51f011aeec06"
+      },
+      {
+        "kind": "source",
+        "value": "https://brusselssignal.eu/2026/11/swedens-centre-party-flips-right-clearing-path-for-kristerssons-return/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Found the leadership recommendation and planned party council decision, not the outcome.",
+        "reporting_origin": "Brussels Signal",
+        "id": "2b10bc14707c695d81e6cd1a"
+      },
+      {
+        "kind": "source",
+        "value": "https://votoporvoto.com/en/spain/2026-general-election/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Live results page stated that no November 29 results had been posted.",
+        "reporting_origin": "Voto por Voto",
+        "id": "3f74616f67d4e4d8abb1c763"
+      },
+      {
+        "kind": "source",
+        "value": "https://1-e8259.azureedge.net/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Accessible listing confirmed the older repeal announcement, with a fresh assembly vote still unverified.",
+        "reporting_origin": "Al Jazeera",
+        "id": "ddd24a7a1a662892c044b85e"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 November 28 Venezuela Rodriguez assembly repeal law opposition latest Machado Reuters AP",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Located the prior announcement and no later assembly record in the returned results.",
+        "reporting_origin": "Web search",
+        "id": "232d575142926c4e39e91659"
+      },
+      {
+        "kind": "query",
+        "value": "OPEC 42 ministerial meeting result output production November 29 2026 Reuters official",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Located the official schedule and reports of an agreement in principle, with no final communiqué returned.",
+        "reporting_origin": "Web search",
+        "id": "f53907f1c26577ecd7957555"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 Sweden Centre Party Kristersson coalition decision Centerpartiet extrastämma",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Located the leadership recommendation, with the party council disposition unresolved.",
+        "reporting_origin": "Web search",
+        "id": "ee431939b435db377b05f2cc"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2026/nov/24/talmannen-lagger-fram-ulf-kristersson-m-som_cmsb026a253-0745-4baf-835b-ad90ad447402sv/",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Speaker named Kristersson as nominee for a coalition including the Centre Party and scheduled a November 30 vote.",
+        "reporting_origin": "Swedish Parliament",
+        "id": "b1e753f34dfbbeb18c5100c4"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.svt.se/nyheter/inrikes/c-ledningen-sager-ja-till-ulf-kristersson?mobilmeny=1",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Centre Party leadership publicly recommended backing Kristersson. That preceded the party council decision.",
+        "reporting_origin": "SVT",
+        "id": "1ab551362fa00116782c130a"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/581f201c5b710f57282ba1965c81b68a",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Pakistan’s military announced it would send troops to bolster Saudi defenses against Houthi attacks.",
+        "reporting_origin": "Associated Press",
+        "id": "0f5cf4a6dc56f2abedb1e4c0"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Reported a send-off ceremony and the earlier joint defense meeting.",
+        "reporting_origin": "Al Jazeera",
+        "id": "4eb7d237e62584527fd92136"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/?utm_source=openai",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Commentary compared established Vance and Rubio positions. The visible report supplied no new assignment, endorsement or primary voter conversion.",
+        "reporting_origin": "The Atlantic",
+        "id": "93900a20fe721601f97aab5d"
+      },
+      {
+        "kind": "query",
+        "value": "November 29 2026 Trump White House midterm Stephen Miller Vance Rubio election blame decision statement Reuters CBS",
+        "window": "2026-11-28/2026-11-29",
+        "purpose": "November 29 shared intake and outcome check",
+        "status": "headline_only",
+        "result": "Returned a retrospective comparison of existing positions with no new public commitment established.",
+        "reporting_origin": "Web search",
+        "id": "54d64bdbac0be02da7b9d098"
+      }
+    ]
+  },
+  "nominee_review": {
+    "snapshot_id": "2026-11-29-daily",
+    "wargame_ref": "2026-11-23-weekly",
+    "roster_changed": false,
+    "odds_changed": false,
+    "reason": "Weekly estimation cadence. The daily review assessed fresh evidence and found no terminal test due.",
+    "summary": "The November 23 Republican nomination estimates carry forward. An Associated Press account narrows the apparent disruption from the Air Force breach. Its source was unnamed, and neither the scope of exposure nor how Republican voters assign responsibility is clear. The weekly review should test whether voters credit officials who explain how they would fix problems inside the administration or candidates who press for congressional scrutiny."
+  },
+  "editorial_notes": [
+    "Named the banking regulators, explained who will handle deposits, and attributed claims about the Air Force breach and NBC’s decision."
+  ],
+  "validation_results": [
+    "Compared candidate episodes against targeted retrieval and the slicer. Updated the existing Cloud One episode. Checked event dates, references, evidence tiers and the provenance of new text.",
+    "Corrected the evidence tier on the bank closure and added a specific explanation to each new event with no faction influence score.",
+    "Reconciled the closing scan against the staged events and checked that the latest full nomination forecast has no terminal test due on November 29."
+  ],
+  "reader_copy_review": {
+    "standard": "reader_copy_v1",
+    "mode": "single_analyst_second_pass",
+    "documents": {
+      "assessments/current": {
+        "fingerprint": "80476839043a1f4669aeae350a41024ef83719b6bebcbf6a3d713aa65ef6b7de",
+        "reader_takeaway": "The Pentagon still owes Congress an account of what was exposed. Bank regulators arranged a successor for deposits.",
+        "context_check": "Named the broadcast regulator, differentiated the Army warning question and explained what Congress can ask the Pentagon.",
+        "uncertainty_check": "Attributed the account to an unnamed source and explained the status of the congressional referral.",
+        "changes_made": [
+          "Combined duplicate breach paragraphs and linked Taiwan’s result to reactor approval."
+        ]
+      },
+      "assessments/issues": {
+        "fingerprint": "2f87a48e5c24caad7a2c80bf855b7dfd00a2433f7fbd6b979a5da74366412bd4",
+        "reader_takeaway": "The Taiwan vote affects power policy, the bank transfer affects depositors, and the military breach raises questions for oversight.",
+        "context_check": "Explained the grid, deposit transfer, and the distinction between network and regulator decisions.",
+        "uncertainty_check": "Kept the bank action separate from any bank-wide access guarantee and the official breach account open.",
+        "changes_made": [
+          "Replaced repetitive Air Force wording and made scope issue-specific."
+        ]
+      },
+      "events/AI": {
+        "fingerprint": "4fee2f1b10dd390596f5708bbe27c5ce51aadc583d7a76ef9dcb376fbe4903ca",
+        "reader_takeaway": "Taiwan’s two large parties each have local offices to organize from, and the energy vote gives nuclear advocates new leverage.",
+        "context_check": "Named parties and their leaders. Explained what must happen before power reaches the grid.",
+        "uncertainty_check": "Attributed preliminary counts and preserved the unresolved certification and implementation questions.",
+        "changes_made": [
+          "Clarified the scope of the gains and the reason each event has no US faction influence score."
+        ]
+      },
+      "events/FED": {
+        "fingerprint": "a4e65a49b92a03a62954825a996fa6cfab565941c9e586216045493acba4d7bb",
+        "reader_takeaway": "Regulators closed the bank and arranged a transfer to First Citizens.",
+        "context_check": "Identified the regulator, deposit insurer and successor bank.",
+        "uncertainty_check": "Distinguished the transfer agreement from customer experience and effects at other banks.",
+        "changes_made": [
+          "Clarified why this event does not alter the rate or Fed leadership assessment."
+        ]
+      },
+      "events/MID": {
+        "fingerprint": "604a068535fd6ff6f5967debe9e5021a566df4f9ab4e1b5b42dac09fa137f74f",
+        "reader_takeaway": "Congress can still seek facts about the breach, while Carr publicized a broadcaster’s decision about an aid advertisement.",
+        "context_check": "Named the Federal Communications Commission and separated its authority from public pressure.",
+        "uncertainty_check": "Attributed the mitigation account and left the causal role of Carr’s statement open.",
+        "changes_made": [
+          "Moved the remaining data and responsibility questions after the new reported mitigation."
+        ]
+      },
+      "impeachments/all": {
+        "fingerprint": "997e4c80474e949a7f3508e83dead2002e4ccaef5b490efab100ac118449ecad",
+        "reader_takeaway": "The Hegseth measure remains in committee and the public record leaves replies on Guilfoyle open.",
+        "context_check": "Identified the records and subpoena that could change the case and spelled out what the House has done.",
+        "uncertainty_check": "Preserved case allegations and defenses, the absence of verified new proceedings, and uncertain Senate support.",
+        "changes_made": [
+          "Clarified what House Oversight was seeking from Lynch and what congressional steps would matter for Hegseth."
+        ]
+      },
+      "nominations/republican_2028": {
+        "fingerprint": "ddd1f048aea648eae0fdd731013ac0098f238e13a3648c52306fa0b8051b744a",
+        "reader_takeaway": "The AP account gives candidates a specific point to discuss about federal oversight.",
+        "context_check": "Named the Air Force platform and explained the consequence for critical operations.",
+        "uncertainty_check": "Identified the unnamed source and kept the held probabilities tied to the November 23 review.",
+        "changes_made": [
+          "Made the source description specific to the system and the reported effects."
+        ]
+      },
+      "runs/2026-11-29": {
+        "fingerprint": "065256c1fbfac2cb7583c4774741baa8a5540bb33620b88c6f8b1b9fa10e477d",
+        "reader_takeaway": "The review records specific changes and which outcomes still need follow-up.",
+        "context_check": "Named regulators, institutional actions and open results.",
+        "uncertainty_check": "Kept incomplete election counts, disputed strike responsibility and private reactions distinct.",
+        "changes_made": [
+          "Made the open gaps and deadlines explicit in the run summary."
+        ]
+      }
+    }
+  }
+}
