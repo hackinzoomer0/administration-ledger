@@ -107,7 +107,7 @@ class ForecastGuard(unittest.TestCase):
                 'liabilities_and_constituencies': 'Specify which voters or backers respond to a liability.',
                 'uncertainty_accounting': 'Missing coverage is not documented absence; avoid repeated penalties.',
                 'range_justification': 'Fixture defends the actual scenario ceiling without assuming equal outcomes.',
-                'scenario_range_pct': {'min':min(row['shares_pct'][name] for row in game['scenarios']), 'max':max(row['shares_pct'][name] for row in game['scenarios'])},
+                'scenario_range_pct': {'min':min(row['shares_pct'][name] for row in game['scenarios'] if row['weight_pct'] > 0), 'max':max(row['shares_pct'][name] for row in game['scenarios'] if row['weight_pct'] > 0)},
                 'source_ids':[source], 'event_ids':[]
             } for name in names},
             'cross_candidate_challenges': [{
@@ -183,8 +183,18 @@ class ForecastGuard(unittest.TestCase):
         game = self.entry['wargame']
         for row in list(game['judgments'].values()) + list(game['candidate_debates'].values()):
             row['countercase_weight'] = 'limited'
-        game['scenarios'][1]['shares_pct']['jd_vance'] += 5
-        game['scenarios'][1]['shares_pct']['marco_rubio'] -= 5
+        scenario = next(row for row in game['scenarios'] if row['weight_pct'] > 0)
+        shares = scenario['shares_pct']
+        donor = max(shares, key=shares.get)
+        recipient = next(candidate for candidate in shares if candidate != donor)
+        shares[donor] -= 5
+        shares[recipient] += 5
+        # A supported allocation change also needs a matching comparison.
+        for candidate in (donor, recipient):
+            active_shares = [row['shares_pct'][candidate] for row in game['scenarios']
+                             if row['weight_pct'] > 0]
+            comparison = game['comparison_review']['candidates'][candidate]
+            comparison['scenario_range_pct'] = {'min': min(active_shares), 'max': max(active_shares)}
         computed = forecast(game, [row['id'] for row in self.forecast['candidates']])
         for candidate in self.forecast['candidates']:
             cid = candidate['id']
@@ -194,9 +204,9 @@ class ForecastGuard(unittest.TestCase):
             assessment = self.entry['assessments'][cid]
             assessment.update(delta_pp=delta, review_status='reviewed', source_ids=[source])
         self.check()
-        self.entry['assessments']['jd_vance']['source_ids'] = []
-        self.entry['assessments']['jd_vance']['event_ids'] = []
-        with self.assertRaises(ValueError):
+        self.entry['assessments'][recipient]['source_ids'] = []
+        self.entry['assessments'][recipient]['event_ids'] = []
+        with self.assertRaisesRegex(ValueError, 'evidence'):
             self.check()
 
     def test_reject_unmodeled_probability_adjustment(self):

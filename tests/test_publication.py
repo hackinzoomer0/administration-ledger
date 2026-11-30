@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from publish_review import wait_for_deployment, deployment_status, require_same_state, check_remote_baseline
+from publish_review import wait_for_deployment, deployment_status, require_same_state, check_remote_baseline, run_candidate_tests
 
 
 class BaselineReconciliation(unittest.TestCase):
@@ -31,6 +31,21 @@ class BaselineReconciliation(unittest.TestCase):
              patch('publish_review.load', side_effect=[ledger, ledger]), \
              patch('publish_review.subprocess.check_output', side_effect=['', 'revision\n']):
             self.assertEqual(check_remote_baseline(), {'status': 'matched', 'commit': 'revision'})
+
+
+class CandidateChecks(unittest.TestCase):
+    def test_candidate_failure_retains_log_in_stage(self):
+        with tempfile.TemporaryDirectory() as stage, tempfile.TemporaryDirectory() as checkout:
+            tests = Path(checkout) / 'tests'
+            tests.mkdir()
+            (tests / 'test_candidate.py').write_text(
+                'import unittest\n'
+                'class Candidate(unittest.TestCase):\n'
+                '    def test_database(self): self.fail("candidate regression")\n'
+            )
+            with self.assertRaisesRegex(RuntimeError, 'before push'):
+                run_candidate_tests(stage, checkout)
+            self.assertIn('candidate regression', (Path(stage) / 'publication-tests.txt').read_text())
 
 
 class DeploymentDiagnostics(unittest.TestCase):

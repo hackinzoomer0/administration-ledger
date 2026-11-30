@@ -55,6 +55,20 @@ def check_remote_baseline():
     return {'status': 'matched', 'commit': commit}
 
 
+def run_candidate_tests(stage, directory):
+    # Some Python tests load the database. Run them against the exact files
+    # being published so a valid staged edit cannot first break them in CI.
+    log = Path(stage) / 'publication-tests.txt'
+    with log.open('w') as output:
+        result = subprocess.run(
+            [sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-p', 'test_*.py'],
+            cwd=directory, stdout=output, stderr=subprocess.STDOUT, check=False,
+        )
+    if result.returncode:
+        raise RuntimeError('Publication candidate failed Python tests before push. '
+                           'See publication-tests.txt in the retained stage.')
+
+
 def publish(stage, *, message=None):
     stage = Path(stage)
     before = json.loads((stage / 'original.json').read_text())
@@ -85,6 +99,7 @@ def publish(stage, *, message=None):
         git('add', 'database')
         if git('diff', '--cached', '--name-only'):
             git('diff', '--cached', '--check')
+            run_candidate_tests(stage, directory)
             kind = after['collections']['nominations']['republican_2028']['tracking']['history'][-1].get('type')
             cadence = 'weekly' if kind == 'weekly_review' else 'daily'
             git('-c', 'user.name=Administration Ledger', '-c',
