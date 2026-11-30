@@ -236,8 +236,41 @@
           "party"
         ],
         "reviewed_at": "2026-11-30"
+      },
+      {
+        "id": "nvidia-chip-oversight",
+        "issue_id": "AI",
+        "status": "contested",
+        "reviewed_at": "2026-11-30",
+        "title": "Trump helps bring back Nvidia’s CEO as senators press for chip export oversight",
+        "summary": "Nvidia’s board reinstated CEO Jensen Huang after receiving input from senior U.S. officials. Senate Republican leader John Thune called for tougher oversight of chip exports to China, and the Senate Banking Committee scheduled Huang to testify on December 3.",
+        "assessment": "Trump pressed for Huang’s return, and the board restored Huang’s authority to run Nvidia. Senate Republican leader John Thune called for bipartisan chip export controls, giving lawmakers from both parties a reason to press the administration on enforcement. The reinstatement left export rules in force. The hearing gives senators a chance to ask what the White House checked before intervening.",
+        "authority": "Nvidia’s board decides who serves as chief executive. The Commerce Department administers U.S. chip export restrictions.",
+        "leverage": "The White House shared information with Nvidia’s board and backed Huang’s return. Senators can ask Huang and administration officials how they verified where restricted chips went and pursue changes to oversight or legislation.",
+        "change": "Huang regained authority over Nvidia when the board voted. The White House defended its involvement publicly, and Thune called for stronger oversight.",
+        "basis": {
+          "actions": "Nvidia’s filing dates the board vote to November 22. The Senate Banking Committee listed Huang for December 3 testimony.",
+          "positions": "White House economic adviser Kevin Hassett defended the administration’s role. Thune called for tougher oversight of exports to China.",
+          "money": "Nvidia has a commercial interest in where it can sell advanced chips. The reported contacts do not establish why any individual official backed Huang’s return."
+        },
+        "watch": "Watch whether the Senate hearing produces records about export enforcement, whether Commerce changes licensing or inspections, and whether senators introduce a bipartisan bill.",
+        "faction_ids": [],
+        "event_ids": [
+          "ai-2026-11-22-nvidia-board-reinstates-huang",
+          "ai-2026-11-28-thune-calls-for-chip-export-oversight",
+          "ai-2026-11-29-hassett-defends-huang-reinstatement"
+        ]
       }
-    ]
+    ],
+    "lead_review": {
+      "run_id": "2026-11-30-administration-lead-review",
+      "contest_ids": [
+        "nvidia-chip-oversight",
+        "iran-decision",
+        "justice-department-control"
+      ],
+      "reason": "Nvidia’s board already restored Huang’s authority after White House intervention, and senators from Trump’s party can press for answers on chip exports. Iran is next because Trump’s request can affect Israeli decisions while the U.S. blockade continues. Massie’s petition comes third because it gives lawmakers a route to hold a vote on a new way to enforce disclosure. Miller’s role still matters, but this review found no comparable new change in his authority."
+    }
   },
   "nomination": {
     "headline": "JD Vance still leads the forecast as Republican donors and organizers weigh alternatives",

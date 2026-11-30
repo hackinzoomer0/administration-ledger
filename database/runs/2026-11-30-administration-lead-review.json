@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "type": "follow_up",
+  "added": 0,
+  "summary": "The administration assessment now leads with Nvidia’s decision to reinstate Jensen Huang, followed by Trump’s effort to delay Israeli strikes on Iran and Massie’s effort to bring an Epstein records bill to a vote.",
+  "scope": "Reassessed the display order and wrote the Nvidia decision card using evidence already in the November 30 review.",
+  "reviewed_episode_ids": [
+    "ai-2026-11-22-nvidia-board-reinstates-huang",
+    "ai-2026-11-28-thune-calls-for-chip-export-oversight",
+    "ai-2026-11-29-hassett-defends-huang-reinstatement"
+  ],
+  "changed_entries": [
+    "assessments/current"
+  ],
+  "reader_copy_review": {
+    "standard": "reader_copy_v1",
+    "mode": "single_analyst_second_pass",
+    "documents": {
+      "assessments/current": {
+        "fingerprint": "d7d2034b59447bb81bf4f067dd2b25db17af3726812d65c2c5e0db92eff24c29",
+        "reader_takeaway": "The board restored Huang’s role, while senators can question White House involvement and chip export enforcement.",
+        "context_check": "Named who chose Huang, who administers export rules and what senators can ask.",
+        "uncertainty_check": "Separated the board vote and senators’ statements from future testimony and changes to export rules.",
+        "changes_made": [
+          "Used an explicit headline naming White House involvement and Senate oversight."
+        ]
+      },
+      "runs/2026-11-30-administration-lead-review": {
+        "fingerprint": "8327edc51796f1143e834f22debcf3f9453972dd77aed103ee8f4da72fa80e7a",
+        "reader_takeaway": "The first three cards reflect the relative significance of decisions reviewed on November 30.",
+        "context_check": "Named all three developments and explained that this is a reassessment of existing evidence.",
+        "uncertainty_check": "The record describes an editorial correction and keeps existing research dates.",
+        "changes_made": [
+          "Used concrete actions to describe each lead card."
+        ]
+      }
+    }
+  }
+}
