@@ -1047,6 +1047,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: One commentator’s preference does not establish an organized coalition or voter movement."
+    },
+    {
+      "id": "suc-2026-11-29-trump-plays-golf-with-vance",
+      "date": "2026-11-29",
+      "precision": "day",
+      "issues": [
+        "SUC"
+      ],
+      "kind": "act",
+      "actor": "Donald Trump",
+      "text": "Trump praises Vice President JD Vance after the two play golf in Florida",
+      "context": "The White House confirmed the outing. Trump told reporters they had not discussed the 2028 election and praised Vance’s work. The Atlantic separately reported a Republican strategist’s concern about Vance’s general-election appeal and named Ohio Republican National Committee member Dave Johnson as a supporter.",
+      "source": "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87",
+      "url": "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: Visible time with Trump helps Vance answer speculation about a personal break. The interviews show debate among political insiders about his appeal, with voter and organizer responses still unclear.",
+      "origin": "daily shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The outing shows that Vance still has time with Trump. Trump has yet to endorse a successor."
     }
   ]
 }

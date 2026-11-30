@@ -3400,6 +3400,50 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: Carr’s statement does not establish a new order or a shift in the commission’s authority."
+    },
+    {
+      "id": "mid-2026-11-29-himes-seeks-answers-on-starlink",
+      "date": "2026-11-29",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "Jim Himes",
+      "text": "Representative Jim Himes calls for SpaceX to explain reported Iranian use of Starlink",
+      "context": "The Washington Post reported that Himes, the incoming House Intelligence Committee chair, said on CNN that SpaceX should answer questions about Iran’s reported use of Starlink, the company’s satellite internet service. The Post attributed the underlying account to unnamed sources. SpaceX disputed the report, and Trump said Iranian use was possible. Iran said it seized terminals. The uses reported in the article remain disputed.",
+      "source": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: Himes can turn public criticism into committee questions in January. His remarks give lawmakers a specific issue to pursue without establishing misconduct or a new proceeding against a Pentagon official.",
+      "origin": "daily shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Himes publicly identified a question for his committee. A document demand or hearing could put it on the committee’s agenda."
+    },
+    {
+      "id": "mid-2026-11-29-epa-publishes-iowa-air-sampling",
+      "date": "2026-11-29",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "Environmental Protection Agency",
+      "text": "EPA reports no airborne lead detected by monitors after the Army’s Iowa detonation",
+      "context": "EPA reported that its instruments did not detect airborne lead during 30 consecutive hours of monitoring after the November 25 detonation. The results describe monitored places and periods. Separate questions remain about who received advance warning and about tests of other materials and locations.",
+      "source": "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-update-latest-sample-results-received-regarding-armys",
+      "url": "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-update-latest-sample-results-received-regarding-armys",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The air measurements narrow the immediate exposure concern at the monitored sites. Officials still need dated dispatch and receipt records to answer criticism about warning residents.",
+      "origin": "daily shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The measurements cover air at monitored sites. The timing of warnings remains open."
     }
   ]
 }

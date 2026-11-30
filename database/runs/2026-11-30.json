@@ -1,0 +1,1894 @@
+{
+  "date": "2026-11-30",
+  "type": "daily",
+  "added": 5,
+  "scope": "Focused November 29–30 review of Iran, congressional oversight, Republican succession, foreign elections, court calendars and selected federal operations. Several agency and court dispositions and private political reactions remain open.",
+  "summary": "Trump urged Israel to delay new Iran strikes, and Gadi Eisenkot’s party backed his call. White House adviser Kevin Hassett defended Jensen Huang’s reinstatement ahead of a Senate hearing. Jim Himes called for SpaceX to answer questions about reported Iranian use of Starlink. EPA published Iowa air results, and Spain’s election gave the People’s Party and Vox a combined majority. Every nomination and personnel estimate held. Open items include the Swedish parliamentary vote on Ulf Kristersson, Massie floor vote and Drew Lynch records, full FinCEN service restoration, ballroom donor records, formal Commerce GDP inquiry, Lakenheath and Kuwait drone attribution, and Venezuela assembly repeal disposition. Iowa warning records, individual U.S. court dockets and private voter, donor and lawmaker responses received limited coverage.",
+  "coverage": {
+    "sourcesRead": [
+      "https://river-country-ncn.producer.immergo.tv/story/370532316/ap-news-summary-at-1211-am-est",
+      "https://www.axios.com/newsletters/axios-am-3175e63e-7e24-4bd2-af29-86a637b8fe75",
+      "https://mobil.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481",
+      "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+      "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+      "https://apnews.com/article/ab7a16233495af365228392d626d5dfb",
+      "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/",
+      "https://apnews.com/article/a28f1964d1f2be3d8231b1cec95be3b3",
+      "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+      "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87",
+      "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/",
+      "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+      "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "https://apnews.com/article/770bcfe4050976939bccb297a14ebb4b",
+      "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-update-latest-sample-results-received-regarding-armys",
+      "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us//",
+      "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+      "https://clerk.house.gov/Votes",
+      "https://clerk.house.gov/DischargePetition/2026083127?Page=3",
+      "https://oversightdemocrats.house.gov/letters",
+      "https://www.whitehouse.gov/releases/",
+      "https://www.oig.doc.gov",
+      "https://www.bea.gov/news/schedule",
+      "https://www.fincen.gov",
+      "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+      "https://home.treasury.gov/news/press-releases",
+      "https://www.justice.gov/news",
+      "https://www.whitehouse.gov/presidential-actions/",
+      "https://apnews.com/article/d9b01e30b718a21fc57fc0971faea288"
+    ],
+    "queries": 8,
+    "lookbackDays": 2,
+    "perIssue": {
+      "AI": "Confirmed the Nvidia hearing and reviewed Hassett’s defense.",
+      "EPS": "Production and a floor vote remain open.",
+      "FED": "FinCEN restoration and a formal Commerce inquiry remain open.",
+      "IMM": "Advocacy proposals were sampled. The district docket and interim relief remain unverified.",
+      "IRN": "Read Trump’s direct remarks and the Israeli response.",
+      "MID": "Reviewed House procedure, Starlink oversight and Iowa air data.",
+      "RUS": "Reviewed reported attacks on Ukraine’s power infrastructure.",
+      "SUC": "Checked Trump and Vance’s public appearance and attributed assessments of Vance’s appeal.",
+      "TAR": "The USTR path returned 404. No comprehensive schedule comparison.",
+      "VEN": "The assembly’s final repeal disposition remains unverified."
+    },
+    "blocked": [
+      "site:cnn.com TRANSCRIPTS November 29 2026 State Union Jim Himes Starlink Musk",
+      "https://ustr.gov/about/policy-offices/press-office/press-releases"
+    ],
+    "gaps": [
+      {
+        "gap": "Production and a floor vote remain open.",
+        "routes": [
+          {
+            "route": "https://clerk.house.gov/Votes",
+            "tried": true,
+            "whyItFailed": "Public floor vote index checked for a fresh disposition."
+          },
+          {
+            "route": "https://clerk.house.gov/DischargePetition/2026083127?Page=3",
+            "tried": true,
+            "whyItFailed": "Petition index checked separately from floor votes."
+          },
+          {
+            "route": "https://oversightdemocrats.house.gov/letters",
+            "tried": true,
+            "whyItFailed": "Public letters include October 30 Lynch request and do not establish production."
+          },
+          {
+            "route": "site:massie.house.gov OR site:oversightdemocrats.house.gov November 30 2026 Epstein Drew Lynch Guilfoyle discharge records November Congress",
+            "tried": true,
+            "whyItFailed": "Search recovered dated letters but no newly verified response."
+          }
+        ]
+      },
+      {
+        "gap": "FinCEN restoration and a formal Commerce inquiry remain open.",
+        "routes": [
+          {
+            "route": "https://www.fincen.gov",
+            "tried": true,
+            "whyItFailed": "Public site checked for service restoration."
+          },
+          {
+            "route": "https://www.oig.doc.gov",
+            "tried": true,
+            "whyItFailed": "Public index checked for a formal GDP inquiry."
+          },
+          {
+            "route": "https://www.bea.gov/news/schedule",
+            "tried": true,
+            "whyItFailed": "Release schedule checked separately from inquiry."
+          }
+        ]
+      },
+      {
+        "gap": "Advocacy proposals were sampled. The district docket and interim relief remain unverified.",
+        "routes": [
+          {
+            "route": "https://www.axios.com/2026/11/30/democrats-border-immigration-asylum",
+            "tried": true,
+            "whyItFailed": "Policy groups are making competing proposals to prospective Democratic candidates."
+          },
+          {
+            "route": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf",
+            "tried": true,
+            "whyItFailed": "Argument session begins November 30."
+          },
+          {
+            "route": "November 30 2026 Venezuela assembly repeal final vote US USTR tariffs November 30 court orders immigration subpoena docket 1:26-cv-04054",
+            "tried": true,
+            "whyItFailed": "Search did not verify a new disposition in these matters."
+          }
+        ]
+      },
+      {
+        "gap": "The USTR path returned 404. No comprehensive schedule comparison.",
+        "routes": [
+          {
+            "route": "https://ustr.gov/about/policy-offices/press-office/press-releases",
+            "tried": true,
+            "whyItFailed": "Fetch returned 404."
+          },
+          {
+            "route": "November 30 2026 Venezuela assembly repeal final vote US USTR tariffs November 30 court orders immigration subpoena docket 1:26-cv-04054",
+            "tried": true,
+            "whyItFailed": "Search did not verify a new disposition in these matters."
+          }
+        ]
+      },
+      {
+        "gap": "The assembly’s final repeal disposition remains unverified.",
+        "routes": [
+          {
+            "route": "November 30 2026 Venezuela assembly repeal final vote US USTR tariffs November 30 court orders immigration subpoena docket 1:26-cv-04054",
+            "tried": true,
+            "whyItFailed": "Search did not verify a new disposition in these matters."
+          }
+        ]
+      }
+    ],
+    "deviations": [
+      "Focused review. Individual court dockets and direct voter, donor and organizing evidence were not comprehensively checked."
+    ],
+    "propagation": {
+      "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes": [
+        "assessments/issues",
+        "assessments/current"
+      ],
+      "ai-2026-11-29-hassett-defends-huang-reinstatement": [
+        "assessments/issues",
+        "assessments/current"
+      ],
+      "suc-2026-11-29-trump-plays-golf-with-vance": [
+        "assessments/issues",
+        "assessments/current"
+      ],
+      "mid-2026-11-29-himes-seeks-answers-on-starlink": [
+        "assessments/issues",
+        "assessments/current"
+      ],
+      "mid-2026-11-29-epa-publishes-iowa-air-sampling": [
+        "assessments/issues",
+        "assessments/current"
+      ]
+    },
+    "outcome_watch": [
+      {
+        "outcome": "Trump urges Israel to delay Iran strikes",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "Public statement and Yashar response change the political case for restraint. Strike decisions remain open.",
+        "source_receipt_ids": [
+          "9155b259baf23e0e51edfbc7",
+          "ea76f538a49533e5229fa816"
+        ]
+      },
+      {
+        "outcome": "White House defends Jensen Huang’s reinstatement",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "Hassett defended the intervention. The Senate scheduled an export-control hearing.",
+        "source_receipt_ids": [
+          "c279cb3f8ad3bbb068b40fb9",
+          "8e3f67a80e9cd33073a94499",
+          "1853841b94a363bfc202767f"
+        ]
+      },
+      {
+        "outcome": "Spain’s right wins a parliamentary majority",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "PP and Vox have enough seats to govern together. Sánchez stepped down as party leader. Feijóo addressed a broad audience while Abascal emphasized Vox’s leverage. Coalition terms and effects on U.S. policy are open.",
+        "source_receipt_ids": [
+          "6f12fb0216b745def1be6dcd",
+          "7491dc6ef02c823c16871eeb",
+          "e0bc23a40699837c6db5afd0",
+          "7994ae13acbbb659e365c159"
+        ]
+      },
+      {
+        "outcome": "Trump praises JD Vance after a round of golf",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "Continued access and conflicting assessments of Vance’s appeal enter the nominee review.",
+        "source_receipt_ids": [
+          "00e41c67bf2c73b850d410a2",
+          "fdd676920f2e83822f7814be"
+        ]
+      },
+      {
+        "outcome": "Jim Himes calls for Starlink answers",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "Congressional reception is public. Specific Iranian uses and Pentagon knowledge remain disputed.",
+        "source_receipt_ids": [
+          "d52c5d77067195ae618f977c",
+          "6624435ca6b88611e371457d",
+          "ebfd2b4d558edd85bf8700b9",
+          "af2bffca46199b021f378763",
+          "c969c8888c5bdaacb2166976"
+        ]
+      },
+      {
+        "outcome": "EPA’s Iowa air results and outstanding warning records",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "New air measurements refine the exposure assessment. Warning dispatch and receipt remain open.",
+        "source_receipt_ids": [
+          "70f6dfa909aa441e5d40bff3"
+        ]
+      },
+      {
+        "outcome": "OPEC+ defers its next production decision",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "Official statement confirms consultations and a later decision, so a new production target supplies no basis to change the oil-policy assessment.",
+        "source_receipt_ids": [
+          "d4832fe2aa6c0a7bf1b0e3eb"
+        ]
+      },
+      {
+        "outcome": "Swedish parliamentary vote on Ulf Kristersson",
+        "status": "pending",
+        "date": "2026-11-30",
+        "finding": "Centre Party council backed him. The Riksdag calendar listed a vote, and the final parliamentary outcome was not verified.",
+        "source_receipt_ids": [
+          "734be3717cb443b369a2434d",
+          "a9685ba5f59dc835b9531965",
+          "bc0577e83dce981c369a7f4b",
+          "649f9927be49a1a3e08fd1be"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Rodrigo Duterte’s trial opens",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "AP reports a not-guilty plea after the ICC’s scheduled opening. The proceeding supplies no evidence of a change in U.S. policy or a domestic conviction coalition.",
+        "source_receipt_ids": [
+          "37914afcaf57ea483b630de0",
+          "f01d7bf3fbc3b2c32e35f28d"
+        ]
+      },
+      {
+        "outcome": "Aleutian earthquake prompts a tsunami alert",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "The later bulletin reclassified the 7.4 earthquake as information. No change in tracked authority was established.",
+        "source_receipt_ids": [
+          "73f7b0f3185f71a2455d2035",
+          "dd86bc0bbfa7e5bb8b8b6084"
+        ]
+      },
+      {
+        "outcome": "Russian strikes hit Ukrainian energy infrastructure",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "AP reports damage across six regions. Sustained attacks reinforce the infrastructure risk without establishing a new U.S. aid or sanctions decision.",
+        "source_receipt_ids": [
+          "86f0931d1cc82bf0ce0438d1",
+          "9e405ca375214ace3b145906"
+        ]
+      },
+      {
+        "outcome": "Israel approves Gaza stabilization force trial",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "Israel’s announced access and Hamas’s public response leave deployment, execution and political outcomes open. No broader U.S. military change was verified.",
+        "source_receipt_ids": [
+          "73f7b0f3185f71a2455d2035",
+          "af2bffca46199b021f378763"
+        ]
+      },
+      {
+        "outcome": "Democratic groups advance competing border proposals",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "The proposals seek to shape future candidate positions. The reporting established no federal policy change.",
+        "source_receipt_ids": [
+          "76988bfe1e13e8341ecd0b37",
+          "adb4fa5f2e026e6ceb32a547"
+        ]
+      },
+      {
+        "outcome": "Massie floor vote and Drew Lynch records",
+        "status": "unreviewed",
+        "date": "2026-11-30",
+        "finding": "Clerk and committee sources do not establish a new floor vote, production or subpoena.",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "b71a7c9a739c4e10cfecb41b",
+          "8dedc770da6d49fbdda29a2b",
+          "e930b3e6d301b4fceb2ff4d0",
+          "bf7b99460fda81122f7bee3b"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Full FinCEN service restoration",
+        "status": "unreviewed",
+        "date": "2026-11-30",
+        "finding": "Regulator guidance confirms disruption and late-filing relief. Full restoration remains unconfirmed.",
+        "source_receipt_ids": [
+          "4cabc322ad43fe8f147b40f3",
+          "e3b37f6631b41994d7267c33",
+          "8985c926158e9da34661ccec",
+          "57b8a84ab6694138e920f81d",
+          "988ce875af9a67995276e124"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Ballroom donor records",
+        "status": "pending",
+        "date": "2026-11-30",
+        "finding": "Public demands describe the documents lawmakers seek. Production remains unconfirmed.",
+        "source_receipt_ids": [
+          "ba765dfbcab2778bac7f3fc3",
+          "36326e9c55aed13e116da67c"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Formal Commerce GDP inquiry",
+        "status": "unreviewed",
+        "date": "2026-11-30",
+        "finding": "The revision and Trump’s demand have dated sources. The public inspector general index did not establish an inquiry.",
+        "source_receipt_ids": [
+          "45fead2effd4accab514a8b3",
+          "d9835d819a4069616fec72e0",
+          "4543dfa2aa5e31957ad7a6b6"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Lakenheath and Kuwait drone attribution",
+        "status": "unreviewed",
+        "date": "2026-11-30",
+        "finding": "Targeted search did not establish independently verified attribution.",
+        "source_receipt_ids": [
+          "8985c926158e9da34661ccec"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Venezuela assembly repeal disposition",
+        "status": "unreviewed",
+        "date": "2026-11-30",
+        "finding": "Dated search did not establish the assembly’s completed action.",
+        "source_receipt_ids": [
+          "30c2962b63d72b0e63d47887",
+          "3cf95a60db8f7d627ce83a93"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "November 30 U.S. House, Senate and Supreme Court schedules",
+        "status": "pending",
+        "date": "2026-11-30",
+        "finding": "Reviewed calendars and the vote index. Later floor results and court outcomes remain due.",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "403bc5f63fa6bc73c73cd6ad",
+          "b6dea5f8d85bdd4c7e42b75e"
+        ],
+        "next_check": "2026-12-01"
+      },
+      {
+        "outcome": "Xi Jinping invites Kim Jong Un to China for a state visit",
+        "status": "reviewed",
+        "date": "2026-11-30",
+        "finding": "The announcement confirms direct engagement between Beijing and Pyongyang. No new agreement affecting U.S. policy or North Korea’s support for Russia was established.",
+        "source_receipt_ids": [
+          "91d15ca365b2d993a2bd00de",
+          "4f8d3160f6b281fb4bf4b00c"
+        ]
+      }
+    ],
+    "major_news": {
+      "opening": {
+        "source_receipt_ids": [
+          "d37c6146fea3fcd4dffc8eec",
+          "adb4fa5f2e026e6ceb32a547"
+        ],
+        "story_ids": [
+          "spain",
+          "nvidia",
+          "iran",
+          "vance",
+          "opec",
+          "iowa",
+          "border"
+        ]
+      },
+      "closing": {
+        "source_receipt_ids": [
+          "73f7b0f3185f71a2455d2035",
+          "af2bffca46199b021f378763",
+          "adb4fa5f2e026e6ceb32a547"
+        ],
+        "story_ids": [
+          "iran",
+          "nvidia",
+          "spain",
+          "vance",
+          "starlink",
+          "iowa",
+          "opec",
+          "sweden",
+          "duterte",
+          "alaska",
+          "ukraine",
+          "gaza",
+          "border",
+          "records",
+          "fincen",
+          "ballroom",
+          "gdp",
+          "drone",
+          "venezuela",
+          "xi"
+        ]
+      },
+      "stories": {
+        "iran": {
+          "headline": "Trump urges Israel to delay Iran strikes",
+          "status": "reflected",
+          "reason": "Public statement and Yashar response change the political case for restraint. Strike decisions remain open.",
+          "source_receipt_ids": [
+            "9155b259baf23e0e51edfbc7",
+            "ea76f538a49533e5229fa816"
+          ]
+        },
+        "nvidia": {
+          "headline": "White House defends Jensen Huang’s reinstatement",
+          "status": "reflected",
+          "reason": "Hassett defended the intervention. The Senate scheduled an export-control hearing.",
+          "source_receipt_ids": [
+            "c279cb3f8ad3bbb068b40fb9",
+            "8e3f67a80e9cd33073a94499",
+            "1853841b94a363bfc202767f"
+          ]
+        },
+        "spain": {
+          "headline": "Spain’s right wins a parliamentary majority",
+          "status": "held",
+          "reason": "Provisional results give PP and Vox a combined majority. Sánchez resigned as Socialist leader and said he would leave parliament. Feijóo urged supporters to stop insulting Sánchez during his victory speech. Abascal emphasized that Vox’s gains were decisive, signaling leverage before coalition talks. Negotiations and any U.S. policy effects remain open.",
+          "source_receipt_ids": [
+            "6f12fb0216b745def1be6dcd",
+            "7491dc6ef02c823c16871eeb",
+            "e0bc23a40699837c6db5afd0",
+            "7994ae13acbbb659e365c159"
+          ]
+        },
+        "vance": {
+          "headline": "Trump praises JD Vance after a round of golf",
+          "status": "reflected",
+          "reason": "Continued access and conflicting assessments of Vance’s appeal enter the nominee review.",
+          "source_receipt_ids": [
+            "00e41c67bf2c73b850d410a2",
+            "fdd676920f2e83822f7814be"
+          ]
+        },
+        "starlink": {
+          "headline": "Jim Himes calls for Starlink answers",
+          "status": "reflected",
+          "reason": "Congressional reception is public. Specific Iranian uses and Pentagon knowledge remain disputed.",
+          "source_receipt_ids": [
+            "d52c5d77067195ae618f977c",
+            "6624435ca6b88611e371457d",
+            "ebfd2b4d558edd85bf8700b9",
+            "af2bffca46199b021f378763",
+            "c969c8888c5bdaacb2166976"
+          ]
+        },
+        "iowa": {
+          "headline": "EPA’s Iowa air results and outstanding warning records",
+          "status": "reflected",
+          "reason": "New air measurements refine the exposure assessment. Warning dispatch and receipt remain open.",
+          "source_receipt_ids": [
+            "70f6dfa909aa441e5d40bff3"
+          ]
+        },
+        "opec": {
+          "headline": "OPEC+ defers its next production decision",
+          "status": "held",
+          "reason": "Official statement confirms consultations and a later decision, so a new production target supplies no basis to change the oil-policy assessment.",
+          "source_receipt_ids": [
+            "d4832fe2aa6c0a7bf1b0e3eb"
+          ]
+        },
+        "sweden": {
+          "headline": "Swedish parliamentary vote on Ulf Kristersson",
+          "status": "pending",
+          "reason": "Centre Party council backed him. The Riksdag calendar listed a vote, and the final parliamentary outcome was not verified.",
+          "source_receipt_ids": [
+            "734be3717cb443b369a2434d",
+            "a9685ba5f59dc835b9531965",
+            "bc0577e83dce981c369a7f4b",
+            "649f9927be49a1a3e08fd1be"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "duterte": {
+          "headline": "Rodrigo Duterte’s trial opens",
+          "status": "held",
+          "reason": "AP reports a not-guilty plea after the ICC’s scheduled opening. The proceeding supplies no evidence of a change in U.S. policy or a domestic conviction coalition.",
+          "source_receipt_ids": [
+            "37914afcaf57ea483b630de0",
+            "f01d7bf3fbc3b2c32e35f28d"
+          ]
+        },
+        "alaska": {
+          "headline": "Aleutian earthquake prompts a tsunami alert",
+          "status": "held",
+          "reason": "The later bulletin reclassified the 7.4 earthquake as information. No change in tracked authority was established.",
+          "source_receipt_ids": [
+            "73f7b0f3185f71a2455d2035",
+            "dd86bc0bbfa7e5bb8b8b6084"
+          ]
+        },
+        "ukraine": {
+          "headline": "Russian strikes hit Ukrainian energy infrastructure",
+          "status": "held",
+          "reason": "AP reports damage across six regions. Sustained attacks reinforce the infrastructure risk without establishing a new U.S. aid or sanctions decision.",
+          "source_receipt_ids": [
+            "86f0931d1cc82bf0ce0438d1",
+            "9e405ca375214ace3b145906"
+          ]
+        },
+        "gaza": {
+          "headline": "Israel approves Gaza stabilization force trial",
+          "status": "held",
+          "reason": "Israel’s announced access and Hamas’s public response leave deployment, execution and political outcomes open. No broader U.S. military change was verified.",
+          "source_receipt_ids": [
+            "73f7b0f3185f71a2455d2035",
+            "af2bffca46199b021f378763"
+          ]
+        },
+        "border": {
+          "headline": "Democratic groups advance competing border proposals",
+          "status": "held",
+          "reason": "The proposals seek to shape future candidate positions. The reporting established no federal policy change.",
+          "source_receipt_ids": [
+            "76988bfe1e13e8341ecd0b37",
+            "adb4fa5f2e026e6ceb32a547"
+          ]
+        },
+        "records": {
+          "headline": "Massie floor vote and Drew Lynch records",
+          "status": "unverified",
+          "reason": "Clerk and committee sources do not establish a new floor vote, production or subpoena.",
+          "source_receipt_ids": [
+            "724c6ce8cf804d694b3be475",
+            "b71a7c9a739c4e10cfecb41b",
+            "8dedc770da6d49fbdda29a2b",
+            "e930b3e6d301b4fceb2ff4d0",
+            "bf7b99460fda81122f7bee3b"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "fincen": {
+          "headline": "Full FinCEN service restoration",
+          "status": "unverified",
+          "reason": "Regulator guidance confirms disruption and late-filing relief. Full restoration remains unconfirmed.",
+          "source_receipt_ids": [
+            "4cabc322ad43fe8f147b40f3",
+            "e3b37f6631b41994d7267c33",
+            "8985c926158e9da34661ccec",
+            "57b8a84ab6694138e920f81d",
+            "988ce875af9a67995276e124"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "ballroom": {
+          "headline": "Ballroom donor records",
+          "status": "pending",
+          "reason": "Public demands describe the documents lawmakers seek. Production remains unconfirmed.",
+          "source_receipt_ids": [
+            "ba765dfbcab2778bac7f3fc3",
+            "36326e9c55aed13e116da67c"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "gdp": {
+          "headline": "Formal Commerce GDP inquiry",
+          "status": "unverified",
+          "reason": "The revision and Trump’s demand have dated sources. The public inspector general index did not establish an inquiry.",
+          "source_receipt_ids": [
+            "45fead2effd4accab514a8b3",
+            "d9835d819a4069616fec72e0",
+            "4543dfa2aa5e31957ad7a6b6"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "drone": {
+          "headline": "Lakenheath and Kuwait drone attribution",
+          "status": "unverified",
+          "reason": "Targeted search did not establish independently verified attribution.",
+          "source_receipt_ids": [
+            "8985c926158e9da34661ccec"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "venezuela": {
+          "headline": "Venezuela assembly repeal disposition",
+          "status": "unverified",
+          "reason": "Dated search did not establish the assembly’s completed action.",
+          "source_receipt_ids": [
+            "30c2962b63d72b0e63d47887",
+            "3cf95a60db8f7d627ce83a93"
+          ],
+          "next_check": "2026-12-01"
+        },
+        "xi": {
+          "headline": "Xi Jinping invites Kim Jong Un to China for a state visit",
+          "status": "held",
+          "reason": "The announcement confirms direct engagement between Beijing and Pyongyang. No new agreement affecting U.S. policy or North Korea’s support for Russia was established.",
+          "source_receipt_ids": [
+            "91d15ca365b2d993a2bd00de",
+            "4f8d3160f6b281fb4bf4b00c"
+          ]
+        }
+      }
+    }
+  },
+  "reviewed_episode_ids": [
+    "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes",
+    "ai-2026-11-29-hassett-defends-huang-reinstatement",
+    "suc-2026-11-29-trump-plays-golf-with-vance",
+    "mid-2026-11-29-himes-seeks-answers-on-starlink",
+    "mid-2026-11-29-epa-publishes-iowa-air-sampling"
+  ],
+  "changed_entries": [
+    "Added five episodes covering Trump’s Iran remarks and Vance outing, Hassett’s Nvidia defense, Himes’s Starlink remarks and the Iowa air results.",
+    "Updated the current assessment and four issue summaries.",
+    "Appended linked daily nomination and personnel reviews and updated the Guilfoyle records follow-up."
+  ],
+  "unresolved_claims": [
+    "Swedish parliamentary vote on Ulf Kristersson",
+    "Massie floor vote and Drew Lynch records",
+    "Full FinCEN service restoration",
+    "Ballroom donor records",
+    "Formal Commerce GDP inquiry",
+    "Lakenheath and Kuwait drone attribution",
+    "Venezuela assembly repeal disposition"
+  ],
+  "evidence_needed": [
+    "Committee letters or votes, published inquiry notices, site results and advance warning records, and evidence of voter and organizer response."
+  ],
+  "assessment_audit": {
+    "major_developments": [
+      {
+        "finding": "Trump urges Israel to delay new Iran strikes until it has a government with a clear mandate",
+        "event_ids": [
+          "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/IRN",
+          "assessments/current"
+        ],
+        "reason": "My reading: Trump’s statement gives Eisenkot a public argument against a caretaker government launching strikes. It puts pressure on Netanyahu without establishing a new U.S. order or Israeli decision."
+      },
+      {
+        "finding": "Kevin Hassett defends White House role in Jensen Huang’s return to Nvidia",
+        "event_ids": [
+          "ai-2026-11-29-hassett-defends-huang-reinstatement"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI",
+          "assessments/current"
+        ],
+        "reason": "My reading: The White House’s defense gives senators an opening to ask what officials verified before intervening. The testimony may clarify how the government and Nvidia enforced chip restrictions."
+      },
+      {
+        "finding": "Trump praises Vice President JD Vance after the two play golf in Florida",
+        "event_ids": [
+          "suc-2026-11-29-trump-plays-golf-with-vance"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/SUC",
+          "assessments/current"
+        ],
+        "reason": "My reading: Visible time with Trump helps Vance answer speculation about a personal break. The interviews show debate among political insiders about his appeal, with voter and organizer responses still unclear."
+      },
+      {
+        "finding": "Representative Jim Himes calls for SpaceX to explain reported Iranian use of Starlink",
+        "event_ids": [
+          "mid-2026-11-29-himes-seeks-answers-on-starlink"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID",
+          "assessments/current"
+        ],
+        "reason": "My reading: Himes can turn public criticism into committee questions in January. His remarks give lawmakers a specific issue to pursue without establishing misconduct or a new proceeding against a Pentagon official."
+      },
+      {
+        "finding": "EPA reports no airborne lead detected by monitors after the Army’s Iowa detonation",
+        "event_ids": [
+          "mid-2026-11-29-epa-publishes-iowa-air-sampling"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID",
+          "assessments/current"
+        ],
+        "reason": "My reading: The air measurements narrow the immediate exposure concern at the monitored sites. Officials still need dated dispatch and receipt records to answer criticism about warning residents."
+      }
+    ],
+    "issue_coverage": {
+      "AI": {
+        "status": "reviewed",
+        "reason": "Confirmed the Nvidia hearing and reviewed Hassett’s defense."
+      },
+      "EPS": {
+        "status": "carried",
+        "reason": "Production and a floor vote remain open."
+      },
+      "FED": {
+        "status": "carried",
+        "reason": "FinCEN restoration and a formal Commerce inquiry remain open."
+      },
+      "IMM": {
+        "status": "carried",
+        "reason": "Advocacy proposals were sampled. The district docket and interim relief remain unverified."
+      },
+      "IRN": {
+        "status": "reviewed",
+        "reason": "Read Trump’s direct remarks and the Israeli response."
+      },
+      "MID": {
+        "status": "reviewed",
+        "reason": "Reviewed House procedure, Starlink oversight and Iowa air data."
+      },
+      "RUS": {
+        "status": "reviewed",
+        "reason": "Reviewed reported attacks on Ukraine’s power infrastructure."
+      },
+      "SUC": {
+        "status": "reviewed",
+        "reason": "Checked Trump and Vance’s public appearance and attributed assessments of Vance’s appeal."
+      },
+      "TAR": {
+        "status": "carried",
+        "reason": "Recovered the correct USTR press release index after the first path returned 404. The review did not compare tariff schedules."
+      },
+      "VEN": {
+        "status": "carried",
+        "reason": "The assembly’s final repeal disposition remains unverified."
+      }
+    },
+    "summary_changed": true,
+    "summary_reason": "Trump’s public position on an Israeli strike and the upcoming scrutiny of Nvidia and SpaceX are the clearest new constraints and questions. Earlier court and agency decisions still apply.",
+    "dated_assumptions": [
+      {
+        "assumption": "Trump urges Israel to delay Iran strikes",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "Public statement and Yashar response change the political case for restraint. Strike decisions remain open."
+      },
+      {
+        "assumption": "White House defends Jensen Huang’s reinstatement",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "Hassett defended the intervention. The Senate scheduled an export-control hearing."
+      },
+      {
+        "assumption": "Spain’s right wins a parliamentary majority",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "PP and Vox have enough seats to govern together. Sánchez stepped down as party leader. Feijóo addressed a broad audience while Abascal emphasized Vox’s leverage. Coalition terms and effects on U.S. policy are open."
+      },
+      {
+        "assumption": "Trump praises JD Vance after a round of golf",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "Continued access and conflicting assessments of Vance’s appeal enter the nominee review."
+      },
+      {
+        "assumption": "Jim Himes calls for Starlink answers",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "Congressional reception is public. Specific Iranian uses and Pentagon knowledge remain disputed."
+      },
+      {
+        "assumption": "EPA’s Iowa air results and outstanding warning records",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "New air measurements refine the exposure assessment. Warning dispatch and receipt remain open."
+      },
+      {
+        "assumption": "OPEC+ defers its next production decision",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "Official statement confirms consultations and a later decision, so a new production target supplies no basis to change the oil-policy assessment."
+      },
+      {
+        "assumption": "Swedish parliamentary vote on Ulf Kristersson",
+        "date": "2026-11-30",
+        "status": "pending",
+        "reason": "Centre Party council backed him. The Riksdag calendar listed a vote, and the final parliamentary outcome was not verified."
+      },
+      {
+        "assumption": "Rodrigo Duterte’s trial opens",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "AP reports a not-guilty plea after the ICC’s scheduled opening. The proceeding supplies no evidence of a change in U.S. policy or a domestic conviction coalition."
+      },
+      {
+        "assumption": "Aleutian earthquake prompts a tsunami alert",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "The later bulletin reclassified the 7.4 earthquake as information. No change in tracked authority was established."
+      },
+      {
+        "assumption": "Russian strikes hit Ukrainian energy infrastructure",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "AP reports damage across six regions. Sustained attacks reinforce the infrastructure risk without establishing a new U.S. aid or sanctions decision."
+      },
+      {
+        "assumption": "Israel approves Gaza stabilization force trial",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "Israel’s announced access and Hamas’s public response leave deployment, execution and political outcomes open. No broader U.S. military change was verified."
+      },
+      {
+        "assumption": "Democratic groups advance competing border proposals",
+        "date": "2026-11-30",
+        "status": "verified",
+        "reason": "The proposals seek to shape future candidate positions. The reporting established no federal policy change."
+      },
+      {
+        "assumption": "Massie floor vote and Drew Lynch records",
+        "date": "2026-11-30",
+        "status": "unreviewed",
+        "reason": "Clerk and committee sources do not establish a new floor vote, production or subpoena."
+      },
+      {
+        "assumption": "Full FinCEN service restoration",
+        "date": "2026-11-30",
+        "status": "unreviewed",
+        "reason": "Regulator guidance confirms disruption and late-filing relief. Full restoration remains unconfirmed."
+      },
+      {
+        "assumption": "Ballroom donor records",
+        "date": "2026-11-30",
+        "status": "pending",
+        "reason": "Public demands describe the documents lawmakers seek. Production remains unconfirmed."
+      },
+      {
+        "assumption": "Formal Commerce GDP inquiry",
+        "date": "2026-11-30",
+        "status": "unreviewed",
+        "reason": "The revision and Trump’s demand have dated sources. The public inspector general index did not establish an inquiry."
+      },
+      {
+        "assumption": "Lakenheath and Kuwait drone attribution",
+        "date": "2026-11-30",
+        "status": "unreviewed",
+        "reason": "Targeted search did not establish independently verified attribution."
+      },
+      {
+        "assumption": "Venezuela assembly repeal disposition",
+        "date": "2026-11-30",
+        "status": "unreviewed",
+        "reason": "Dated search did not establish the assembly’s completed action."
+      },
+      {
+        "assumption": "November 30 U.S. House, Senate and Supreme Court schedules",
+        "date": "2026-11-30",
+        "status": "pending",
+        "reason": "Reviewed calendars and the vote index. Later floor results and court outcomes remain due."
+      }
+    ],
+    "challenges": [
+      {
+        "alternative": "The outing signals a 2028 endorsement.",
+        "finding": "Trump described the outing and said the nomination was not discussed.",
+        "consequence": "Record visible access and hold any endorsement inference."
+      }
+    ]
+  },
+  "research_review": {
+    "standard": "question_review_v1",
+    "priorities": [
+      {
+        "id": "iowa-disposal",
+        "question": "What changed in Iowa’s air measurements and warning record?",
+        "importance": "The answer could change which official can protect or reverse the current decision.",
+        "affected_assessments": [
+          "assessments/current"
+        ],
+        "current_answer": "EPA’s air results narrow the exposure concern at monitored sites. Warning timing is still open.",
+        "explanations": [
+          {
+            "explanation": "EPA’s air results narrow the exposure concern at monitored sites. Warning timing is still open.",
+            "weight": "dominant",
+            "reason": "Direct measurements cover specified sites and periods. Earlier official notices and warnings to residents may have reached different people.",
+            "discriminating_observation": "Check EPA and local records for site-specific results and dated warning receipts."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Check EPA and local records for site-specific results and dated warning receipts.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "Direct measurements cover specified sites and periods. Earlier official notices and warnings to residents may have reached different people.",
+            "assessment_effect": "Recheck authority, implementation and political responsibility."
+          }
+        ],
+        "status": "partial",
+        "outcome": "EPA’s air results narrow the exposure concern at monitored sites. Warning timing is still open.",
+        "next_action": "Check EPA and local records for site-specific results and dated warning receipts.",
+        "next_check": "2026-12-01",
+        "source_receipt_ids": [
+          "70f6dfa909aa441e5d40bff3"
+        ]
+      },
+      {
+        "id": "eps-records",
+        "question": "Has Massie secured a floor vote or has Drew Lynch produced records?",
+        "importance": "The answer could change which official can protect or reverse the current decision.",
+        "affected_assessments": [
+          "assessments/current"
+        ],
+        "current_answer": "The latest public checks confirm the request and petition activity. The vote and records production remain open.",
+        "explanations": [
+          {
+            "explanation": "The latest public checks confirm the request and petition activity. The vote and records production remain open.",
+            "weight": "dominant",
+            "reason": "Floor votes would appear in the Clerk’s index, while private production could precede a public committee notice.",
+            "discriminating_observation": "Check the next House floor record and Oversight production or subpoena notices."
+          },
+          {
+            "explanation": "Lynch may have supplied documents privately.",
+            "weight": "credible",
+            "reason": "Requests can be answered privately and the release index only reveals public committee actions.",
+            "discriminating_observation": "A committee receipt or confirmation from Lynch."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Check the next House floor record and Oversight production or subpoena notices.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "Floor votes would appear in the Clerk’s index, while private production could precede a public committee notice.",
+            "assessment_effect": "Recheck authority, implementation and political responsibility."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The latest public checks confirm the request and petition activity. The vote and records production remain open.",
+        "next_action": "Check the next House floor record and Oversight production or subpoena notices.",
+        "next_check": "2026-12-01",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "b71a7c9a739c4e10cfecb41b",
+          "8dedc770da6d49fbdda29a2b",
+          "e930b3e6d301b4fceb2ff4d0",
+          "bf7b99460fda81122f7bee3b"
+        ]
+      },
+      {
+        "id": "israel-coalition",
+        "question": "Can Israel’s caretaker government secure U.S. backing for renewed strikes?",
+        "importance": "The answer could change which official can protect or reverse the current decision.",
+        "affected_assessments": [
+          "assessments/current"
+        ],
+        "current_answer": "Trump publicly urged Israel to wait for a government with a clear mandate before striking Iran again. Eisenkot’s party welcomed the remarks.",
+        "explanations": [
+          {
+            "explanation": "Trump publicly urged Israel to wait for a government with a clear mandate before striking Iran again. Eisenkot’s party welcomed the remarks.",
+            "weight": "dominant",
+            "reason": "Public remarks and party reception directly establish the political constraint. Reports about Netanyahu’s private motives are attributed and indirect.",
+            "discriminating_observation": "Check for a governing coalition, cabinet decision or changed U.S. orders."
+          },
+          {
+            "explanation": "Netanyahu may be using the strike debate to gain time in coalition bargaining.",
+            "weight": "credible",
+            "reason": "Axios attributed that reading to officials, and the coalition talks stalled. The public evidence also supports a genuine security dispute.",
+            "discriminating_observation": "A documented decision connecting a strike to transfer of power."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Check for a governing coalition, cabinet decision or changed U.S. orders.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "Public remarks and party reception directly establish the political constraint. Reports about Netanyahu’s private motives are attributed and indirect.",
+            "assessment_effect": "Recheck authority, implementation and political responsibility."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Trump publicly urged Israel to wait for a government with a clear mandate before striking Iran again. Eisenkot’s party welcomed the remarks.",
+        "next_action": "Check for a governing coalition, cabinet decision or changed U.S. orders.",
+        "next_check": "2026-12-01",
+        "source_receipt_ids": [
+          "9155b259baf23e0e51edfbc7",
+          "ea76f538a49533e5229fa816"
+        ]
+      },
+      {
+        "id": "space-contractor",
+        "question": "Can congressional oversight reach the use of commercial satellite terminals in war?",
+        "importance": "The answer could change which official can protect or reverse the current decision.",
+        "affected_assessments": [
+          "assessments/current"
+        ],
+        "current_answer": "Incoming Intelligence chair Jim Himes publicly identified SpaceX as a target for questions. The account of what Hegseth knew is disputed.",
+        "explanations": [
+          {
+            "explanation": "Incoming Intelligence chair Jim Himes publicly identified SpaceX as a target for questions. The account of what Hegseth knew is disputed.",
+            "weight": "dominant",
+            "reason": "Himes’s remarks supply a public agenda signal. A provider’s exposure and an official’s responsibility require separate evidence.",
+            "discriminating_observation": "Look for a committee letter, a named witness or contemporaneous Pentagon records."
+          },
+          {
+            "explanation": "This could remain ordinary fact-finding without a personnel consequence.",
+            "weight": "credible",
+            "reason": "Himes singled out SpaceX and announced no articles or vote.",
+            "discriminating_observation": "Look for who receives document demands and who commits to an impeachment vote."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Look for a committee letter, a named witness or contemporaneous Pentagon records.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "Himes’s remarks supply a public agenda signal. A provider’s exposure and an official’s responsibility require separate evidence.",
+            "assessment_effect": "Recheck authority, implementation and political responsibility."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Incoming Intelligence chair Jim Himes publicly identified SpaceX as a target for questions. The account of what Hegseth knew is disputed.",
+        "next_action": "Look for a committee letter, a named witness or contemporaneous Pentagon records.",
+        "next_check": "2026-12-01",
+        "source_receipt_ids": [
+          "d52c5d77067195ae618f977c",
+          "6624435ca6b88611e371457d",
+          "af2bffca46199b021f378763",
+          "ebfd2b4d558edd85bf8700b9",
+          "c969c8888c5bdaacb2166976"
+        ]
+      },
+      {
+        "id": "vance-access",
+        "question": "Does Trump’s public contact with Vance answer concerns about his 2028 appeal?",
+        "importance": "The answer could change which official can protect or reverse the current decision.",
+        "affected_assessments": [
+          "assessments/current"
+        ],
+        "current_answer": "The outing shows continued access. The Atlantic interviews show competing insider assessments with no measured voter shift.",
+        "explanations": [
+          {
+            "explanation": "The outing shows continued access. The Atlantic interviews show competing insider assessments with no measured voter shift.",
+            "weight": "dominant",
+            "reason": "Trump spoke publicly and an Ohio party official defended Vance. An unnamed strategist questioned his chances outside the primary.",
+            "discriminating_observation": "Check comparable primary and general-election questions and observable recruiting decisions."
+          },
+          {
+            "explanation": "Trump’s praise and private concerns can coexist if insiders see Vance as stronger in a primary than in a general election.",
+            "weight": "credible",
+            "reason": "The reported concerns come from one strategist and an identified Ohio official offered a different assessment.",
+            "discriminating_observation": "Compare like-for-like voter surveys and commitments by organizers outside Ohio."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Check comparable primary and general-election questions and observable recruiting decisions.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "Trump spoke publicly and an Ohio party official defended Vance. An unnamed strategist questioned his chances outside the primary.",
+            "assessment_effect": "Recheck authority, implementation and political responsibility."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The outing shows continued access. The Atlantic interviews show competing insider assessments with no measured voter shift.",
+        "next_action": "Check comparable primary and general-election questions and observable recruiting decisions.",
+        "next_check": "2026-12-01",
+        "source_receipt_ids": [
+          "00e41c67bf2c73b850d410a2",
+          "fdd676920f2e83822f7814be"
+        ]
+      }
+    ],
+    "prior_dispositions": {
+      "iowa-disposal": "Continued with newly published EPA results.",
+      "cloud-accountability": "Targeted search found no new damage assessment. Keep the prior limits on the reported containment and check for a named official account.",
+      "gdp-revision": "Refreshed the release schedule and inspector general index. Formal inquiry still unverified.",
+      "epstein-records-catchup": "Continued with the floor vote and Lynch records priority."
+    },
+    "coverage_debt": {
+      "AI": {
+        "last_verified": "2026-11-30",
+        "next_action": "Refresh official decisions and the unresolved checks.",
+        "next_check": "2026-12-01",
+        "reason": "Confirmed the Nvidia hearing and reviewed Hassett’s defense."
+      },
+      "EPS": {
+        "last_verified": "2026-11-19",
+        "next_action": "Refresh Clerk and Oversight indexes.",
+        "next_check": "2026-12-01",
+        "reason": "Production and a floor vote remain open.",
+        "escalation": "Directly checked congressional indexes to catch up on records and vote procedure.",
+        "attempt_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "b71a7c9a739c4e10cfecb41b",
+          "8dedc770da6d49fbdda29a2b",
+          "e930b3e6d301b4fceb2ff4d0"
+        ]
+      },
+      "FED": {
+        "last_verified": "2026-11-29",
+        "next_action": "Refresh FinCEN, the release schedule and the inspector general index.",
+        "next_check": "2026-12-01",
+        "reason": "FinCEN restoration and a formal Commerce inquiry remain open."
+      },
+      "IMM": {
+        "last_verified": "2026-11-28",
+        "next_action": "Check the actual district docket and new executive orders.",
+        "next_check": "2026-12-01",
+        "reason": "Advocacy proposals were sampled. The district docket and interim relief remain unverified."
+      },
+      "IRN": {
+        "last_verified": "2026-11-30",
+        "next_action": "Refresh official decisions and the unresolved checks.",
+        "next_check": "2026-12-01",
+        "reason": "Read Trump’s direct remarks and the Israeli response."
+      },
+      "MID": {
+        "last_verified": "2026-11-30",
+        "next_action": "Refresh official decisions and the unresolved checks.",
+        "next_check": "2026-12-01",
+        "reason": "Reviewed House procedure, Starlink oversight and Iowa air data."
+      },
+      "RUS": {
+        "last_verified": "2026-11-30",
+        "next_action": "Refresh official decisions and the unresolved checks.",
+        "next_check": "2026-12-01",
+        "reason": "Reviewed reported attacks on Ukraine’s power infrastructure."
+      },
+      "SUC": {
+        "last_verified": "2026-11-30",
+        "next_action": "Refresh official decisions and the unresolved checks.",
+        "next_check": "2026-12-01",
+        "reason": "Checked Trump and Vance’s public appearance and attributed assessments of Vance’s appeal."
+      },
+      "TAR": {
+        "last_verified": "2026-11-27",
+        "next_action": "Check the current USTR index and Federal Register.",
+        "next_check": "2026-12-01",
+        "reason": "Recovered the correct USTR press release index after the first path returned 404. The review did not compare tariff schedules."
+      },
+      "VEN": {
+        "last_verified": "2026-11-28",
+        "next_action": "Find the Assembly’s vote or gazette publication.",
+        "next_check": "2026-12-01",
+        "reason": "The assembly’s final repeal disposition remains unverified."
+      }
+    },
+    "discovery_question": "Can congressional oversight reach the use of commercial satellite terminals in war?",
+    "discovery_disposition": "Incoming Intelligence chair Jim Himes publicly identified SpaceX as a target for questions. The account of what Hegseth knew is disputed.",
+    "premise_reconciliation": "Used current assessments and dated episodes. Kept executive advice distinct from military orders, oversight from proceedings, and access from endorsements. Checked both news scans and retained coverage gaps without changing held odds. The Starlink account and the Pentagon’s response leave responsibility contested. No fresh damage report confirmed whether the Pentagon’s actions in the Air Force cloud incident restored all affected operations.",
+    "source_receipts": [
+      {
+        "kind": "source",
+        "value": "https://river-country-ncn.producer.immergo.tv/story/370532316/ap-news-summary-at-1211-am-est",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Wire scan surfaced Spain, Nvidia and failed Israeli unity talks.",
+        "reporting_origin": "Associated Press",
+        "id": "d37c6146fea3fcd4dffc8eec"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/newsletters/axios-am-3175e63e-7e24-4bd2-af29-86a637b8fe75",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Morning scan and refresh surfaced Iran, Nvidia, Spain, Trump and Vance, and Democratic immigration proposals.",
+        "reporting_origin": "Axios",
+        "id": "adb4fa5f2e026e6ceb32a547"
+      },
+      {
+        "kind": "source",
+        "value": "https://mobil.aa.com.tr/en/world/morning-briefing-nov-30-2026/4142481",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Closing scan surfaced Alaska tsunami alert, Gaza force and Starlink.",
+        "reporting_origin": "Anadolu",
+        "id": "73f7b0f3185f71a2455d2035"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Updated Middle East roundup reported Hamas response to Gaza force and Iran’s Starlink statement.",
+        "reporting_origin": "Associated Press",
+        "id": "af2bffca46199b021f378763"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Direct Trump interview, attributed Israeli and US accounts and public Yashar reaction.",
+        "reporting_origin": "Axios",
+        "id": "9155b259baf23e0e51edfbc7"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/ab7a16233495af365228392d626d5dfb",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Unity talks ended without agreement.",
+        "reporting_origin": "Associated Press",
+        "id": "ea76f538a49533e5229fa816"
+      },
+      {
+        "kind": "source",
+        "value": "https://efe.com/english/latest-news/2026-11-30/spain-election-pp-wins-majority-vox/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Provisional returns give PP and Vox a combined majority.",
+        "reporting_origin": "EFE",
+        "id": "6f12fb0216b745def1be6dcd"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/a28f1964d1f2be3d8231b1cec95be3b3",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Sánchez resigned as Socialist leader and said he would leave parliament.",
+        "reporting_origin": "Associated Press",
+        "id": "7491dc6ef02c823c16871eeb"
+      },
+      {
+        "kind": "source",
+        "value": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Election-night statements and coalition incentives visible in extracts.",
+        "reporting_origin": "TIME",
+        "id": "e0bc23a40699837c6db5afd0"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.opec.org/pr-detail/2063628-29-november-2026.html",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Ministerial statement deferred a decision on subsequent output levels until June 6 or earlier if conditions permit.",
+        "reporting_origin": "OPEC",
+        "id": "d4832fe2aa6c0a7bf1b0e3eb"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "White House confirmed golf. Trump publicly praised Vance and said they did not discuss 2028.",
+        "reporting_origin": "Associated Press",
+        "id": "00e41c67bf2c73b850d410a2"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Interviews document private electability concerns and named Ohio party support, without a representative sample.",
+        "reporting_origin": "The Atlantic",
+        "id": "fdd676920f2e83822f7814be"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Hassett defended White House involvement in Huang’s return and minimized security concerns.",
+        "reporting_origin": "CBS News",
+        "id": "c279cb3f8ad3bbb068b40fb9"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "December 3 hearing lists Jensen Huang on export controls.",
+        "reporting_origin": "Senate Banking Committee",
+        "id": "8e3f67a80e9cd33073a94499"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/770bcfe4050976939bccb297a14ebb4b",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Hassett defense and anticipated bipartisan questioning.",
+        "reporting_origin": "Associated Press",
+        "id": "1853841b94a363bfc202767f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-update-latest-sample-results-received-regarding-armys",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "EPA published post-blast air data with 30 hours of nondetections at monitored sites.",
+        "reporting_origin": "Environmental Protection Agency",
+        "id": "70f6dfa909aa441e5d40bff3"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us//",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Original account attributed reported unauthorized Iranian military use to unnamed sources.",
+        "reporting_origin": "The Washington Post",
+        "id": "d52c5d77067195ae618f977c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Reported public demand for answers from incoming House Intelligence chair Jim Himes.",
+        "reporting_origin": "The Washington Post",
+        "id": "6624435ca6b88611e371457d"
+      },
+      {
+        "kind": "query",
+        "value": "site:cnn.com TRANSCRIPTS November 29 2026 State Union Jim Himes Starlink Musk",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "blocked",
+        "result": "Robots restriction prevented review of original transcript. Washington Post attributed the on-air remarks.",
+        "reporting_origin": "CNN",
+        "id": "ebfd2b4d558edd85bf8700b9"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/evs/2026/roll317",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "November 10 Hegseth resolution roll call, previously verified as referral.",
+        "reporting_origin": "House Clerk",
+        "id": "769539f5a9bc4bded1e1305c"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/Votes",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Public floor vote index checked for a fresh disposition.",
+        "reporting_origin": "House Clerk",
+        "id": "724c6ce8cf804d694b3be475"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/DischargePetition/2026083127?Page=3",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Petition index checked separately from floor votes.",
+        "reporting_origin": "House Clerk",
+        "id": "b71a7c9a739c4e10cfecb41b"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/letters",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Public letters include October 30 Lynch request and do not establish production.",
+        "reporting_origin": "House Oversight Democrats",
+        "id": "8dedc770da6d49fbdda29a2b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.govinfo.gov/content/pkg/CCAL-119scal-2026-11-30/html/CCAL-119scal-2026-11-30-pt0.htm",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Senate calendar for November 30.",
+        "reporting_origin": "Government Publishing Office",
+        "id": "403bc5f63fa6bc73c73cd6ad"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Argument session begins November 30.",
+        "reporting_origin": "U.S. Supreme Court",
+        "id": "b6dea5f8d85bdd4c7e42b75e"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/releases/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Administration release index checked for formal actions.",
+        "reporting_origin": "White House",
+        "id": "e08aaa051ff8e9d8d2f5fc87"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.oig.doc.gov",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Public index checked for a formal GDP inquiry.",
+        "reporting_origin": "Commerce Inspector General",
+        "id": "45fead2effd4accab514a8b3"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.bea.gov/news/schedule",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Release schedule checked separately from inquiry.",
+        "reporting_origin": "Bureau of Economic Analysis",
+        "id": "d9835d819a4069616fec72e0"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.fincen.gov",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Public site checked for service restoration.",
+        "reporting_origin": "FinCEN",
+        "id": "4cabc322ad43fe8f147b40f3"
+      },
+      {
+        "kind": "source",
+        "value": "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Relief for late reporting due to disrupted FinCEN transmission service.",
+        "reporting_origin": "Office of the Comptroller of the Currency",
+        "id": "e3b37f6631b41994d7267c33"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/4912533fb7e183204bdc1ee62f28a49e",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Trial opened and Duterte pleaded not guilty.",
+        "reporting_origin": "Associated Press",
+        "id": "37914afcaf57ea483b630de0"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.icc-cpi.int/news/trial-case-prosecutor-v-rodrigo-roa-duterte-open-30-november",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Court notice established opening schedule.",
+        "reporting_origin": "International Criminal Court",
+        "id": "f01d7bf3fbc3b2c32e35f28d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.aftonbladet.se/nyheter/a/xJ33nX/kallor-fran-insidan-anklagade-nej-sidan-for-lackor",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Party council backed Kristersson 36–23.",
+        "reporting_origin": "Aftonbladet",
+        "id": "734be3717cb443b369a2434d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.riksdagen.se/sv/aktuellt/kalendersida/kalenderhandelse/ovrigt-kammaren/2026/nov/30/provning-av-talmannens-forslag-till-statsminister_rdhec120261130zz1tt/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Scheduled vote, without confirmed disposition in this review.",
+        "reporting_origin": "Riksdag",
+        "id": "a9685ba5f59dc835b9531965"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.tsunami.gov/php/esri.php?format=json&p=t",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Later bulletin reclassified the Aleutian earthquake event as information.",
+        "reporting_origin": "National Tsunami Warning Center",
+        "id": "dd86bc0bbfa7e5bb8b8b6084"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/8cc882d6e15214e161dbd3990936a6f3",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Officials reported overnight attacks on energy sites across six regions.",
+        "reporting_origin": "Associated Press",
+        "id": "86f0931d1cc82bf0ce0438d1"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/30/democrats-border-immigration-asylum",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Policy groups are making competing proposals to prospective Democratic candidates.",
+        "reporting_origin": "Axios",
+        "id": "76988bfe1e13e8341ecd0b37"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.blumenthal.senate.gov/newsroom/press/release/blumenthal-and-schiff-demand-answers-from-lobbyists-funneling-corporate-donations-to-trump-ballroom",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Public demand establishes records sought, without confirming production.",
+        "reporting_origin": "Senator Richard Blumenthal",
+        "id": "ba765dfbcab2778bac7f3fc3"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Iowa EPA blast water Cloud One Air Force Commerce GDP OIG Lynch Oversight Blumenthal ballroom",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Search returned no new Cloud One damage assessment or confirmed production.",
+        "reporting_origin": "Web search",
+        "id": "36326e9c55aed13e116da67c"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Centre Party Sweden coalition decision RAF Lakenheath Kuwait drone attribution FinCEN restored",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Search did not establish drone attribution or full service restoration.",
+        "reporting_origin": "Web search",
+        "id": "8985c926158e9da34661ccec"
+      },
+      {
+        "kind": "query",
+        "value": "site:massie.house.gov OR site:oversightdemocrats.house.gov November 30 2026 Epstein Drew Lynch Guilfoyle discharge records November Congress",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Search recovered dated letters but no newly verified response.",
+        "reporting_origin": "Web search",
+        "id": "e930b3e6d301b4fceb2ff4d0"
+      },
+      {
+        "kind": "source",
+        "value": "https://home.treasury.gov/news/press-releases",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Release index checked for new financial or sanctions decisions.",
+        "reporting_origin": "U.S. Treasury",
+        "id": "9e405ca375214ace3b145906"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.justice.gov/news",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Public announcement index checked.",
+        "reporting_origin": "U.S. Department of Justice",
+        "id": "72cf9cc6674fa15ea336a6ae"
+      },
+      {
+        "kind": "source",
+        "value": "https://ustr.gov/about/policy-offices/press-office/press-releases",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Fetch returned 404.",
+        "reporting_origin": "U.S. Trade Representative",
+        "id": "a05d9218def082b40fda88c7"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/presidential-actions/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Official actions index checked separately from news releases.",
+        "reporting_origin": "White House",
+        "id": "8c11a8f53692849358a3d9f9"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Drew Lynch Guilfoyle subpoena records Robert Garcia",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Recovered original request without proof of compliance or subpoena.",
+        "reporting_origin": "Web search",
+        "id": "bf7b99460fda81122f7bee3b"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Pete Hegseth new impeachment articles vote Congress investigation",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Recovered November 10 proceedings and new Starlink scrutiny without a new procedure.",
+        "reporting_origin": "Web search",
+        "id": "bd6efd39c3dfe9261ee1cd87"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Howard Lutnick GDP Commerce inspector general formal inquiry BEA advance estimate",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Recovered the alleged manipulation and published revision, without confirmation of a formal inquiry.",
+        "reporting_origin": "Web search",
+        "id": "4543dfa2aa5e31957ad7a6b6"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Venezuela assembly repeal final vote US USTR tariffs November 30 court orders immigration subpoena docket 1:26-cv-04054",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "not_found",
+        "result": "Search did not verify a new disposition in these matters.",
+        "reporting_origin": "Web search",
+        "id": "30c2962b63d72b0e63d47887"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.thedailybeast.com/trump-throws-pentagon-pete-under-the-bus-with-startling-admission",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Attributed Trump’s response and the Pentagon spokesman’s denial concerning a briefing to Hegseth.",
+        "reporting_origin": "The Daily Beast",
+        "id": "c969c8888c5bdaacb2166976"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Located the correct release index after a 404. No comprehensive tariff comparison.",
+        "reporting_origin": "U.S. Trade Representative",
+        "id": "029a39b100ed4a9b4ed7b1b6"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/d9b01e30b718a21fc57fc0971faea288",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "China and North Korea announced a state visit.",
+        "reporting_origin": "Associated Press",
+        "id": "91d15ca365b2d993a2bd00de"
+      },
+      {
+        "kind": "source",
+        "value": "https://us.china-embassy.gov.cn/eng/fyrth/202611/t20261130_12069900.htm",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Foreign Ministry confirmed Xi invited Kim for a state visit.",
+        "reporting_origin": "Chinese Foreign Ministry",
+        "id": "4f8d3160f6b281fb4bf4b00c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.svt.se/nyheter/inrikes/talmannen-kristersson-provas-som-statsminister-pa-mandag",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Independent reporting confirms the Swedish vote schedule. Outcome was not available from this report.",
+        "reporting_origin": "SVT",
+        "id": "bc0577e83dce981c369a7f4b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "November 24 order extends deadlines for specified disrupted filers until December 30.",
+        "reporting_origin": "FinCEN",
+        "id": "57b8a84ab6694138e920f81d"
+      },
+      {
+        "kind": "source",
+        "value": "https://bsaefiling.fincen.gov/SDTM",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Indexed notice said restoration work was ongoing. Direct web retrieval exposed no readable lines.",
+        "reporting_origin": "FinCEN",
+        "id": "988ce875af9a67995276e124"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.audacy.com/winsnoticias/noticias/venezuela-dialogos-delcy-rodriguez-derogacion-ley-sanciones-d3eacff5b7b154e6c52caf2d79d031de",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "headline_only",
+        "result": "Jorge Rodríguez announced a repeal initiative. The report does not record an adopted repeal.",
+        "reporting_origin": "Associated Press",
+        "id": "3cf95a60db8f7d627ce83a93"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.interior.gob.es/opencms/eu/detalle/articulo/Una-web-y-una-app-facilitaran-el-seguimiento-en-tiempo-real-de-los-resultados-electorales-del-29N/",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Official plans for public provisional election results. EFE and AP supplied the returns and reaction.",
+        "reporting_origin": "Spain Interior Ministry",
+        "id": "7994ae13acbbb659e365c159"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026?inlagg=ef40bc50c9e52ffef7fbd37457d99d4e",
+        "window": "2026-11-29/2026-11-30",
+        "purpose": "November 30 shared news intake and outcome verification",
+        "status": "read",
+        "result": "Refreshed SVT election live coverage. No final vote disposition was verified.",
+        "reporting_origin": "SVT",
+        "id": "649f9927be49a1a3e08fd1be"
+      }
+    ]
+  },
+  "nominee_review": {
+    "snapshot_id": "2026-11-30-daily",
+    "wargame_ref": "2026-11-23-weekly",
+    "roster_changed": false,
+    "odds_changed": false,
+    "reason": "Weekly estimation cadence. The November 23 wargame had no terminal test due through November 30.",
+    "summary": "All eight estimates carry forward from November 23. Trump publicly praised JD Vance after they golfed together. Republican insiders interviewed by The Atlantic disagreed about Vance’s appeal. Congress’s upcoming Nvidia hearing could renew scrutiny of how Vance and other White House officials handled Jensen Huang’s return."
+  },
+  "editorial_notes": [
+    "Read every new episode headline independently. Distinguished a senator’s scheduled hearing from testimony, a lawmaker’s request from a subpoena, and measured air results from warning records.",
+    "Spelled out the House referral, explained Starlink as a satellite internet service, named Israeli coalition leaders and rewrote the air-results headline to limit it to what EPA measured."
+  ],
+  "validation_results": [
+    "Compared nearby and older episodes with the slicer and manually distinguished different speakers, dates and actions. Checked citations and IDs for the five added records. Reconciled opening and closing stories against existing research and new claims.",
+    "Corrected the evidence tier for the EPA release and Hassett transcript and supplied an episode-specific reason for leaving each influence score empty."
+  ],
+  "reader_copy_review": {
+    "standard": "reader_copy_v1",
+    "mode": "single_analyst_second_pass",
+    "documents": {
+      "assessments/current": {
+        "fingerprint": "a2c844c97e04af6836aa03bb0984e723760659f51f439a4cb21ecf63b506e859",
+        "reader_takeaway": "Trump’s remarks help Eisenkot argue for restraint while congressional committees prepare to scrutinize two companies. Vance retains personal access to Trump.",
+        "context_check": "Named the officials, company and committee and spelled out the House referral.",
+        "uncertainty_check": "Advice and political leverage are distinguished from military orders and formal proceedings.",
+        "changes_made": [
+          "Spelled out the Judiciary Committee and Hegseth’s office.",
+          "Described Huang’s appearance as scheduled testimony."
+        ]
+      },
+      "assessments/issues": {
+        "fingerprint": "10752bf726948d869088ae7a5c8fef4e1840b0269dc1c1b7c6cbab6d01132dbc",
+        "reader_takeaway": "The new Iran and U.S. oversight findings affect the choices facing political actors, and the Iowa air results narrow one environmental question.",
+        "context_check": "Named Netanyahu and Eisenkot’s roles and specified the disputed Pentagon briefing.",
+        "uncertainty_check": "Preserved uncertainty about military action, air samples beyond monitored sites, warning records and voter response.",
+        "changes_made": [
+          "Named the Israeli coalition leaders and described the briefing allegation directly."
+        ]
+      },
+      "events/AI": {
+        "fingerprint": "b0ae01ece4b83446b74d0875349bae0d3869d4a9421f228dd624ae71fc690900",
+        "reader_takeaway": "Hassett defended White House involvement in an Nvidia board decision before a Senate export-control hearing.",
+        "context_check": "Made the adviser, White House and Nvidia CEO visible in the headline.",
+        "uncertainty_check": "Hassett’s defense is a documented statement. Export enforcement and hearing outcomes remain open.",
+        "changes_made": [
+          "Replaced the ambiguous pronoun in the headline and explained why the episode does not change authority."
+        ]
+      },
+      "events/IRN": {
+        "fingerprint": "6b59dad0234e7104d3d685892110ffaa0ec57d658e4ef1fc1be9a47abd0b6ec8",
+        "reader_takeaway": "Trump’s remarks give Eisenkot a public argument against launching strikes during coalition talks.",
+        "context_check": "Named the Israeli parties to the talks and specified what Trump urged Israel to delay.",
+        "uncertainty_check": "Trump’s words and Yashar’s public response are distinct from attributed accounts of private discussions and from military orders.",
+        "changes_made": [
+          "Clarified which countries retain military decision-making authority."
+        ]
+      },
+      "events/MID": {
+        "fingerprint": "cb12fb3dfb9ebd369b73c593d37d8193fac85edbdb4554bc8292bf4a426d6d64",
+        "reader_takeaway": "EPA’s air measurements and Himes’s oversight request answer different questions about the conduct of federal agencies.",
+        "context_check": "Named the Army, EPA and Himes and explained Starlink’s service.",
+        "uncertainty_check": "The lab result applies to monitored locations and periods. Claims about military use and Pentagon knowledge remain disputed.",
+        "changes_made": [
+          "Put the measured air result in the title.",
+          "Explained Starlink and described what would turn an oversight request into committee activity."
+        ]
+      },
+      "events/SUC": {
+        "fingerprint": "33fb8a51cb9dc1fa7a1a09f5c297b7a60de1197f60be6fa7cc20a42ef6955f22",
+        "reader_takeaway": "Trump and Vance spent time together and Trump praised his work.",
+        "context_check": "Identified both actors and the setting in the title and explained why access matters to Vance.",
+        "uncertainty_check": "Public remarks establish access while political interviews provide limited evidence of electoral appeal.",
+        "changes_made": [
+          "Clarified that time with Trump and an endorsement are distinct."
+        ]
+      },
+      "impeachments/all": {
+        "fingerprint": "7d6adc8fdee48fe94d925fe08e01154cf48a229ff88a151ab663c76cb1cee34e",
+        "reader_takeaway": "Himes’s remarks identify a question for oversight. The House referral still governs the Hegseth case and the response to the Guilfoyle request remains open.",
+        "context_check": "Spelled out the referral as a House decision and explained the company, committee and official whose roles matter.",
+        "uncertainty_check": "Distinguished the reported briefing, the Pentagon’s denial, the House action and the absence of a verified later vote.",
+        "changes_made": [
+          "Updated Hegseth’s current reason and watch conditions.",
+          "Clarified the allegations and eligible-office questions for former officials."
+        ]
+      },
+      "nominations/republican_2028": {
+        "fingerprint": "eaf096f6c19b79e2283c319073f1697444d6136e05bed266e7ba4332b263a3b8",
+        "reader_takeaway": "Trump’s public praise and the Nvidia hearing raise questions for the next weekly forecast. The November 23 estimates carry forward.",
+        "context_check": "Identified interview participants, the hearing committee and the stakes of export oversight.",
+        "uncertainty_check": "Distinguished direct remarks, unnamed private reaction, public scheduling and possible electoral effects.",
+        "changes_made": [
+          "Expanded the source descriptions so readers can distinguish the direct interview, reported reactions and official schedule."
+        ]
+      },
+      "runs/2026-11-30": {
+        "fingerprint": "9e5a484577b145d40852f4b56a5486e1a2c8e676a09c5a46d923491817499791",
+        "reader_takeaway": "Readers can see the five findings, the reviewed outcomes and the open checks.",
+        "context_check": "Named the actors and outstanding proceedings. The scope gives the dates and what this review covered.",
+        "uncertainty_check": "Reported which major outcomes remain unverified and where private responses or court dockets received limited coverage.",
+        "changes_made": []
+      }
+    }
+  }
+}

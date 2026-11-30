@@ -2249,6 +2249,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: Taiwan’s vote does not establish a change in a tracked US faction’s authority."
+    },
+    {
+      "id": "ai-2026-11-29-hassett-defends-huang-reinstatement",
+      "date": "2026-11-29",
+      "precision": "day",
+      "issues": [
+        "AI"
+      ],
+      "kind": "act",
+      "actor": "Kevin Hassett",
+      "text": "Kevin Hassett defends White House role in Jensen Huang’s return to Nvidia",
+      "context": "National Economic Council director Kevin Hassett told CBS that the White House team gathered information and shared it with Nvidia’s board. He downplayed national security concerns. The Senate Banking Committee lists Huang for December 3 testimony on U.S. export controls.",
+      "source": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+      "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The White House’s defense gives senators an opening to ask what officials verified before intervening. The testimony may clarify how the government and Nvidia enforced chip restrictions.",
+      "origin": "daily shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The White House defended its role in a decision Nvidia’s board made."
     }
   ]
 }

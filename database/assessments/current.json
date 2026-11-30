@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "research_as_of": "2026-11-29",
-  "last_substantive_change": "2026-11-29",
+  "research_as_of": "2026-11-30",
+  "last_substantive_change": "2026-11-30",
   "review": {
-    "date": "2026-11-29",
-    "run_id": "2026-11-29",
+    "date": "2026-11-30",
+    "run_id": "2026-11-30",
     "type": "daily_review",
-    "scope": "Focused November 28–29 review of US military, congressional, regulatory and court developments, Taiwan’s elections, and selected international decisions. Separate court dockets, private reactions, voter opinion and candidate organizing received limited coverage."
+    "scope": "Focused November 29–30 review of Iran, congressional oversight, Republican succession, foreign elections, court calendars and selected federal operations. Several agency and court dispositions and private political reactions remain open."
   },
   "administration": {
-    "headline": "The Pentagon faces questions about an Air Force breach as regulators close United Fidelity Bank",
-    "summary": "An unnamed Associated Press source said the Pentagon contained an intrusion into an Air Force cloud system and that classified and mission-critical systems were unaffected. Congress still has reason to ask what data the intruders reached and who supervised the response. In a separate action, federal banking regulators closed United Fidelity and arranged for First Citizens to take over substantially all deposits. On Iran, the reported Gulf of Oman operation remains evidence that President Trump is enforcing the blockade as negotiations continue. At home, courts are weighing specific limits on the administration, including a request to halt subpoenas that plaintiffs say target anonymous immigration enforcement critics. In Taiwan, voters backed ending a nuclear phaseout, while the governing party gained local offices and the opposition retained Taipei. Any new power supply for its chip industry depends on subsequent decisions to restart reactors. Federal Communications Commission chair Brendan Carr separately said NBC would stop showing an ad opposing U.S. military aid to Israel after advocacy groups objected. The available evidence leaves the role of federal pressure open.",
+    "headline": "Trump urges Israel to delay Iran strikes as Congress prepares to question Nvidia’s CEO",
+    "summary": "President Trump urged Israel to wait for a government with a clear mandate before striking Iran again. Israeli opposition leader Gadi Eisenkot’s party welcomed the remarks after unity talks with caretaker Prime Minister Benjamin Netanyahu ended without a deal. The United States continues to enforce its blockade of Iranian ports. At home, White House adviser Kevin Hassett defended the administration’s role in Jensen Huang’s return to Nvidia. The Senate Banking Committee scheduled Huang to testify about chip export controls on December 3. Incoming House Intelligence chair Jim Himes also called for answers about Iran’s reported use of SpaceX’s Starlink service. Those developments give Congress specific questions about how the administration oversees companies it relies on. The House’s referral of the resolution to impeach Defense Secretary Pete Hegseth to the Judiciary Committee remains the last verified action on that resolution.",
     "contests": [
       {
         "id": "white-house-access",
@@ -41,12 +41,12 @@
       {
         "id": "iran-decision",
         "issue_id": "IRN",
-        "title": "Trump says Iran is unwilling to make a deal he would accept as envoys reportedly meet Qatar",
+        "title": "Trump urges Israel to wait for a new government before striking Iran",
         "status": "contested",
         "assessment": "Republicans seeking to avoid a shutdown can negotiate with Democrats over spending. Congress would have to pass a restriction before it could constrain how the Pentagon spends the money.",
         "authority": "Trump makes executive military decisions. Congress can authorize military action and decide funding; negotiations also require agreement from the other side.",
         "leverage": "Officials negotiating with Iran can shape the terms presented to Trump. Advisers arguing for more military pressure can offer competing options. Public criticism can change who receives blame even before policy changes.",
-        "change": "Vance and Rubio separately met Qatar’s prime minister. Qatar retains access to both officials while Trump controls U.S. terms and Congress debates spending.",
+        "change": "Trump publicly tied his advice to Israel’s ability to form a government with a clear mandate. Eisenkot’s party backed that position. No new U.S. military order was confirmed.",
         "basis": {
           "actions": "Trump redirected Vance publicly on November 12. Qatar and Oman held contacts with Iran as U.S. and Iranian forces exchanged strikes.",
           "positions": "Vance criticized the war’s electoral cost. Rubio defended Trump’s initial decision and reportedly advocated continued pressure.",
@@ -74,7 +74,8 @@
           "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
           "irn-2026-11-23-senators-discuss-restricting-iran-funding",
           "irn-2026-11-24-vance-rubio-meet-qatar",
-          "irn-2026-11-27-us-says-it-disabled-pacific-archer"
+          "irn-2026-11-27-us-says-it-disabled-pacific-archer",
+          "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes"
         ],
         "faction_ids": [
           "vance",
@@ -82,8 +83,8 @@
           "deal-capital",
           "pentagon"
         ],
-        "reviewed_at": "2026-11-28",
-        "summary": "Trump still directs U.S. military decisions on Iran. Senate leaders are discussing whether to attach limits on future offensive operations to Pentagon funding. U.S. Central Command says it disabled a commercial ship in the Gulf of Oman while enforcing the blockade of Iranian ports."
+        "reviewed_at": "2026-11-30",
+        "summary": "Trump’s warning gives Israeli opposition leader Gadi Eisenkot a public argument against launching strikes during coalition talks. The U.S. blockade continues, and Congress is debating military funding."
       },
       {
         "id": "succession-control",
@@ -93,7 +94,7 @@
         "assessment": "Vance’s Republican fundraising role and connections to donors and activist organizations could help him start a presidential campaign quickly. Rubio and other rivals have their own relationships and reasons to run. Public praise, donor interest and a formal endorsement are different levels of commitment. Trump defended the initial decision to fight on Fox News and criticized the June deal Vance helped negotiate. He also praised Vance’s work and denied the deal explained his reassignment. That gives Rubio and supporters of continued pressure a stronger case for alignment with Trump on Iran, while leaving a succession endorsement open. Sharing the briefing gives each a visible role. Their different accounts of the war matter to Republicans deciding whom to credit or blame. Organizer commitments and voter response remain open. A Washington Post study of 13 states challenges Vance and Senator Ted Cruz’s emphasis on vote switching. Republicans deciding where to spend and recruit face both a turnout problem and, in some states, a persuasion problem.",
         "authority": "Republican primary voters and convention delegates select the nominee. Trump can endorse a candidate and encourage his supporters to back that person, but he does not select the nominee on his own.",
         "leverage": "Fundraisers can supply campaign money; activists can recruit volunteers; endorsements can help voters choose among candidates. A relationship helps only if the people involved actually commit support. Elon Musk’s midterm spending shows the scale of resources he can bring to Republican candidates. His public distancing makes that support less predictable for a successor. Trump publicly kept the relationship open, and Musk has made no verified commitment to a 2028 candidate in the evidence reviewed.",
-        "change": "Trump publicly accepted Vance’s assessment of the war’s electoral cost while defending his own decision to fight. Rubio retained a visible role in presenting the administration’s diplomacy. Vance publicly defended Nvidia’s importance as Republican senators called for oversight. This gives those senators a point of disagreement with Vance without establishing a new presidential endorsement or change in duties.",
+        "change": "Trump publicly accepted Vance’s assessment of the war’s electoral cost while defending his own decision to fight. Rubio retained a visible role in presenting the administration’s diplomacy. Vance publicly defended Nvidia’s importance as Republican senators called for oversight. This gives those senators a point of disagreement with Vance without establishing a new presidential endorsement or change in duties. On November 29 Trump praised Vance after golfing with him. The outing showed continued access to Trump while Republican insiders interviewed by The Atlantic voiced differing views about Vance’s electoral appeal.",
         "basis": {
           "actions": "The RNC finance role, Malik fundraiser and Turning Point backing are concrete channels.",
           "positions": "Public deferral, message support and a candidate endorsement mean different things.",
@@ -115,7 +116,8 @@
           "suc-2026-11-18-musk-distances-himself-from-maga",
           "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
           "suc-2026-11-25-post-examines-midterm-turnout",
-          "ai-2026-11-25-vance-downplays-huang-pardon"
+          "ai-2026-11-25-vance-downplays-huang-pardon",
+          "suc-2026-11-29-trump-plays-golf-with-vance"
         ],
         "faction_ids": [
           "vance",
@@ -123,7 +125,7 @@
           "tech-right",
           "operation"
         ],
-        "reviewed_at": "2026-11-26",
+        "reviewed_at": "2026-11-30",
         "summary": "Vance and Rubio both joined Trump at his White House briefing. Vance avoided endorsing the political cost of the Iran war, and Rubio had previously defended starting it. November surveys still disagree about which man leads among Republicans."
       },
       {
@@ -200,7 +202,7 @@
         "assessment": "The incoming Democratic House majority can schedule hearings and seek records about the Air Force intrusion and the Army’s Iowa warnings. An unnamed Associated Press source said the Pentagon contained the breach and that classified and mission-critical systems were unaffected. Lawmakers can still ask who knew about the breach and when they responded. The House referral remains the last verified action on the resolution involving Defense Secretary Pete Hegseth.",
         "authority": "The Judiciary Committee controls what happens next to this resolution. The House can adopt articles of impeachment. The Senate would decide conviction in a separate proceeding.",
         "leverage": "Trump publicly backs Hegseth. Massie can point voters who want Congress to check the president’s war powers to a recorded vote.",
-        "change": "The Clerk’s recorded referral stands. No later adoption or trial coalition was verified.",
+        "change": "The Clerk’s recorded referral stands. No later adoption or trial coalition was verified. Incoming House Intelligence chair Jim Himes separately called for answers from SpaceX about Iranian use of Starlink. The scope of unauthorized use and what the Pentagon knew remain disputed.",
         "basis": {
           "actions": "The House voted 211–204 to send the resolution to committee. Blumenthal requested troop-protection records after CBS obtained the whistleblower complaint.",
           "positions": "The White House opposed impeachment. Massie was the only Republican to vote against sending the resolution to committee.",
@@ -225,29 +227,30 @@
           "mid-2026-11-25-army-completes-iowa-disposal",
           "mid-2026-11-27-air-force-cloud-one-breach-reported",
           "mid-2026-11-28-epa-reports-first-water-tests",
-          "mid-2026-11-27-iowa-lawmakers-criticize-army-notice"
+          "mid-2026-11-27-iowa-lawmakers-criticize-army-notice",
+          "mid-2026-11-29-himes-seeks-answers-on-starlink"
         ],
         "faction_ids": [
           "pentagon",
           "dissenters",
           "party"
         ],
-        "reviewed_at": "2026-11-29"
+        "reviewed_at": "2026-11-30"
       }
     ]
   },
   "nomination": {
     "headline": "Vance leads, but rivals could win Republicans unhappy with Trump’s record.",
     "summary": "The November 23 forecast carries forward. Barstool Sports founder Dave Portnoy publicly favored Florida Governor Ron DeSantis over Vice President JD Vance and Secretary of State Marco Rubio. His remarks show how one media figure weighs ties to Trump. Whether voters, donors and organizers make the same comparison remains open.",
-    "snapshot_id": "2026-11-29-daily",
+    "snapshot_id": "2026-11-30-daily",
     "candidates": [
       {
         "candidate_id": "jd_vance",
         "person_id": "vance",
         "path": "The vice president can still launch with national fundraising contacts and Trump’s attention. His November 20 remarks showed he can criticize the political cost of the Iran war while deferring to Trump’s authority.",
         "coalition": "A recent Echelon list still led with Vance, while Emerson favored Rubio. Vance can recruit people who want both Trump’s immigration program and an end to the war, but successive criticism without a credible next step could cost him their trust.",
-        "advantage": "Humor and familiarity at Trump’s briefing can make Vance approachable to voters who identify with the administration.",
-        "vulnerability": "Waiting gives Texas Senator Ted Cruz time to recruit. Trump has redirected Vance to domestic work, reducing his ability to deliver an Iran agreement. Representative Robert Garcia is seeking records about Vance’s role in White House meetings on release of the Epstein files. That gives investigators a specific line of questioning about his judgment. His role in deciding which records to release and Republican voters’ response to that inquiry remain unclear. The Daily Beast, citing the New York Times, reported that Trump was privately frustrated by Vance’s criticism of the Iran war. The original reporting was inaccessible. Whether Trump changes Vance’s duties or gives Rubio more influence remains open. Emerson found Rubio ahead of Vance in both its named and open-ended questions. Echelon found Vance ahead with a different list. Both have a plausible voter base, while the polling split leaves their relative strength unsettled. Trump publicly criticized the June Iran deal Vance helped negotiate. Trump also praised Vance’s work and denied the deal was why he redirected him. The exchange makes it harder for Vance to claim Trump’s backing for his diplomacy while appealing to Republicans who want the war to end. Talks on limits to Iran spending give Vance a chance to explain how he would change policy after blaming the war for Republican losses. He has yet to show that party voters will back his preferred course. Senator Maggie Hassan’s request for records about the selection of oil trader Vitol gives critics a specific question to press about Vance’s contacts with a donor. His office disputes the reported meeting. It remains unclear whether the request will change how Republican voters judge him. A precinct study found differences in who voted mattered more than switching parties across the Senate races it studied. That challenges Vance’s public explanation and gives party organizers a reason to ask how he would bring back people who stayed home. Illinois Governor JB Pritzker has tied Vance to Trump’s intervention at Nvidia. That gives Democrats an example to use when challenging Vance’s relationships with technology executives. The available evidence leaves Vance’s role in the board decision and Republican voters’ response open. Vance’s public defense of Nvidia’s role in competition with China ties him to Trump’s decision to press for Huang’s return. Republican calls for oversight give senators a reason to question how Vance would enforce chip export controls. Primary voters’ response remains open. Portnoy said Vance’s association with Trump hurt his prospects. Vance’s willingness to defend Nvidia’s role gives him a way to show loyalty and claim a stake in U.S. technology policy. Whether Republican primary voters share Portnoy’s view remains open. Thune’s call for oversight and bipartisan export controls gives Republicans an avenue to scrutinize Vance’s defense of Huang while debating which chips can be sold to China.",
+        "advantage": "Humor and familiarity at Trump’s briefing can make Vance approachable to voters who identify with the administration. Trump’s November 29 praise and time with Vance show that the vice president still has personal access after criticizing the Iran war’s electoral cost.",
+        "vulnerability": "Waiting gives Texas Senator Ted Cruz time to recruit. Trump has redirected Vance to domestic work, reducing his ability to deliver an Iran agreement. Representative Robert Garcia is seeking records about Vance’s role in White House meetings on release of the Epstein files. That gives investigators a specific line of questioning about his judgment. His role in deciding which records to release and Republican voters’ response to that inquiry remain unclear. The Daily Beast, citing the New York Times, reported that Trump was privately frustrated by Vance’s criticism of the Iran war. The original reporting was inaccessible. Whether Trump changes Vance’s duties or gives Rubio more influence remains open. Emerson found Rubio ahead of Vance in both its named and open-ended questions. Echelon found Vance ahead with a different list. Both have a plausible voter base, while the polling split leaves their relative strength unsettled. Trump publicly criticized the June Iran deal Vance helped negotiate. Trump also praised Vance’s work and denied the deal was why he redirected him. The exchange makes it harder for Vance to claim Trump’s backing for his diplomacy while appealing to Republicans who want the war to end. Talks on limits to Iran spending give Vance a chance to explain how he would change policy after blaming the war for Republican losses. He has yet to show that party voters will back his preferred course. Senator Maggie Hassan’s request for records about the selection of oil trader Vitol gives critics a specific question to press about Vance’s contacts with a donor. His office disputes the reported meeting. It remains unclear whether the request will change how Republican voters judge him. A precinct study found differences in who voted mattered more than switching parties across the Senate races it studied. That challenges Vance’s public explanation and gives party organizers a reason to ask how he would bring back people who stayed home. Illinois Governor JB Pritzker has tied Vance to Trump’s intervention at Nvidia. That gives Democrats an example to use when challenging Vance’s relationships with technology executives. The available evidence leaves Vance’s role in the board decision and Republican voters’ response open. Vance’s public defense of Nvidia’s role in competition with China ties him to Trump’s decision to press for Huang’s return. Republican calls for oversight give senators a reason to question how Vance would enforce chip export controls. Primary voters’ response remains open. Portnoy said Vance’s association with Trump hurt his prospects. Vance’s willingness to defend Nvidia’s role gives him a way to show loyalty and claim a stake in U.S. technology policy. Whether Republican primary voters share Portnoy’s view remains open. Thune’s call for oversight and bipartisan export controls gives Republicans an avenue to scrutinize Vance’s defense of Huang while debating which chips can be sold to China. A Republican strategist interviewed by The Atlantic questioned Vance’s general-election appeal. Ohio party official Dave Johnson defended his ability to bring Republicans together. Vance still needs to turn relationships with party officials into voters and campaign organizers.",
         "positions": "Vance favors tighter immigration rules and economic policies presented as helping American workers and families. He has also argued for negotiations over Iran; that does not erase his earlier public support for administration decisions.",
         "money": "Peter Thiel previously financed Vance’s political rise. Rockbridge and other Republican fundraising relationships could help a campaign, but past support does not establish a new 2028 commitment.",
         "event_ids": [
@@ -261,7 +264,8 @@
           "ai-2026-11-25-trump-disclosures-and-huang-reaction",
           "ai-2026-11-25-vance-downplays-huang-pardon",
           "suc-2026-11-25-portnoy-prefers-desantis",
-          "ai-2026-11-28-thune-calls-for-chip-export-oversight"
+          "ai-2026-11-28-thune-calls-for-chip-export-oversight",
+          "suc-2026-11-29-trump-plays-golf-with-vance"
         ],
         "source_ids": [
           "daily_vance_brand_20261107",
@@ -285,9 +289,11 @@
           "daily-20261127-port",
           "daily-20261127-portclip",
           "daily-20261127-axios",
-          "daily-20261128-thune-axios"
+          "daily-20261128-thune-axios",
+          "daily-20261130-golf",
+          "daily-20261130-atlantic"
         ],
-        "reviewed_at": "2026-11-28"
+        "reviewed_at": "2026-11-30"
       },
       {
         "candidate_id": "marco_rubio",

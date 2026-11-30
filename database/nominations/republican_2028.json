@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "title": "2028 Republican nomination candidate wargame",
-  "as_of_date": "2026-11-29",
+  "as_of_date": "2026-11-30",
   "timezone": "America/Chicago",
   "scope": {
     "candidates": [
@@ -3455,6 +3455,54 @@
       "accessed_on": "2026-11-29",
       "publisher": "Associated Press",
       "description": "An unnamed person familiar with the Air Force Cloud One breach told AP that the Pentagon contained it and that classified and mission-critical systems were unaffected."
+    },
+    {
+      "id": "daily-20261130-golf",
+      "url": "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87",
+      "publication_date": "2026-11-30",
+      "accessed_on": "2026-11-30",
+      "publisher": "Associated Press",
+      "description": "White House confirmed golf. Trump publicly praised Vance and said they did not discuss 2028."
+    },
+    {
+      "id": "daily-20261130-atlantic",
+      "url": "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/",
+      "publication_date": "2026-11-30",
+      "accessed_on": "2026-11-30",
+      "publisher": "The Atlantic",
+      "description": "The article quotes an unnamed Republican strategist who questioned Vance’s general-election prospects and Ohio party official Dave Johnson, who defended his appeal."
+    },
+    {
+      "id": "daily-20261130-hassett",
+      "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/",
+      "publication_date": "2026-11-29",
+      "accessed_on": "2026-11-30",
+      "publisher": "CBS News",
+      "description": "Hassett defended White House involvement in Huang’s return and minimized security concerns."
+    },
+    {
+      "id": "daily-20261130-banking",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "publication_date": "2026-11-30",
+      "accessed_on": "2026-11-30",
+      "publisher": "Senate Banking Committee",
+      "description": "The Senate Banking Committee scheduled Nvidia CEO Jensen Huang to testify about U.S. chip export controls on December 3."
+    },
+    {
+      "id": "daily-20261130-iran",
+      "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
+      "publication_date": "2026-11-30",
+      "accessed_on": "2026-11-30",
+      "publisher": "Axios",
+      "description": "Direct interview with President Trump, attributed accounts of Israeli and U.S. discussions, and a public response from Israeli opposition leader Gadi Eisenkot’s party."
+    },
+    {
+      "id": "daily-20261130-himes",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+      "publication_date": "2026-11-29",
+      "accessed_on": "2026-11-30",
+      "publisher": "The Washington Post",
+      "description": "Reported public demand for answers from incoming House Intelligence chair Jim Himes."
     }
   ],
   "roster_authorization": {
@@ -35371,6 +35419,386 @@
               "event_ids": [
                 "mid-2026-11-27-air-force-cloud-one-breach-reported",
                 "mid-2026-11-10-hegseth-judiciary-referral"
+              ]
+            }
+          ],
+          "prediction_updates": []
+        }
+      },
+      {
+        "id": "2026-11-30-daily",
+        "date": "2026-11-30",
+        "run_id": "2026-11-30",
+        "type": "daily_review",
+        "summary": "All eight estimates carry forward from November 23. Trump publicly praised JD Vance after they golfed together. Republican insiders interviewed by The Atlantic disagreed about Vance’s appeal. Congress’s upcoming Nvidia hearing could renew scrutiny of how Vance and other White House officials handled Jensen Huang’s return.",
+        "probabilities_pct": {
+          "jd_vance": 29.3,
+          "marco_rubio": 12.6,
+          "ron_desantis": 18.55,
+          "ted_cruz": 8.4,
+          "john_mcentee": 6.1,
+          "rand_paul": 10.6,
+          "brian_kemp": 11.5,
+          "thomas_massie": 2.95
+        },
+        "assessments": {
+          "jd_vance": {
+            "delta_pp": 0,
+            "reason": "The weekly estimate carries forward. Trump publicly praised Vance after spending time with him. The Atlantic’s interviews show both support and concern among Republican insiders. The effect on voters, donors and campaign organizers remains open.",
+            "review_status": "partial",
+            "source_ids": [
+              "daily_vance_brand_20261107",
+              "weekly_vance_debate_poll",
+              "daily_20261116_vance",
+              "weekly-20261116-poll",
+              "weekly-20261116-reuters",
+              "daily-20261121-succ",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "daily-20261120-echelon",
+              "daily-20261124-qatar",
+              "daily-20261124-hassan",
+              "daily-20261124-vitol",
+              "daily-20261125-post",
+              "daily-20261125-nvstock",
+              "daily-20261125-nvreaction",
+              "daily-20261126-vance",
+              "daily-20261126-axios",
+              "daily-20261126-hearing",
+              "daily-20261126-interviews",
+              "daily-20261127-port",
+              "daily-20261127-portclip",
+              "daily-20261127-axios",
+              "daily-20261128-cloud",
+              "daily-20261128-thune-axios",
+              "daily-20261129-cloud-ap",
+              "daily-20261130-golf",
+              "daily-20261130-atlantic"
+            ],
+            "event_ids": [
+              "irn-2026-11-04-vance-postelection-war-critique",
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "ven-2026-11-24-hassan-requests-vitol-records",
+              "irn-2026-11-24-vance-rubio-meet-qatar",
+              "suc-2026-11-25-post-examines-midterm-turnout",
+              "ai-2026-11-25-trump-disclosures-and-huang-reaction",
+              "ai-2026-11-25-vance-downplays-huang-pardon",
+              "suc-2026-11-25-portnoy-prefers-desantis",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-10-hegseth-judiciary-referral",
+              "ai-2026-11-28-thune-calls-for-chip-export-oversight",
+              "suc-2026-11-29-trump-plays-golf-with-vance"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "vance",
+                "direction": "both",
+                "mechanism": "The existing finance role, fundraiser and organization build a candidate channel; his public war postmortem gives the lane a distinct succession argument without proving voter conversion.",
+                "event_ids": [
+                  "suc-2025-03-58b7aa",
+                  "suc-2026-08-19-b59801",
+                  "suc-2025-12-18-766631",
+                  "irn-2026-11-04-vance-postelection-war-critique",
+                  "suc-2026-11-20-vance-and-rubio-join-trump-briefing"
+                ],
+                "source_ids": [
+                  "daily-20261121-succ"
+                ]
+              },
+              {
+                "faction_id": "tech-right",
+                "direction": "faction_to_nominee",
+                "mechanism": "Historical patronage supplies access, but continued support and policy agreement must be assessed separately.",
+                "event_ids": [
+                  "suc-2026-09-24-11ac54"
+                ],
+                "source_ids": []
+              },
+              {
+                "faction_id": "tech-right",
+                "direction": "both",
+                "mechanism": "Vance’s public defense gives Nvidia allies a prominent advocate. That puts his judgment under scrutiny among Republicans who favor tighter export enforcement.",
+                "source_ids": [
+                  "daily-20261126-vance",
+                  "daily-20261126-axios",
+                  "daily-20261126-hearing",
+                  "daily-20261126-interviews"
+                ],
+                "event_ids": [
+                  "ai-2026-11-25-vance-downplays-huang-pardon"
+                ]
+              }
+            ]
+          },
+          "marco_rubio": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. Rubio can cite the Pentagon’s reported containment when discussing executive competence. No reviewed source established a role for him in the Air Force response or a change in support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_2015_debate",
+              "griffin_rubio",
+              "causal_rubio_denial",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "daily-20261121-succ",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "daily-20261120-echelon",
+              "daily-20261124-qatar",
+              "daily-20261124-mofa",
+              "daily-20261127-port",
+              "daily-20261127-portclip",
+              "daily-20261127-axios",
+              "daily-20261128-cloud",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "irn-2026-11-24-vance-rubio-meet-qatar",
+              "suc-2026-11-25-portnoy-prefers-desantis",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-10-hegseth-judiciary-referral"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "hawks",
+                "direction": "both",
+                "mechanism": "State/NSC access and donor preference preserve a rival route; public war defense gives hawks an alternative to Vance but limits separation from administration costs.",
+                "event_ids": [
+                  "suc-2025-12-7eb8a2",
+                  "suc-2026-07-30e83e",
+                  "irn-2026-11-04-vance-postelection-war-critique",
+                  "suc-2026-11-20-vance-and-rubio-join-trump-briefing"
+                ],
+                "source_ids": [
+                  "daily-20261121-succ"
+                ]
+              }
+            ]
+          },
+          "ron_desantis": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence about whether favorable public attention will translate into organizers or committed donors.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_desantis_campaign",
+              "weekly_ap_entry_recovered",
+              "desantis_donors",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "weekly-20261123-desantis-book",
+              "daily-20261127-port",
+              "daily-20261127-portclip",
+              "daily-20261127-axios",
+              "daily-20261127-fl"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-25-portnoy-prefers-desantis",
+              "mid-2026-11-26-trump-approves-florida-flood-relief"
+            ],
+            "faction_links": []
+          },
+          "ted_cruz": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence about named campaign organizers or commitments from foreign-policy donors.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_2015_debate",
+              "cruz_donor_positioning",
+              "weekly_ap_entry_recovered",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "weekly-20261116-paul",
+              "daily-20261125-post"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-25-post-examines-midterm-turnout"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "hawks",
+                "direction": "both",
+                "mechanism": "Donor-facing positioning distinguishes him from Vance; the same hawkish networks also court Rubio, so factional preference is not an exclusive candidate coalition.",
+                "event_ids": [
+                  "suc-2025-12-47212e"
+                ],
+                "source_ids": [
+                  "cruz_donor_positioning"
+                ]
+              }
+            ]
+          },
+          "john_mcentee": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence that his past White House staffing role is producing a state campaign organization.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_mcentee_interview",
+              "project2025",
+              "mcentee_withdrawal",
+              "weekly_tencent_ld2",
+              "weekly-20261116-mcentee",
+              "weekly-20261116-reuters",
+              "weekly-20261123-mcentee-axios"
+            ],
+            "event_ids": [],
+            "faction_links": [
+              {
+                "faction_id": "maximalists",
+                "direction": "both",
+                "mechanism": "Historical personnel recruitment offers an executive-control capability relevant to this faction’s goals; that is a policy-channel analogy, not evidence that its current leaders support his nomination.",
+                "event_ids": [],
+                "source_ids": [
+                  "project2025"
+                ]
+              },
+              {
+                "faction_id": "vance",
+                "direction": "nominee_to_faction",
+                "mechanism": "His actual 2020 withdrawal directive work could contest an exclusive claim to demonstrated restraint; no current endorsement, alliance or bloc of primary votes follows.",
+                "event_ids": [],
+                "source_ids": [
+                  "mcentee_withdrawal"
+                ]
+              }
+            ]
+          },
+          "rand_paul": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. His earlier votes for congressional limits give him a record to cite if he seeks Pentagon disclosure. No new action by him on the breach was verified.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_paul_massie_support",
+              "weekly_2015_debate",
+              "paul_official_positions",
+              "paul_entry_cbs_2026",
+              "weekly-20261116-paul",
+              "weekly-20261116-reuters",
+              "daily-20261120-iran-senate-vote",
+              "daily-20261128-cloud",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "irn-2026-11-19-iran-senate-vote",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-10-hegseth-judiciary-referral"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "dissenters",
+                "direction": "both",
+                "mechanism": "Existing policy dissent and oversight channels support an analytical campaign argument; inclusion in the forecast does not establish an endorsement, new faction alignment or voter transfer.",
+                "source_ids": [
+                  "paul_official_positions",
+                  "paul_entry_cbs_2026",
+                  "paul_protect_freedom",
+                  "daily-20261120-iran-senate-vote"
+                ],
+                "event_ids": [
+                  "irn-2026-11-19-iran-senate-vote"
+                ]
+              }
+            ]
+          },
+          "brian_kemp": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. The focused intake yielded no fresh evidence that his state-level relationships are becoming a national primary organization.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_kemp_debate",
+              "kemp_2026_ajc",
+              "kemp_2026_tax_relief",
+              "weekly-20261116-kemp",
+              "weekly-20261116-poll",
+              "weekly-20261116-reuters"
+            ],
+            "event_ids": [],
+            "faction_links": []
+          },
+          "thomas_massie": {
+            "delta_pp": 0,
+            "reason": "The November 23 estimate carries forward under the weekly schedule. His earlier vote against sending the Hegseth resolution to committee gives him a record of seeking an immediate decision. The intake verified no fresh floor action on his disclosure petition.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_paul_massie_support",
+              "massie_2026_war_powers",
+              "massie_2026_hegseth",
+              "massie_entry_2026",
+              "weekly-20261116-massie",
+              "weekly-20261116-reuters",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "massie_2026_funding",
+              "daily-20261125-house",
+              "daily-20261128-cloud",
+              "daily-20261129-cloud-ap"
+            ],
+            "event_ids": [
+              "mid-2026-11-10-hegseth-judiciary-referral",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "mid-2026-11-25-ap-calls-broderick-race",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "dissenters",
+                "direction": "both",
+                "mechanism": "Existing policy dissent and oversight channels support an analytical campaign argument; inclusion in the forecast does not establish an endorsement, new faction alignment or voter transfer.",
+                "source_ids": [
+                  "massie_entry_2026",
+                  "massie_2026_war_powers",
+                  "massie_2026_hegseth",
+                  "massie_2026_funding"
+                ],
+                "event_ids": []
+              }
+            ]
+          }
+        },
+        "gaps": [
+          "The November 23 odds may be stale if Vance’s access to Trump or questions about Nvidia change who joins his campaign.",
+          "The intake did not measure primary voter response, donor commitments or organizing in early states."
+        ],
+        "wargame_ref": "2026-11-23-weekly",
+        "monitoring": {
+          "summary": "All eight estimates carry forward from November 23. Trump publicly praised JD Vance after they golfed together. Republican insiders interviewed by The Atlantic disagreed about Vance’s appeal. Congress’s upcoming Nvidia hearing could renew scrutiny of how Vance and other White House officials handled Jensen Huang’s return.",
+          "developments": [
+            {
+              "finding": "Trump publicly praised Vance after a rare round of golf. The Atlantic reported mixed views among Republican insiders.",
+              "implication": "Vance retains visible access to Trump. The strategist’s concern about electability matters if donors or organizers act on it.",
+              "weekly_question": "Does Trump’s visible support help Vance recruit outside his existing supporters, or do concerns about the general election push organizers toward a rival?",
+              "source_ids": [
+                "daily-20261130-golf",
+                "daily-20261130-atlantic"
+              ],
+              "event_ids": [
+                "suc-2026-11-29-trump-plays-golf-with-vance"
+              ]
+            },
+            {
+              "finding": "The Senate Banking Committee scheduled Nvidia CEO Jensen Huang to testify on chip export controls on December 3.",
+              "implication": "Vance’s prior public defense gives Nvidia’s allies an advocate and exposes his judgment to scrutiny among Republicans favoring tight export controls.",
+              "weekly_question": "Does Huang’s testimony establish what Vance knew or change whether Republican lawmakers defend the administration’s intervention?",
+              "source_ids": [
+                "daily-20261130-hassett",
+                "daily-20261130-banking"
+              ],
+              "event_ids": [
+                "ai-2026-11-29-hassett-defends-huang-reinstatement"
+              ]
+            },
+            {
+              "finding": "Trump urged Israel to wait for a government with a clear mandate before striking Iran again.",
+              "implication": "The statement gives war critics an opening to argue for restraint. It does not return Vance to negotiations or end the blockade.",
+              "weekly_question": "Can Vance or an early critic win support from voters who still back Trump but want him to avoid renewed strikes?",
+              "source_ids": [
+                "daily-20261130-iran"
+              ],
+              "event_ids": [
+                "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes"
               ]
             }
           ],
