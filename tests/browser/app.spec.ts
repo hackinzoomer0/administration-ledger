@@ -1,5 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { readFileSync, readdirSync } from "node:fs";
+import { orderPowerContests } from "../../src/lib/selectors";
 
 const nomination = JSON.parse(
   readFileSync(
@@ -56,7 +57,11 @@ test("current assessment leads with power and nomination judgments", async ({
     .first()
     .click();
   await expect(page.getByRole("dialog")).toBeVisible();
-  for (const id of assessment.administration.contests[0].event_ids) {
+  const leadContests = orderPowerContests(assessment.administration).slice(
+    0,
+    3,
+  );
+  for (const id of leadContests[0].event_ids) {
     const event = events.find((row: { id: string }) => row.id === id);
     expect(event, `Evidence event ${id} must exist`).toBeDefined();
     await expect(
@@ -66,6 +71,10 @@ test("current assessment leads with power and nomination judgments", async ({
     ).toBeVisible();
   }
   await page.getByRole("button", { name: "Close evidence" }).click();
+  const links = page.locator('a[href*="/administration/"]');
+  for (const [index, contest] of leadContests.entries()) {
+    await expect(links.nth(index)).toHaveText(contest.title);
+  }
   await expect(
     page.getByRole("heading", { name: "Current assessment", exact: true }),
   ).toBeVisible();

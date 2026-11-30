@@ -1,4 +1,4 @@
-import type { EventRecord } from "./types";
+import type { CurrentAssessment, EventRecord } from "./types";
 export interface EventFilters {
   query: string;
   issue: string;
@@ -124,4 +124,24 @@ export function scenarioCopy(
       ? labels.scenarios[scenario.id]
       : undefined;
   return copy ?? { title: scenario.name, summary: scenario.definition };
+}
+
+export function orderPowerContests(
+  administration: CurrentAssessment["administration"],
+) {
+  const rankedIds = administration.lead_review?.contest_ids ?? [];
+  const contestsById = new Map(
+    administration.contests.map((contest) => [contest.id, contest]),
+  );
+  const ranked = rankedIds.flatMap((id) => {
+    const contest = contestsById.get(id);
+    if (!contest) return [];
+    contestsById.delete(id);
+    return [contest];
+  });
+  const remaining = [...contestsById.values()].sort(
+    (a, b) =>
+      b.reviewed_at.localeCompare(a.reviewed_at) || a.id.localeCompare(b.id),
+  );
+  return [...ranked, ...remaining];
 }

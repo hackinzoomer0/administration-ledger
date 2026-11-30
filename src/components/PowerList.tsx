@@ -1,12 +1,13 @@
 import { Box, Button, Chip, Divider, Stack, Typography } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
 import { data, issueNames } from "../lib/data";
+import { orderPowerContests } from "../lib/selectors";
 import { useEvidence } from "../lib/evidence-context";
 import { ReadingBlock } from "./ReadingBlock";
 import type { PowerContest } from "../lib/types";
 export function PowerList({
   compact = false,
-  contests = data.assessment.administration.contests,
+  contests = orderPowerContests(data.assessment.administration),
 }: {
   compact?: boolean;
   contests?: PowerContest[];

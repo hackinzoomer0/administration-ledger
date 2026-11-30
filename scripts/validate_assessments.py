@@ -48,6 +48,14 @@ def validate(ledger):
     ids = [row['id'] for row in contests]
     if len(set(ids)) != len(ids):
         raise ValueError('Duplicate power contest identifier')
+    leads = current['administration'].get('lead_review')
+    if leads is not None:
+        ranked = leads.get('contest_ids', [])
+        if (len(ranked) != min(3, len(ids)) or len(set(ranked)) != len(ranked)
+                or not set(ranked) <= set(ids)):
+            raise ValueError('Power leads must rank three distinct existing contests when available')
+        if leads.get('run_id') not in c['runs'] or not leads.get('reason', '').strip():
+            raise ValueError('Power leads require a review record and an editorial reason')
     for row in contests:
         if row['status'] not in STATUSES or row['issue_id'] not in c['issues']:
             raise ValueError('Invalid assessment status or issue')
@@ -155,3 +163,6 @@ def validate_review(before, after, section):
     for entry in audit['challenges']:
         if not all(entry.get(key, '').strip() for key in ['alternative', 'finding', 'consequence']):
             raise ValueError('Assessment challenges require findings and consequences')
+
+    if section == 'Weekly' and right.get('lead_review', {}).get('run_id') != current['run_id']:
+        raise ValueError('Weekly review must explicitly rank the lead power contests')

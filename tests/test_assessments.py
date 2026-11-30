@@ -88,7 +88,19 @@ class AssessmentIntegrity(unittest.TestCase):
             'alternative': 'An alternative causal explanation.', 'finding': 'Evidence remains insufficient.',
             'consequence': 'Retain the assessment and its stated uncertainty.'
         }]
+        with self.assertRaisesRegex(ValueError, 'explicitly rank'):
+            validate_review(self.before, self.after, 'Weekly')
+        administration = self.current['administration']
+        contest_ids = [row['id'] for row in administration['contests'][:3]]
+        administration['lead_review'] = {
+            'run_id': 'weekly-audit-fixture',
+            'contest_ids': contest_ids,
+            'reason': 'The first contest has current decision authority at stake.',
+        }
         validate_review(self.before, self.after, 'Weekly')
+        administration['lead_review']['contest_ids'] = [contest_ids[0]] * 3
+        with self.assertRaisesRegex(ValueError, 'distinct existing contests'):
+            validate_review(self.before, self.after, 'Weekly')
 
     def test_missing_issue_actor_is_rejected(self):
         self.after['collections']['assessments']['issues']['AI']['actors'].pop()

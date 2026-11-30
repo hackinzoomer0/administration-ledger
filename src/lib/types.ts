@@ -300,6 +300,7 @@ export interface CurrentAssessment {
     headline: string;
     summary: string;
     contests: PowerContest[];
+    lead_review?: { run_id: string; contest_ids: string[]; reason: string };
   };
   nomination: {
     scenario_labels?: {

@@ -1,6 +1,7 @@
 import { Box, Button, Divider, Stack, Typography } from "@mui/material";
 import { Link as RouterLink } from "react-router-dom";
 import { data } from "../lib/data";
+import { orderPowerContests } from "../lib/selectors";
 import { useEvidence } from "../lib/evidence-context";
 import { AssessmentMeta } from "../components/AssessmentMeta";
 import { CandidateList } from "../components/CandidateList";
@@ -60,12 +61,14 @@ export default function Home() {
             {data.assessment.administration.summary}
           </Typography>
           <Typography variant="caption" color="text.secondary">
-            Selected consequential contests; other issues retain their review
-            limitations.
+            Lead developments in administration power
           </Typography>
           <PowerList
             compact
-            contests={data.assessment.administration.contests.slice(0, 3)}
+            contests={orderPowerContests(data.assessment.administration).slice(
+              0,
+              3,
+            )}
           />
           <Button
             component={RouterLink}
