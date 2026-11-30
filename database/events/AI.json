@@ -2271,6 +2271,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The White House defended its role in a decision Nvidia’s board made."
+    },
+    {
+      "id": "ai-2026-11-25-cerberus-agrees-to-buy-airbus-us-space",
+      "date": "2026-11-25",
+      "precision": "day",
+      "issues": [
+        "AI"
+      ],
+      "kind": "act",
+      "actor": "Cerberus Capital Management",
+      "text": "Cerberus agrees to buy Airbus’s U.S. space systems business",
+      "context": "Cerberus Capital Management said funds and accounts it manages signed an agreement to buy Airbus’s U.S. space systems business. Closing remains pending in the announcement.",
+      "source": "https://www.cerberus.com/media/cerberus-to-acquire-the-u-s-space-systems-business-of-airbus/",
+      "url": "https://www.cerberus.com/media/cerberus-to-acquire-the-u-s-space-systems-business-of-airbus/",
+      "tier": "documented",
+      "weight": 2,
+      "rationale": "My reading: If the sale closes, Cerberus will own an additional U.S. spacecraft supplier. The agreement does not itself transfer federal contracts or establish that federal officials favored the deal.",
+      "origin": "weekly shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "The agreement leaves government procurement authority unchanged."
     }
   ]
 }

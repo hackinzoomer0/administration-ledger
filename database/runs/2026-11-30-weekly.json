@@ -1,0 +1,1459 @@
+{
+  "date": "2026-11-30",
+  "type": "weekly",
+  "added": 3,
+  "summary": "INCOMPLETE: This week’s review recovered three earlier episodes and updated the nomination and personnel assessments. Vice President JD Vance still leads. Secretary of State Marco Rubio has a stronger path if he runs. Full historical pattern checks and candidate filings remain open.",
+  "scope": "Reviewed the Republican nomination race, congressional oversight and selected decisions by federal agencies and state officials. The review recovered three episodes from independent news indexes. A broader historical audit and some candidate financing and hiring checks remain open.",
+  "research_review": {
+    "standard": "question_review_v1",
+    "priorities": [
+      {
+        "id": "iowa-disposal",
+        "question": "What did EPA measure and who got warning before the Iowa blast?",
+        "importance": "Public safety and warning responsibilities can change separately.",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "current_answer": "EPA’s initial paired water sampling supports reassurance at tested untreated sources outside the path of the plume. Delivery times for the Army’s warnings remain open.",
+        "explanations": [
+          {
+            "explanation": "The first samples narrow immediate water concerns at the tested locations.",
+            "weight": "dominant",
+            "reason": "EPA published a before-and-after comparison and located the sources outside the plume.",
+            "discriminating_observation": "Compare paired measurements inside the exposure area."
+          },
+          {
+            "explanation": "Earlier permit notices reached official offices while warning about the operation itself may have arrived later.",
+            "weight": "credible",
+            "reason": "EPA told AP about government recipients, while Ernst and Turek criticized communication.",
+            "discriminating_observation": "Obtain dated dispatch and receipt records for each type of notice."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "More paired lab results become public.",
+            "likelihood": "high",
+            "impact": "high",
+            "reason": "EPA is processing additional samples.",
+            "assessment_effect": "Reassess exposure and the need for government response."
+          }
+        ],
+        "status": "partial",
+        "outcome": "EPA’s initial paired water sampling supports reassurance at tested untreated sources outside the path of the plume. Delivery times for the Army’s warnings remain open.",
+        "next_action": "Check EPA lab releases and dated notice records.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "8c7a824929bb715664092320",
+          "8d95fd6b294b3b710c5c507c"
+        ]
+      },
+      {
+        "id": "cloud-accountability",
+        "question": "Does the reported Cloud One intrusion change oversight or personnel risks?",
+        "importance": "A military system failure could expose gaps in Pentagon supervision.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/MID"
+        ],
+        "current_answer": "The AP account points to containment of the Cloud One intrusion. Himes’s public inquiry concerns a different system, Starlink. The Post’s report of a briefing to Hegseth remains disputed. No confirmed replacement or personnel action followed in the reviewed public material.",
+        "explanations": [
+          {
+            "explanation": "The incident was contained before it disrupted critical systems.",
+            "weight": "credible",
+            "reason": "AP attributed that account to an unnamed person familiar with the incident.",
+            "discriminating_observation": "A named Pentagon statement or a report to Congress documenting the timeline and systems affected."
+          },
+          {
+            "explanation": "A specific reported intrusion creates a case for oversight.",
+            "weight": "dominant",
+            "reason": "A separate source corroborated parts of the account and the service declined to discuss its systems.",
+            "discriminating_observation": "Seek an official investigation or testimony."
+          },
+          {
+            "explanation": "The event reflects a common cause across earlier federal outages.",
+            "weight": "limited",
+            "reason": "The intake established neither a common mechanism nor a common actor.",
+            "discriminating_observation": "Look for a public investigation tying incidents together."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "A named committee requests Cloud One records.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "The incoming majority has scheduling leverage and concrete questions to ask.",
+            "assessment_effect": "Reassess which officials face scrutiny."
+          },
+          {
+            "development": "The president replaces a senior official in response.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "This intake found no formal job action or attributed presidential decision.",
+            "assessment_effect": "Reassess control of Pentagon decisions."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The AP account points to containment of the Cloud One intrusion. Himes’s public inquiry concerns a different system, Starlink. The Post’s report of a briefing to Hegseth remains disputed. No confirmed replacement or personnel action followed in the reviewed public material.",
+        "next_action": "Check Pentagon and committee statements for scope, responsibility, repair and personnel action.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "eec1ea0911f6f848823b0c96",
+          "6624435ca6b88611e371457d",
+          "d2c86e37b8e55c1021ddca59"
+        ]
+      },
+      {
+        "id": "gdp-revision",
+        "question": "Did the GDP release schedule move and did Commerce open an inquiry?",
+        "importance": "Formal scrutiny could affect federal statistical independence.",
+        "affected_assessments": [
+          "assessments/issues/FED"
+        ],
+        "current_answer": "The second estimate followed an announced release schedule. Trump demanded an inquiry; a separate formal inquiry with identified staff or terms remains unverified.",
+        "explanations": [
+          {
+            "explanation": "A routine estimate explains the release timing.",
+            "weight": "dominant",
+            "reason": "The dated schedule documented in the November 27 review preceded the election.",
+            "discriminating_observation": "Check inquiry terms or records showing departures from normal practice."
+          },
+          {
+            "explanation": "The bureau chose a later release date to hide growth.",
+            "weight": "contradicted",
+            "reason": "The published schedule preceded the election.",
+            "discriminating_observation": "A separate claim about input manipulation requires separate evidence."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Commerce publicly identifies an investigator.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "Trump asked for an inquiry, but a formal notice was not found and the agency index was blocked.",
+            "assessment_effect": "Update the assessment of political oversight of the bureau."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The second estimate followed an announced release schedule. Trump demanded an inquiry; a separate formal inquiry with identified staff or terms remains unverified.",
+        "next_action": "Check Commerce and its inspector general for a notice.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "4fe79d84cf2b73e9b9531f2d",
+          "5231c0cedc01f106d8b6cd92",
+          "b013266bf2daccf15d3f6555"
+        ]
+      },
+      {
+        "id": "epstein-records-catchup",
+        "question": "Has Massie secured a floor vote or has Drew Lynch produced records?",
+        "importance": "Either outcome could change the House’s leverage over disclosure.",
+        "affected_assessments": [
+          "assessments/issues/EPS"
+        ],
+        "current_answer": "The House Clerk and Congressional Record establish Massie’s route to a vote; reviewed floor materials do not establish a completed vote. State attorneys general support an enforcement route. Oversight Democrats have not publicly confirmed Lynch’s production in the sources reviewed.",
+        "explanations": [
+          {
+            "explanation": "Petition leverage and the records request are still the public milestones.",
+            "weight": "dominant",
+            "reason": "The Clerk and committee records show the mechanisms but the targeted checks did not verify execution.",
+            "discriminating_observation": "Find a roll call, public production or compulsory action."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "House members obtain a floor vote or a formal production response.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "The petition has a procedural route and the committee can pursue records.",
+            "assessment_effect": "Reassess congressional access to records."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The House Clerk and Congressional Record establish Massie’s route to a vote; reviewed floor materials do not establish a completed vote. State attorneys general support an enforcement route. Oversight Democrats have not publicly confirmed Lynch’s production in the sources reviewed.",
+        "next_action": "Check House votes and committee releases when Congress returns.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "da74a32aa85715a184625b87",
+          "d271e0dc9bb69199111a3cba",
+          "9e92f0a876b9aa869f516466",
+          "6a206c011b7cb7ca66eed614",
+          "fe71541f243f2e85674d0064",
+          "baf6b0f2b6b626ca2a6a0519",
+          "f45718b08a49972b2e33f74f",
+          "acafa8534af64f6b256a7e9f",
+          "c4ca2870ff1bc39a6216c68b"
+        ]
+      },
+      {
+        "id": "organizer-choice",
+        "question": "Which Republican donors or organizers have a reason to support a candidate other than Vance, and what would turn interest into an actual campaign?",
+        "importance": "Named recruiters and conditional donor interest can shape entry before a formal announcement.",
+        "affected_assessments": [
+          "assessments/current",
+          "nominations/republican_2028"
+        ],
+        "current_answer": "Vance has an available Senate campaign network and visible access to Trump. Griffin reportedly favors Rubio if he enters, and a Vermont Republican chair doubts Vance can change direction.",
+        "explanations": [
+          {
+            "explanation": "Trump access and existing staff keep Vance the easiest candidate to organize around.",
+            "weight": "dominant",
+            "reason": "The reported Senate team and AP account show concrete advantages. Several primary polls still show Vance ahead.",
+            "discriminating_observation": "Look for named early-state Vance hires and an endorsement."
+          },
+          {
+            "explanation": "Donors and organizers skeptical of Vance’s general-election appeal can help a rival enter.",
+            "weight": "credible",
+            "reason": "The Atlantic names an on-record critic and reports a potential donor for Rubio. Other polls show measurable support for Rubio.",
+            "discriminating_observation": "Look for a Rubio decision and identifiable spending or organizers."
+          },
+          {
+            "explanation": "Vance’s weak general-election appeal in elite interviews establishes mass Republican primary abandonment.",
+            "weight": "limited",
+            "reason": "These interviews do not sample primary voters. The primary polls disagree and report a different outcome.",
+            "discriminating_observation": "Check comparable repeated surveys and voter participation."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Rubio makes preparations public and Griffin commits money.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "The reported interest depends on Rubio entering.",
+            "assessment_effect": "Reassess the gap between the two administration officials."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The evidence supports a smaller Vance advantage without establishing that a replacement coalition has formed.",
+        "next_action": "Check original filings and identifiable commitments.",
+        "next_check": "2026-12-07",
+        "source_receipt_ids": [
+          "fdd676920f2e83822f7814be",
+          "00e41c67bf2c73b850d410a2",
+          "0af11f1ae9d5c5343c1e0392",
+          "0b9d8abfad871f0970132ded",
+          "3ece6e88074cf10902b7de67",
+          "46b2a837a8f7dd047a4c1b7d",
+          "dcc7a573db00e8b2b40bc030"
+        ]
+      }
+    ],
+    "coverage_debt": {
+      "AI": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check Nvidia’s House interviews, Commerce licensing records and the Office of the National Cyber Director’s acting designation.",
+        "next_check": "2026-12-02",
+        "reason": "One targeted dated record verified. Other standing claims retain their last verified coverage.",
+        "attempt_receipt_ids": [
+          "988d2cd1ba11b534631ca7ac"
+        ]
+      },
+      "EPS": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check for Massie’s floor motion and responses to investigation letters.",
+        "next_check": "2026-12-02",
+        "reason": "Targeted dated evidence reviewed; listed follow-up remains open.",
+        "attempt_receipt_ids": [
+          "acafa8534af64f6b256a7e9f",
+          "f45718b08a49972b2e33f74f",
+          "baf6b0f2b6b626ca2a6a0519",
+          "da74a32aa85715a184625b87"
+        ]
+      },
+      "FED": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check the Cook docket and any new White House hearing notice.",
+        "next_check": "2026-12-02",
+        "reason": "One targeted dated record verified. Other standing claims retain their last verified coverage.",
+        "attempt_receipt_ids": [
+          "eaa87f6f95d3b7de5d17c32b"
+        ]
+      },
+      "IMM": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check Mullin hearing outcome, Project Rousseau operative orders and Big Bend construction.",
+        "next_check": "2026-12-02",
+        "reason": "One targeted dated record verified. Other standing claims retain their last verified coverage.",
+        "attempt_receipt_ids": [
+          "b4eba1b9c57c76d24106e78a"
+        ]
+      },
+      "IRN": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check any funding text, White House response and official military orders.",
+        "next_check": "2026-12-02",
+        "reason": "Targeted dated evidence reviewed; listed follow-up remains open."
+      },
+      "MID": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check Alaska certification, House leadership votes and contractor replies to committees.",
+        "next_check": "2026-12-02",
+        "reason": "Targeted dated evidence reviewed; listed follow-up remains open."
+      },
+      "RUS": {
+        "last_verified": "2026-11-28",
+        "next_action": "Check a dated handover, APEC statements, and Lukoil license.",
+        "next_check": "2026-12-07",
+        "reason": "Carried prior dated findings. The weekly intake did not verify full issue coverage."
+      },
+      "SUC": {
+        "last_verified": "2026-11-30",
+        "next_action": "Check RNC leadership, candidate replies and named organizers or donor commitments.",
+        "next_check": "2026-12-02",
+        "reason": "Targeted dated evidence reviewed; listed follow-up remains open."
+      },
+      "TAR": {
+        "last_verified": "2026-11-27",
+        "next_action": "Check operative tariff orders and signed or implemented agreements.",
+        "next_check": "2026-12-07",
+        "reason": "Carried prior dated findings. The weekly intake did not verify full issue coverage."
+      },
+      "VEN": {
+        "last_verified": "2026-11-28",
+        "next_action": "Check for the delegations’ closing statement and electoral council decisions.",
+        "next_check": "2026-12-07",
+        "reason": "Carried prior dated findings. The weekly intake did not verify full issue coverage."
+      }
+    },
+    "prior_dispositions": {
+      "iowa-disposal": "Continued with refreshed evidence at the stated scope.",
+      "cloud-accountability": "Continued with refreshed evidence at the stated scope.",
+      "gdp-revision": "Continued with refreshed evidence at the stated scope.",
+      "epstein-records-catchup": "Continued with refreshed evidence at the stated scope."
+    },
+    "discovery_question": "Which Republican donors or organizers have a reason to support a candidate other than Vance, and what would turn interest into an actual campaign?",
+    "discovery_disposition": "Named a Republican chair questioning Vance and a donor reportedly willing to back Rubio if he enters. These individual signals create plausible recruitment channels without demonstrating broad transfer.",
+    "premise_reconciliation": "Preserved war and inflation concern, added a credible contest for institutional support, and treated the Hegseth referral as procedural. Government title, political exposure, and an actual job change are distinct.",
+    "source_receipts": [
+      {
+        "kind": "source",
+        "value": "https://www.theatlantic.com/politics/2026/11/jd-vance-2028-president/689506/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Dame publicly doubts Vance can offer a change of direction; Johnson defends his retail skills. Sources report Griffin would back Rubio if he runs, and Vance’s Senate campaign team is available. These are individual signals and attributed intentions.",
+        "reporting_origin": "The Atlantic",
+        "id": "fdd676920f2e83822f7814be"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/51e5b2d59dde257803c1b231951eec87",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Vance golfed with Trump. Trump said they did not discuss the race. Access is visible; an endorsement is not established.",
+        "reporting_origin": "Associated Press",
+        "id": "00e41c67bf2c73b850d410a2"
+      },
+      {
+        "kind": "source",
+        "value": "https://d2233.cms.socastsrm.com/2026/11/16/republican-2028-field-takes-shape-after-midterm-drubbing/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Reuters reporting via syndication describes exploratory efforts around Vance, Cruz, DeSantis and Youngkin, and sources doubtful Rubio will enter.",
+        "reporting_origin": "Reuters",
+        "id": "0b9d8abfad871f0970132ded"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Politics/ron-desantis-door-open-presidential-run-made-final/story?id=137933111",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "DeSantis is considering a run. ABC describes past donor support and costly 2024 campaign infighting.",
+        "reporting_origin": "ABC News",
+        "id": "2a2e0923ab837ce0143f26b3"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.washingtonpost.com/politics/2026/11/08/potential-vance-challengers-smell-blood-water-after-brutal-gop-losses/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "The Post reported possible Cruz plans with Jeff Roe, Rockbridge’s meeting and Iowa organizer interest in the race.",
+        "reporting_origin": "The Washington Post",
+        "id": "cecac9c02f9eaa917f54809c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.ajc.com/politics/2026/11/georgians-2028-presidential-spotlight/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Aides say Kemp is considering a bid. Georgia operative Jordan Fuchs described his appeal as independent of Trump; Kemp stumped for Alan Wilson in South Carolina.",
+        "reporting_origin": "Atlanta Journal-Constitution",
+        "id": "70819ae1f31b34b89764b100"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.pbs.org/video/november-27-2026-VKQ7X0/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Panel discusses Paul’s 2028 options and reports a Paul chant at Massie’s concession. The panel and chant are narrow evidence, not a representative voter sample.",
+        "reporting_origin": "Kentucky Educational Television",
+        "id": "c1aa770cbf54c7f953c2bc32"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/08/massie-president-2028-libertarian",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Organizers are exploring a Libertarian option for Massie. Their interest does not establish his consent or Republican primary support.",
+        "reporting_origin": "Axios",
+        "id": "952fd11f0c193587f073cca0"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/22/trump-mcentee-maga-tiktok",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "McEntee’s online distribution grew out of a Thiel-backed dating venture; a friend describes intense support among purists. Business support and follower counts do not establish electoral commitments.",
+        "reporting_origin": "Axios",
+        "id": "86f9e94bc3359659ca63fefd"
+      },
+      {
+        "kind": "source",
+        "value": "https://share.snipd.com/episode/4a0f6e53-ab05-4e24-a134-183d5ec37577",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Chapter index flags candidacy, Iran and staffing remarks. The index gives leads but does not verify tone, exact wording or audience reception.",
+        "reporting_origin": "Snipd",
+        "id": "04d9b5de75fe83b39572c68e"
+      },
+      {
+        "kind": "source",
+        "value": "https://d3nkl3psvxxpe9.cloudfront.net/documents/econtoplines_5o8tkY1.pdf",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "November 9–11 toplines categorize open-ended responses among people who said they would vote in the Republican primary or caucus. Vance 40%, Rubio 33%, DeSantis 14%, Massie 1%.",
+        "reporting_origin": "The Economist and YouGov",
+        "id": "0af11f1ae9d5c5343c1e0392"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/Votes/2026317?Page=1",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "House referred H.Res.1655 by 211–204; 18 did not vote.",
+        "reporting_origin": "House Clerk",
+        "id": "7facf8583e1da9d62a7664cb"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/imo/media/doc/2026-10-30garciatodrewlynchreguilfoyleclean.pdf",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Garcia requested production and a written answer from Drew Lynch by November 13.",
+        "reporting_origin": "House Oversight Democrats",
+        "id": "fe71541f243f2e85674d0064"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/news/press-releases",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Current public press index did not establish a Lynch response or subpoena.",
+        "reporting_origin": "House Oversight Democrats",
+        "id": "baf6b0f2b6b626ca2a6a0519"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.govinfo.gov/content/pkg/CREC-2026-11-19/html/CREC-2026-11-19-pt1-PgH6314.htm",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Massie discussed reaching the signature threshold and asked leaders to schedule the bill.",
+        "reporting_origin": "Congressional Record",
+        "id": "da74a32aa85715a184625b87"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/DischargePetition/2026083127",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Official discharge petition and signatures for H.Res.1430.",
+        "reporting_origin": "House Clerk",
+        "id": "d271e0dc9bb69199111a3cba"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/static/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "November 27 floor summary and November 30 meeting notice do not establish a vote on the second Epstein bill.",
+        "reporting_origin": "House Clerk",
+        "id": "9e92f0a876b9aa869f516466"
+      },
+      {
+        "kind": "source",
+        "value": "https://it.ag.ny.gov/sites/default/files/letters/ags-letter-to-congress-on-epstein-files-transparency-act-ii.pdf",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "State attorneys general urged Congress to pass the second disclosure bill with a legal enforcement route.",
+        "reporting_origin": "New York Attorney General",
+        "id": "6a206c011b7cb7ca66eed614"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "EPA found no elevation in initial samples of untreated source water from outside the actual plume.",
+        "reporting_origin": "EPA",
+        "id": "8c7a824929bb715664092320"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.bea.gov/index.php/news/schedule/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Public schedule lists November 25 for the second Q3 GDP estimate; the calendar alone cannot establish whether a separate inquiry opened.",
+        "reporting_origin": "Bureau of Economic Analysis",
+        "id": "4fe79d84cf2b73e9b9531f2d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/26/trump-gdp-investigation-economy-statistics",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Trump demanded an inquiry; Axios reports the estimate came out on the previously announced schedule.",
+        "reporting_origin": "Axios",
+        "id": "5231c0cedc01f106d8b6cd92"
+      },
+      {
+        "kind": "source",
+        "value": "https://ebs.publicnow.com/view/A52B9F2BC6380E5907D14B526DAFCD8C0E65F7D4",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Archived RSF release calls for FCC Chair Brendan Carr’s impeachment and alleges misuse of regulatory authority.",
+        "reporting_origin": "Reporters Without Borders",
+        "id": "3100cbfe962cacc798f90e94"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.blumenthal.senate.gov/imo/media/doc/2026-11-05_letter_from_sen_richardblumenthaltofcc.pdf",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Senate investigators seek FCC records on speech and media consolidation.",
+        "reporting_origin": "Senator Richard Blumenthal",
+        "id": "2bf1895374789d5f5e7b936b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Incoming Intelligence chair Jim Himes raised a specific oversight question about SpaceX.",
+        "reporting_origin": "The Washington Post",
+        "id": "6624435ca6b88611e371457d"
+      },
+      {
+        "kind": "source",
+        "value": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Reports SpaceX’s denial and Himes’s on-air response. Underlying allegation traces to the Post.",
+        "reporting_origin": "TechCrunch",
+        "id": "d2c86e37b8e55c1021ddca59"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/ab83ba3e35348124047ffadb20188ee3",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Iranian official said Tehran was preparing to challenge the blockade without disclosing implementation details.",
+        "reporting_origin": "Associated Press",
+        "id": "af2bffca46199b021f378763"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/newsletters/axios-future-of-energy-5f78fec0-ec06-11f1-a15f-690913723218",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Manufacturers advertised in swing districts and Democratic lawmakers are divided on permitting.",
+        "reporting_origin": "Axios",
+        "id": "3c3a73221436040fc68f1a5b"
+      },
+      {
+        "kind": "source",
+        "value": "https://time.com/article/2026/11/23/a-guide-to-the-4-caucuses-that-could-shape-the-democratic-house/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "read",
+        "result": "Incoming House moderates have a larger caucus and affordability priorities; Trump retains the veto.",
+        "reporting_origin": "Time",
+        "id": "0346df9530481fd0461fec36"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/25/kushner-presses-netanyahu-gaza-peace-plan",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Axios describes Kushner pressing Netanyahu to implement the Gaza plan.",
+        "reporting_origin": "Axios",
+        "id": "94b05b118ba477b2392a5b96"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.thedailybeast.com/republican-star-bows-out-of-2028-with-parting-shot",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Reports Haley’s direct statement on NBC that she will not run in 2028; NBC was inaccessible.",
+        "reporting_origin": "The Daily Beast",
+        "id": "e5d72b7fa5aa87a22dd57e2d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.blumenthal.senate.gov/imo/media/doc/2026-11-05_letters_from_sen_blumenthal_to_wh_ballroom_donors.pdf",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Shared weekly intake and challenge",
+        "status": "headline_only",
+        "result": "Letters ask donors to begin producing records by November 30; response is not established.",
+        "reporting_origin": "Senator Richard Blumenthal",
+        "id": "fba920b0809e6be69675c73f"
+      },
+      {
+        "kind": "query",
+        "value": "site:oversightdemocrats.house.gov Drew Lynch Guilfoyle subpoena records November 13 2026 November 30 Garcia contractor",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located Garcia letter and committee release; no public production confirmation surfaced.",
+        "reporting_origin": "Web search",
+        "id": "acafa8534af64f6b256a7e9f"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Hegseth NPR Garcia Canada briefing impeachment Pentagon Cloud One Associated Press Nov 29 Hegseth",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located AP account of containment and reporting on disputed Starlink briefing; no connection to a specific personnel order established.",
+        "reporting_origin": "Web search",
+        "id": "eec1ea0911f6f848823b0c96"
+      },
+      {
+        "kind": "query",
+        "value": "November 2026 BEA GDP revision Trump Commerce investigation formal schedule pre election November GDP Trump Commerce November 2026",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located original release schedule and reporting on the demand; no formal investigation verified.",
+        "reporting_origin": "Web search",
+        "id": "b013266bf2daccf15d3f6555"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 EPA Iowa disposal explosion plume water tests November Iowa EPA blast",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located primary EPA results and independent Reuters coverage; warning receipt times remain open.",
+        "reporting_origin": "Web search",
+        "id": "8d95fd6b294b3b710c5c507c"
+      },
+      {
+        "kind": "query",
+        "value": "November 2026 FCC Brendan Carr impeachment RSF H Res Trump cabinet Stephen Miller impeachment articles November 2026 Congress Hegseth H Res 1655 actions Epstein H R 2026 Massie House discharge petition",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located Carr advocacy and Hegseth vote; no Carr articles verified.",
+        "reporting_origin": "Web search",
+        "id": "46b69c5575af90a2fefd056b"
+      },
+      {
+        "kind": "query",
+        "value": "2026 November John McEntee interview Project 2025 2028 The Right Stuff conservative youth Rand Paul Thomas Massie rally November 2026 supporters",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located Axios profile, interview index and Kentucky discussion; no presidential donor transfer verified.",
+        "reporting_origin": "Web search",
+        "id": "dcc7a573db00e8b2b40bc030"
+      },
+      {
+        "kind": "query",
+        "value": "Brian Kemp November 2026 2028 presidential interview Georgia Republican Governors Brian Kemp leadership committee PAC 2026 election AP November",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located Georgia reporting and operative comments, not a national organizing commitment.",
+        "reporting_origin": "Web search",
+        "id": "46b2a837a8f7dd047a4c1b7d"
+      },
+      {
+        "kind": "query",
+        "value": "2026 November Republican presidential primary poll Vance Rubio November 2026 pollsters Trump Republican Cox Echelon YouGov",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located YouGov toplines and differently framed Echelon and Emerson results.",
+        "reporting_origin": "Web search",
+        "id": "3ece6e88074cf10902b7de67"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 Congress House Epstein Files Transparency Act II floor schedule majority leader November 30 2026",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Located Clerk, Congressional Record and tentative floor reporting; no completed roll call verified.",
+        "reporting_origin": "Web search",
+        "id": "f45718b08a49972b2e33f74f"
+      },
+      {
+        "kind": "query",
+        "value": "site:theguardian.com/us-news/2026/nov November 24 25 26 27 28 29 30 Trump Congress news FCC Iowa Iran Nvidia",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Recovered dated US politics coverage for recall.",
+        "reporting_origin": "Web search",
+        "id": "a5ecf505ac7fe79fd0dea67f"
+      },
+      {
+        "kind": "query",
+        "value": "site:axios.com/2026/11 November 24 25 26 27 28 29 30 2026 Congress White House policy roundup",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Recovered dated politics archives and permitting reporting.",
+        "reporting_origin": "Web search",
+        "id": "48f8f00366612d01ccb8a29b"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 major Trump administration news Iran Israel Congress Nvidia tariffs immigration Venezuela Reuters AP November 30 2026",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Found updated Iran and Nvidia coverage plus nomination and domestic budget leads.",
+        "reporting_origin": "Web search",
+        "id": "e2f94df33435204c48d1b984"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 DeSantis former aides comeback 2028 November 30 original Florida former aides DeSantis Republican 2028 campaign",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Weekly discovery or recovery",
+        "status": "read",
+        "result": "Found newer derivative criticisms and accessible ABC reporting on historical campaign infighting; recent criticism is not a new withdrawal.",
+        "reporting_origin": "Web search",
+        "id": "bcb42d791e2f8c4ea77c3ad4"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.cnn.com/politics",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Original index or reporting recovery",
+        "status": "blocked",
+        "result": "Search provider reported domain access blocked; used accessible records or independent reporting.",
+        "reporting_origin": "CNN",
+        "id": "03ccb90179d36b492a52d735"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.nbcnews.com/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Original index or reporting recovery",
+        "status": "blocked",
+        "result": "Search provider reported domain access blocked; used accessible records or independent reporting.",
+        "reporting_origin": "NBC News",
+        "id": "1dea868f70ca81b5cfe0c61f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.congress.gov/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Original index or reporting recovery",
+        "status": "blocked",
+        "result": "Search provider reported domain access blocked; used accessible records or independent reporting.",
+        "reporting_origin": "Congress.gov",
+        "id": "c4ca2870ff1bc39a6216c68b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/politics-policy/2026/11/24",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Dated archive for targeted tariffs, cyber leadership and Nvidia coverage.",
+        "reporting_origin": "Axios",
+        "id": "70aed87fd5cd23e02f289545"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/politics-policy/2026/11/26",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Dated archive for the Iowa disposal, permitting, Airbus transaction, GDP, Axiom and immigration litigation.",
+        "reporting_origin": "Axios",
+        "id": "a331d4357a9d1b64518bd36e"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/politics-policy/2026/11/30",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Dated archive for asylum debate and Nvidia hearing.",
+        "reporting_origin": "Axios",
+        "id": "59455a408cfbed1dd7764739"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theguardian.com/us-news/trump-administration",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Dated headlines on proposed tariffs, the Canada petition, Medicaid and planned Huang questioning.",
+        "reporting_origin": "The Guardian",
+        "id": "943a23076120e61d7f93ec47"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theguardian.com/us-news/trump-administration?page=2",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Dated headlines on the Megaspeed listing and reporting of the admission in a deportation case.",
+        "reporting_origin": "The Guardian",
+        "id": "4eedb5796c075847ae5bf534"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/25/gop-firm-executive-pacs-senators",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Reporting ties an Axiom executive to efforts against two Republican senators. Does not establish Cruz’s involvement or a 2028 contract.",
+        "reporting_origin": "Axios",
+        "id": "103421c3a9f6b169e399bf1c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.cerberus.com/media/cerberus-to-acquire-the-u-s-space-systems-business-of-airbus/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Company announced a signed acquisition agreement; closing is a distinct step.",
+        "reporting_origin": "Cerberus Capital Management",
+        "id": "988d2cd1ba11b534631ca7ac"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130208-en.html",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Virginia elected a federal transition period ending June 30, 2027 for Medicaid eligibility requirements.",
+        "reporting_origin": "Virginia Governor",
+        "id": "eaa87f6f95d3b7de5d17c32b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "The Tribune quotes the government recognizing the plaintiff’s U.S. citizenship in its motion to dismiss. No ruling established.",
+        "reporting_origin": "The Texas Tribune",
+        "id": "b4eba1b9c57c76d24106e78a"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theguardian.com/us-news/2026/nov/23/trump-administration-deported-citizen-mexico",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Dated discovery report credits the Texas Tribune for obtaining the filing.",
+        "reporting_origin": "The Guardian",
+        "id": "e7fedb72d3fc9248e256295e"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+        "window": "2026-11-23/2026-11-30",
+        "purpose": "Independent recall and original-source follow-up",
+        "status": "read",
+        "result": "Reads on upcoming committee scrutiny; use existing hearing episode without duplicate credit.",
+        "reporting_origin": "Axios",
+        "id": "5f9462280dd1969f85b48324"
+      }
+    ],
+    "execution_points": [
+      "before_intake",
+      "during_adjudication",
+      "before_preflight"
+    ],
+    "omitted_mechanism": "State attorneys general are potential enforcers of records disclosure. Their letter shows demand before the proposed legislation becomes law. Republican donor and organizer competition can also develop without a new foreign-policy shock.",
+    "test_discrimination": "A dated hire, payment or state committee role distinguishes organization from a favorable profile. A House referral, funding vote and Senate conviction test different mechanisms. Keep original nominee deadlines.",
+    "implementation_counterparty": "State attorneys general would need enacted authority before bringing the contemplated suits. The Pentagon and SpaceX can contest factual and contractual predicates. Iranian officials can try to break the blockade; a statement does not establish they can.",
+    "motive_alternatives": "Massie gets visibility from forcing votes and has a repeated record of legislative work on war powers and disclosure. Donors can consider general-election viability and policy interests together. No private exchange is established.",
+    "prediction_outcomes": "No terminal nominee prediction was due. Hegseth’s procedural test remains met. Lynch’s deadline passed with production and subpoena status unresolved. January agenda remains pending.",
+    "candidate_share_sensitivity": "Recomputed all eight candidate allocations and the inherited 10-point environment stresses using the fixed scenario mixture. The comparison record states the competing inputs and why they lost.",
+    "recall_shortfall": "CNN was blocked. Used dated Axios archives and the Guardian politics index to compare 17 headlines against targeted episode and run retrieval. Several unmatched reports remain leads without complete source or duplicate checks.",
+    "receipt_age_review": "The prior Oversight index receipt was dated November 25. The public index was refreshed on November 30. A fresh query was necessary for the targeted Lynch wording, which had no matching receipt. The original YouGov table was checked again. It codes open-ended answers, so it is not the same ballot design as the carried Echelon result.",
+    "preflight_reassessment": "Rechecked this week’s answers against the Clerk, YouGov questionnaire, committee sources and source recovery log. Distinguish the House’s referral, possible Epstein legislation, pending private production and named voter preferences from their consequences. Keep current and candidate assessments tied to the changes the evidence can support."
+  },
+  "reviewed_episode_ids": [
+    "mid-2026-11-10-hegseth-judiciary-referral",
+    "mid-2026-11-28-epa-reports-first-water-tests",
+    "mid-2026-11-29-himes-seeks-answers-on-starlink",
+    "suc-2026-11-29-trump-plays-golf-with-vance",
+    "ai-2026-11-22-nvidia-board-reinstates-huang",
+    "mid-2026-11-11-rsf-urges-carr-impeachment",
+    "ai-2026-11-25-cerberus-agrees-to-buy-airbus-us-space",
+    "fed-2026-11-25-virginia-delays-medicaid-eligibility-changes",
+    "imm-2026-11-20-doj-acknowledges-deported-man-us-citizenship"
+  ],
+  "changed_entries": [
+    "assessments/current",
+    "nominations/republican_2028",
+    "impeachments/all",
+    "events/AI",
+    "assessments/issues",
+    "events/FED",
+    "events/IMM"
+  ],
+  "unresolved_claims": [
+    "Whether Drew Lynch supplied records or received a subpoena, and whether the House voted on Representative Thomas Massie’s second Epstein records bill.",
+    "When residents and officials received warnings before the Army’s Iowa detonation.",
+    "How far the Air Force Cloud One intrusion reached and whether the Pentagon briefed Defense Secretary Pete Hegseth about reported Iranian Starlink use.",
+    "Whether Commerce opened a formal inquiry into the economic growth figures, and which donors and organizers will commit to Republican candidates."
+  ],
+  "evidence_needed": {
+    "next": "Obtain roll call or official floor action, committee production notice, dated warning delivery records, formal agency inquiry statements, and named candidate hires or payments."
+  },
+  "assessment_audit": {
+    "major_developments": [
+      {
+        "finding": "Himes’s call increased the practical oversight exposure of SpaceX, while the company disputed the underlying report.",
+        "event_ids": [
+          "mid-2026-11-29-himes-seeks-answers-on-starlink"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/current"
+        ],
+        "reason": "The incoming chair can pursue records and testimony after taking office. His public remarks do not establish receipt of a briefing by Hegseth."
+      },
+      {
+        "finding": "Initial EPA results cover untreated sources outside the actual plume.",
+        "event_ids": [
+          "mid-2026-11-28-epa-reports-first-water-tests"
+        ],
+        "disposition": "held",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "Existing assessment already preserves the sample limits and does not resolve whether residents were warned."
+      },
+      {
+        "finding": "Trump continued to give Vance access while Republican organizers weighed alternatives.",
+        "event_ids": [
+          "suc-2026-11-29-trump-plays-golf-with-vance",
+          "suc-2026-11-19-polls-split-on-rubio-and-vance"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/current",
+          "nominations/republican_2028"
+        ],
+        "reason": "Direct access keeps Vance in a strong position, while reported conditional support for Rubio keeps a credible alternative open."
+      },
+      {
+        "finding": "Cerberus agrees to buy Airbus’s U.S. space systems business",
+        "event_ids": [
+          "ai-2026-11-25-cerberus-agrees-to-buy-airbus-us-space"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI"
+        ],
+        "reason": "If the sale closes, Cerberus will own an additional U.S. spacecraft supplier. The agreement does not itself transfer federal contracts or establish that federal officials favored the deal."
+      },
+      {
+        "finding": "Virginia delays Medicaid eligibility changes through June 2027",
+        "event_ids": [
+          "fed-2026-11-25-virginia-delays-medicaid-eligibility-changes"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/FED"
+        ],
+        "reason": "The delay gives Virginia more time to update its enrollment systems and gives residents more time before the new rules can affect coverage. The federal requirements still apply after the transition."
+      },
+      {
+        "finding": "Justice Department acknowledges U.S. citizenship of a man deported to Mexico",
+        "event_ids": [
+          "imm-2026-11-20-doj-acknowledges-deported-man-us-citizenship"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/IMM"
+        ],
+        "reason": "The admission gives lawmakers and the court a specific case to examine when asking how immigration officers check citizenship. The motion leaves liability and damages for the court to decide."
+      }
+    ],
+    "issue_coverage": {
+      "AI": {
+        "status": "reviewed",
+        "reason": "Reviewed one dated decision or court development. Broader issue coverage remains open."
+      },
+      "EPS": {
+        "status": "reviewed",
+        "reason": "Reviewed selected original records and reporting."
+      },
+      "FED": {
+        "status": "reviewed",
+        "reason": "Reviewed one dated decision or court development. Broader issue coverage remains open."
+      },
+      "IMM": {
+        "status": "reviewed",
+        "reason": "Reviewed one dated decision or court development. Broader issue coverage remains open."
+      },
+      "IRN": {
+        "status": "reviewed",
+        "reason": "Reviewed selected original records and reporting."
+      },
+      "MID": {
+        "status": "reviewed",
+        "reason": "Reviewed selected original records and reporting."
+      },
+      "RUS": {
+        "status": "carried",
+        "reason": "Carried dated findings. Full issue coverage remains open."
+      },
+      "SUC": {
+        "status": "reviewed",
+        "reason": "Reviewed selected original records and reporting."
+      },
+      "TAR": {
+        "status": "carried",
+        "reason": "Carried dated findings. Full issue coverage remains open."
+      },
+      "VEN": {
+        "status": "carried",
+        "reason": "Carried dated findings. Full issue coverage remains open."
+      }
+    },
+    "summary_changed": true,
+    "summary_reason": "Executive authority still controls Iran policy. Congressional leaders and state attorneys general already have avenues to press specific actors, which matters before a hearing, new statute or conviction.",
+    "dated_assumptions": [
+      {
+        "assumption": "Lynch’s November 13 records deadline",
+        "date": "2026-11-13",
+        "status": "pending",
+        "reason": "The original letter is verified. Production or a subpoena remains unresolved."
+      },
+      {
+        "assumption": "Huang’s scheduled Senate Banking testimony",
+        "date": "2026-12-03",
+        "status": "pending",
+        "reason": "The hearing provides a prospective test of export enforcement and the administration’s defense."
+      }
+    ],
+    "challenges": [
+      {
+        "alternative": "Only a congressional vote would change the balance around disclosure.",
+        "finding": "Massie’s completed signature drive and the attorneys general’s letter give legislators and potential enforcers a channel before a vote.",
+        "consequence": "Recognize agenda leverage immediately while holding on enacted enforcement or named misconduct."
+      }
+    ]
+  },
+  "nominee_review": {
+    "probabilities_pct": {
+      "jd_vance": 28.51,
+      "marco_rubio": 14.36,
+      "ron_desantis": 17.7,
+      "ted_cruz": 8.34,
+      "john_mcentee": 6.3,
+      "rand_paul": 10.52,
+      "brian_kemp": 11.4,
+      "thomas_massie": 2.87
+    },
+    "delta_pp": {
+      "jd_vance": -0.79,
+      "marco_rubio": 1.76,
+      "ron_desantis": -0.85,
+      "ted_cruz": -0.06,
+      "john_mcentee": 0.2,
+      "rand_paul": -0.08,
+      "brian_kemp": -0.1,
+      "thomas_massie": -0.08
+    },
+    "nominees_added": [],
+    "candidate_coverage": {
+      "jd_vance": "partial",
+      "marco_rubio": "partial",
+      "ron_desantis": "partial",
+      "ted_cruz": "partial",
+      "john_mcentee": "partial",
+      "rand_paul": "partial",
+      "brian_kemp": "partial",
+      "thomas_massie": "partial"
+    },
+    "wargame_ref": "2026-11-30-weekly",
+    "shared_evidence": [
+      "mid-2026-11-10-hegseth-judiciary-referral",
+      "mid-2026-11-28-epa-reports-first-water-tests",
+      "mid-2026-11-29-himes-seeks-answers-on-starlink",
+      "suc-2026-11-29-trump-plays-golf-with-vance",
+      "ai-2026-11-22-nvidia-board-reinstates-huang",
+      "mid-2026-11-11-rsf-urges-carr-impeachment"
+    ],
+    "cross_report_implications": "The VP’s White House access remains useful while named support and criticism make it harder to count on a unified campaign network. Congress can bring each official’s actions into public view; possible nominee reactions are forecasts and cannot serve as evidence of faction influence.",
+    "gaps": [
+      "Current presidential filings and private commitments received uneven coverage.",
+      "No matched survey shows how continued Trump support overlaps with a preference for war limits, impeachment or any candidate.",
+      "Donor intentions, volunteers and delegates remain distinct. Outside contenders can alter the race."
+    ]
+  },
+  "coverage": {
+    "AI": "Reviewed one dated decision or court development. Broader issue coverage remains open.",
+    "EPS": "Reviewed selected original records and reporting.",
+    "FED": "Reviewed one dated decision or court development. Broader issue coverage remains open.",
+    "IMM": "Reviewed one dated decision or court development. Broader issue coverage remains open.",
+    "IRN": "Reviewed selected original records and reporting.",
+    "MID": "Reviewed selected original records and reporting.",
+    "RUS": "Carried dated findings. Full issue coverage remains open.",
+    "SUC": "Reviewed selected original records and reporting.",
+    "TAR": "Carried dated findings. Full issue coverage remains open.",
+    "VEN": "Carried dated findings. Full issue coverage remains open."
+  },
+  "pattern_review": {
+    "scope": "Rechecked selected historical mechanisms against the latest nomination and contractor evidence. Full pattern catalog and review of individual dockets remain open.",
+    "outcomes": [
+      {
+        "id": "rus-envoy-shift",
+        "disposition": "defer",
+        "reason": "Announced summit access does not establish change in negotiator authority. Check who leads talks and negotiates any license decision."
+      },
+      {
+        "id": "starshield-lever",
+        "disposition": "defer",
+        "reason": "Post reporting describes a pricing dispute. It does not establish a contractual concession or a link to Hegseth’s decisions. Seek contract or participant evidence."
+      },
+      {
+        "id": "vance-squeeze",
+        "disposition": "defer",
+        "reason": "Atlantic reporting finds divergent positions among Republican officials and donors. It does not establish a coordinated funding withdrawal."
+      },
+      {
+        "id": "hegseth-trade-off",
+        "disposition": "defer",
+        "reason": "The referral does not establish a link between Iran operations and deliveries to Ukraine. Seek supply records and authoritative allocation decisions."
+      },
+      {
+        "id": "enforcer-court-wall",
+        "disposition": "defer",
+        "reason": "The operative orders were not verified. Separate each case and remedy."
+      },
+      {
+        "id": "after-nov-3",
+        "disposition": "defer",
+        "reason": "The original deadline passed. The review did not verify all compound military outcomes and leaves the common-intent inference unresolved."
+      }
+    ],
+    "design_warning": "Carry historical compound tests with their original dates. A subset of observations cannot establish the common causal explanation."
+  },
+  "weekly_audit": {
+    "selected_decisions": [
+      "Congressional records enforcement and Hegseth referral",
+      "Iowa warning and testing",
+      "SpaceX and Nvidia oversight",
+      "Republican donor and organizer choices"
+    ],
+    "duplicate_credit": "Do not count the Daily Beast’s Atlantic follow-up as independent confirmation. Do not count SpaceX reporting as confirmation of the contested Post account. Use Clerk for the vote.",
+    "stance_changes": [
+      "Vance’s published criticism of the war can coexist with continued personal access. Rubio’s donor interest remains conditional."
+    ],
+    "financial_motives": [
+      "SpaceX has a commercial and reputational interest in the response to the allegation. Nvidia and the White House have separate commercial and policy interests. Griffin’s reported preference is not a payment."
+    ],
+    "falsifier_scorecard": [
+      "The Hegseth referral remains confirmed. No nominee terminal test was due. Private production and some case-specific records remain unverified."
+    ],
+    "missed_beneficiary": "State attorneys general could gain a direct way to enforce federal records law. The letter and the petition give them leverage now. They cannot use the proposed route before enactment.",
+    "queued_questions": [
+      "Compare the Republican appeal of continued support for Trump with demand for limits on his officials. Watch named recruiting commitments and an Iran appropriations decision."
+    ],
+    "omitted_leads": [
+      "No stored belief about who decides power supply and siting for AI data centers (states, utilities, DOE loans).",
+      "No belief about US standing with European partners on Russia; Europeans are acting apart from Washington (G20 photo, Black Sea truce call).",
+      "No belief about public-health entry bars as a border tool.",
+      "No belief about state equity and loan stakes in minerals and energy as industrial policy; no faction tagged.",
+      "No belief about who in State trades aid for deportation deals."
+    ],
+    "editorial_sample": [
+      "Reviewed current administration summary, contender paths, scenario labels and all nine personnel assessments."
+    ],
+    "clarity_gaps": [
+      "Older issue and profile copy still needs a broader review."
+    ],
+    "memory_note": "Use the Clerk’s exact vote question when reporting conflates procedure and adoption. Count an invitation as a way to meet activists. Look for separate evidence of a campaign endorsement or commitment. Read body text against the source headline before identifying an officeholder.",
+    "personnel_alternatives": {
+      "hegseth": "35% conditional conviction rejected because spending talks do not establish personal attribution or trial votes.",
+      "noem": "55% House rejected pending evidence about her own decisions or a leadership commitment.",
+      "guilfoyle": "25% House rejected because departure alone does not foreclose a disqualification incentive.",
+      "blanche": "30% conditional conviction rejected pending records and cross-party responses."
+    },
+    "recall": {
+      "sampled": 17,
+      "indexes_read": [
+        "https://www.axios.com/politics-policy/2026/11/24",
+        "https://www.axios.com/politics-policy/2026/11/26",
+        "https://www.axios.com/politics-policy/2026/11/30",
+        "https://www.theguardian.com/us-news/trump-administration",
+        "https://www.theguardian.com/us-news/trump-administration?page=2"
+      ],
+      "samples": [
+        {
+          "date": "2026-11-24",
+          "headline": "Trump prepares more targeted tariffs",
+          "index": "https://www.axios.com/politics-policy/2026/11/24",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-24",
+          "headline": "Cyber leadership vacancies",
+          "index": "https://www.axios.com/politics-policy/2026/11/24",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-24",
+          "headline": "Huang returns to Nvidia amid continued scrutiny",
+          "index": "https://www.axios.com/politics-policy/2026/11/24",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "House permitting bill faces a vote",
+          "index": "https://www.axios.com/politics-policy/2026/11/26",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Airbus agrees to sell its U.S. space business",
+          "index": "https://www.axios.com/politics-policy/2026/11/26",
+          "prior_coverage": "unmatched"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Army completes Iowa detonation",
+          "index": "https://www.axios.com/politics-policy/2026/11/26",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "BEA revises third-quarter growth upward",
+          "index": "https://www.axios.com/politics-policy/2026/11/26",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Axiom executive tied to efforts against Republican senators",
+          "index": "https://www.axios.com/politics-policy/2026/11/26",
+          "prior_coverage": "unmatched"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Immigration enforcement lawsuits",
+          "index": "https://www.axios.com/politics-policy/2026/11/26",
+          "prior_coverage": "related only"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Democrats debate asylum restrictions",
+          "index": "https://www.axios.com/politics-policy/2026/11/30",
+          "prior_coverage": "unmatched"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Huang faces congressional questioning",
+          "index": "https://www.axios.com/politics-policy/2026/11/30",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-24",
+          "headline": "Megaspeed goes onto U.S. trade blacklist",
+          "index": "https://www.theguardian.com/us-news/trump-administration?page=2",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-27",
+          "headline": "Canadian petition targets U.S. ambassador",
+          "index": "https://www.theguardian.com/us-news/trump-administration",
+          "prior_coverage": "unmatched"
+        },
+        {
+          "date": "2026-11-26",
+          "headline": "Beijing and Brazil respond to U.S. tariffs",
+          "index": "https://www.theguardian.com/us-news/trump-administration",
+          "prior_coverage": "related only"
+        },
+        {
+          "date": "2026-11-27",
+          "headline": "Federal Medicaid cuts draw concern",
+          "index": "https://www.theguardian.com/us-news/trump-administration",
+          "prior_coverage": "unmatched"
+        },
+        {
+          "date": "2026-11-29",
+          "headline": "Lawmakers plan to question Huang",
+          "index": "https://www.theguardian.com/us-news/trump-administration",
+          "prior_coverage": "covered"
+        },
+        {
+          "date": "2026-11-23",
+          "headline": "Justice Department acknowledged deportation of a U.S. citizen to Mexico",
+          "index": "https://www.theguardian.com/us-news/trump-administration?page=2",
+          "prior_coverage": "unmatched"
+        }
+      ],
+      "misses_recovered": [
+        "Cerberus agreement",
+        "Virginia Medicaid timing",
+        "Justice Department filing acknowledging citizenship",
+        "Axiom organizer lead"
+      ],
+      "still_open": [
+        "Verify Canada’s petition and whether Ottawa took any official action.",
+        "Check the original docket before inferring liability in the deportation case.",
+        "Match the asylum organizing report and China/Brazil reactions to existing issue episodes."
+      ]
+    }
+  },
+  "challenger_review": {
+    "mode": "structured single-analyst opposition",
+    "findings": [
+      "The next Congress can organize inquiries but does not presently control executive decisions. The existing House can take up the discharge motion separately.",
+      "Investors and organizers can consider Rubio despite White House proximity if he runs. A competing allocation was calculated.",
+      "The press-freedom group’s Carr request warrants a watchlist case. The evidence reviewed does not support a numerical forecast.",
+      "The sharp distinction between Gaza implementation and Iran negotiations matters. Diplomatic activity does not establish a durable settlement or lower costs."
+    ]
+  },
+  "public_update": {
+    "warranted": true,
+    "summary": "JD Vance still leads the forecast among eight Republican contenders. Marco Rubio has a stronger route if he enters. The House referral of Pete Hegseth’s impeachment resolution stands, and the latest personnel review adds FCC chair Brendan Carr to the watchlist after a press freedom group called for impeachment. The weekly recall also recovered Virginia’s decision to delay Medicaid eligibility changes, a signed agreement to sell Airbus’s U.S. space systems business, and reporting on a Justice Department court filing acknowledging the citizenship of a man deported to Mexico.",
+    "privacy_screen": "Reviewed changed public prose for owner identifiers, contacts, local paths and credentials. Public sourcing identifies public actors only.",
+    "publication": "Staged for runner review."
+  },
+  "validation_results": {
+    "local": "Staged data, references, calculations and changed public text submitted to the read-only weekly preflight.",
+    "publication": "Runner pending."
+  },
+  "reader_copy_review": {
+    "standard": "reader_copy_v1",
+    "mode": "single_analyst_second_pass",
+    "documents": {
+      "assessments/current": {
+        "fingerprint": "94d22748f973280c58f778a44c1d75106578228de8620880ca7a349a5f71bccd",
+        "reader_takeaway": "Trump still directs Iran policy. Lawmakers can use hearings and petitions to press particular officials. Vance’s Rivals have plausible recruiting routes.",
+        "context_check": "Named the chair, companies, committee, lawmaker and offices; identified what each could do. Scenario titles state what voters do and which policy changes.",
+        "uncertainty_check": "Distinguished disputed Starlink use, planned hearings, a petition and a vote. Described donor and organizer interest as conditional.",
+        "changes_made": [
+          "Named the state attorneys general’s proposed role and the House Judiciary Committee’s next choice.",
+          "Replaced generic administration and scenario headlines with named actors and actions."
+        ]
+      },
+      "assessments/issues": {
+        "fingerprint": "56544f9c88985bb1a8e15e6bdb52728832950d9efdb1d9889f2ecb8037459881",
+        "reader_takeaway": "Virginia has more time to make Medicaid changes, Cerberus signed an agreement with Airbus, and federal lawyers conceded a specific citizenship question.",
+        "context_check": "Each added issue sentence identifies the relevant institution, mechanism and practical stake.",
+        "uncertainty_check": "Signed sale agreement, delayed implementation and unresolved court liability have distinct wording.",
+        "changes_made": [
+          "Added the companies’ names, the Medicaid rules and date, and the court’s remaining decision."
+        ]
+      },
+      "events/AI": {
+        "fingerprint": "1abc897e3754e187535ffb4f0cb8398a73d9753285f297c012963864ba67f21d",
+        "reader_takeaway": "Cerberus announced a signed agreement to buy Airbus’s U.S. space systems business.",
+        "context_check": "The buyer and exact business appear in the headline and opening sentence. The explanation identifies the supplier and procurement stakes.",
+        "uncertainty_check": "The transaction remains an agreement. Closing and government procurement decisions remain distinct.",
+        "changes_made": [
+          "Named the business in context and described the specific procurement limit."
+        ]
+      },
+      "events/FED": {
+        "fingerprint": "7429a0fa261d1cfc3e72447da5f7bf604fdc99c7f98b2773e30f38552f77b74a",
+        "reader_takeaway": "Virginia is using a federal option to delay Medicaid eligibility changes through June 2027.",
+        "context_check": "The standalone headline names the state, program, action and year. The rationale explains why extra time affects residents and enrollment staff.",
+        "uncertainty_check": "The governor announced the decision. The text treats later application of the rules as prospective.",
+        "changes_made": [
+          "Specified the year and Medicaid eligibility changes in the headline and context."
+        ]
+      },
+      "events/IMM": {
+        "fingerprint": "9c79be3cb046737857fc6098c1a1001cf56c598eb5ae85671366777098ddf605",
+        "reader_takeaway": "The Justice Department acknowledged a deported man’s citizenship in a court filing.",
+        "context_check": "The headline identifies the department and the contested act. The description explains the traffic stop, return and pending case.",
+        "uncertainty_check": "The admission is attributed to the Texas Tribune’s reporting of the filing. The government’s motion leaves liability undecided.",
+        "changes_made": [
+          "Replaced a generic score note with the distinction between this lawsuit and agency-wide instructions."
+        ]
+      },
+      "impeachments/all": {
+        "fingerprint": "92f98e47a03e79db2e6e2c62460007c95da3e035e960a3970cbe8c4595d05845",
+        "reader_takeaway": "The House referred the Hegseth resolution. Carr is on the watchlist after outside advocacy. The separate cases still require individual evidence and political support.",
+        "context_check": "Expanded committee, official and source names where needed. Replaced generic momentum coverage with concrete implications in each case.",
+        "uncertainty_check": "Retained allegations and defenses as distinct statements, labeled unverified production and treated the referral as procedure.",
+        "changes_made": [
+          "Repaired truncated source labels.",
+          "Identified what a shared Senate coalition would and would not establish for each official.",
+          "Clarified Carr’s alleged use of FCC powers and the evidence needed to assess it."
+        ]
+      },
+      "nominations/republican_2028": {
+        "fingerprint": "195885baa2b08da7a741429ac778567bfcde407bcaeacb386c791ce8743e519a",
+        "reader_takeaway": "Vance still has the strongest path to entry. Rubio’s conditional donor route and voters’ differing preferences leave a credible contest. Other candidates depend on different routes to votes and staff.",
+        "context_check": "Named donors, organizers, candidates and state relationships. Rewrote each scenario response around how people act and how a rival could react.",
+        "uncertainty_check": "Distinguished open-ended survey preferences from funding, organization, votes and delegates. Scenarios are conditional.",
+        "changes_made": [
+          "Corrected the YouGov question design.",
+          "Gave each of the eight candidates a distinct response in each future environment.",
+          "Explained when the Axiom connection matters and why it does not establish a campaign commitment."
+        ]
+      },
+      "runs/2026-11-30-weekly": {
+        "fingerprint": "fc588d260779836d5fb277bd5f488c1a20c29a99bb3ea3ff8f20694cdf6fd08a",
+        "reader_takeaway": "The weekly review recovered earlier developments and changed the nomination assessment. Several consequential checks remain open.",
+        "context_check": "Used names and concrete pending actions in the summary and open questions. Short scope explains which checks are unfinished.",
+        "uncertainty_check": "Dated reporting and forecast changes are described separately from unknown court, committee and financial actions.",
+        "changes_made": [
+          "Rewrote clipped references to records, the Army detonation, the intrusion and growth figures as plain questions."
+        ]
+      }
+    }
+  },
+  "editorial_notes": {
+    "scope": "Reviewed the exact changed copy across current and issue assessments, new events, the nomination forecast, personnel cases and this run. Also sampled the existing Federal Reserve and Justice Department contest cards for context and audited the unchanged titles of the five nomination scenarios.",
+    "changes": "Named disclosure bill sponsors and enforcement channels; clarified the chamber step and introduced official titles. Corrected the YouGov question format and replaced clipped personnel source labels. Updated the recovery and selective-correction titles so they identify the Iran decision and what Republican voters do. Rewrote each candidate’s response in each environment in terms of voters, staff, donors and rival choices.",
+    "remaining": "Several carried candidate vulnerability fields are long. Full historical issue, faction and donor copy review remains open."
+  }
+}

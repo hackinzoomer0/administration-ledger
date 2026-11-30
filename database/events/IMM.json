@@ -2324,6 +2324,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The motion opens court review. A ruling or change in enforcement would establish a concrete shift."
+    },
+    {
+      "id": "imm-2026-11-20-doj-acknowledges-deported-man-us-citizenship",
+      "date": "2026-11-20",
+      "precision": "day",
+      "issues": [
+        "IMM"
+      ],
+      "kind": "act",
+      "actor": "U.S. Department of Justice",
+      "text": "Justice Department acknowledges U.S. citizenship of a man deported to Mexico",
+      "context": "The Texas Tribune reported that federal lawyers acknowledged in a November 20 court filing that a man deported after a Texas traffic stop held U.S. and Mexican citizenship. He had since returned to the United States. The government asked the court to dismiss his lawsuit.",
+      "source": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/",
+      "url": "https://www.texastribune.org/2026/11/20/texas-man-deportation-federal-lawsuit-dismissal-sought/",
+      "tier": "reported",
+      "weight": 2,
+      "rationale": "My reading: The admission gives lawmakers and the court a specific case to examine when asking how immigration officers check citizenship. The motion leaves liability and damages for the court to decide.",
+      "origin": "weekly shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "The government’s admission leaves the immigration agency’s broader instructions and the lawsuit’s outcome open."
     }
   ]
 }

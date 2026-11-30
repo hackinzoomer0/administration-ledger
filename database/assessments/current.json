@@ -4,13 +4,13 @@
   "last_substantive_change": "2026-11-30",
   "review": {
     "date": "2026-11-30",
-    "run_id": "2026-11-30",
-    "type": "daily_review",
-    "scope": "Focused November 29–30 review of Iran, congressional oversight, Republican succession, foreign elections, court calendars and selected federal operations. Several agency and court dispositions and private political reactions remain open."
+    "run_id": "2026-11-30-weekly",
+    "type": "weekly_review",
+    "scope": "Reviewed Republican nomination prospects, personnel accountability, the Iran blockade, Iowa sampling and selected congressional oversight decisions. Carried other findings where sources or records were incomplete."
   },
   "administration": {
-    "headline": "Trump urges Israel to delay Iran strikes as Congress prepares to question Nvidia’s CEO",
-    "summary": "President Trump urged Israel to wait for a government with a clear mandate before striking Iran again. Israeli opposition leader Gadi Eisenkot’s party welcomed the remarks after unity talks with caretaker Prime Minister Benjamin Netanyahu ended without a deal. The United States continues to enforce its blockade of Iranian ports. At home, White House adviser Kevin Hassett defended the administration’s role in Jensen Huang’s return to Nvidia. The Senate Banking Committee scheduled Huang to testify about chip export controls on December 3. Incoming House Intelligence chair Jim Himes also called for answers about Iran’s reported use of SpaceX’s Starlink service. Those developments give Congress specific questions about how the administration oversees companies it relies on. The House’s referral of the resolution to impeach Defense Secretary Pete Hegseth to the Judiciary Committee remains the last verified action on that resolution.",
+    "headline": "Trump urges Israel to delay Iran strikes as Congress prepares to question Nvidia and SpaceX",
+    "summary": "President Donald Trump urged Israel to delay new strikes against Iran, while an Iranian official said Tehran is preparing to challenge the U.S. blockade. Incoming House Intelligence chair Jim Himes called for SpaceX to answer questions about reported Iranian use of Starlink. SpaceX disputes the report. Himes’s remarks give the next Congress a specific line of inquiry into a company the military relies on. The Senate Banking Committee is due to question Nvidia CEO Jensen Huang on chip export controls after the White House defended his return. On a separate track, Republican Representative Thomas Massie gathered enough House signatures to seek a vote on a bill that would let Epstein survivors and others sue over withheld records. The House has yet to vote on Massie’s bill in the records reviewed. The Judiciary Committee can take up the separate resolution to impeach Defense Secretary Pete Hegseth.",
     "contests": [
       {
         "id": "white-house-access",
@@ -157,19 +157,19 @@
       {
         "id": "justice-department-control",
         "issue_id": "MID",
-        "title": "Congress presses for Epstein records as the White House challenges planned investigations",
+        "title": "Massie seeks an Epstein records vote while the White House oversees contractors’ replies to Congress",
         "status": "contested",
-        "summary": "Trump directed agencies to coordinate federal contractors’ replies to Congress. House Democrats are already asking people inside and outside government to preserve records.",
+        "summary": "Representative Thomas Massie gathered 218 signatures on a petition that can bring his Epstein records bill to the House floor. State attorneys general are asking Congress to give them and other parties the right to sue over records they believe the Justice Department wrongfully withholds.",
         "assessment": "The order gives agencies and the White House a role before contractors answer questions about covered federal work. Congress retains its power to seek records. How particular privilege claims fare remains open. The wider projected House majority gives incoming leaders room to pursue investigations alongside bills on living costs. Committee leaders still need to decide which requests to enforce. A separate lawsuit asks a federal judge to limit subpoenas that plaintiffs say seek to identify anonymous critics of immigration enforcement. A decision on the motion could limit this use of investigative power.",
         "authority": "The attorney general directs the Justice Department. Different jobs may require presidential appointment, Senate confirmation or a temporary acting appointment.",
-        "leverage": "The Justice Department manages its records and can contest demands in court. House members can seek floor time through the petition. Incoming committee chairs can schedule hearings and pursue records through their committees.",
+        "leverage": "The Justice Department manages its own files and can contest demands in court. House members can use the petition to seek a vote. If the bill becomes law, state attorneys general could use the courts to seek release of records.",
         "change": "Watch whether an agency directs a contractor to withhold documents and whether a committee challenges the decision.",
         "basis": {
           "actions": "The House clerk recorded 218 signatures. The Associated Press reported the White House warning and Garcia’s public reply.",
           "positions": "The White House defended its prior release of records. Garcia says Congress will exercise its oversight authority.",
           "money": "The White House warning and the petition do not establish that a financial relationship drove a particular records decision."
         },
-        "watch": "Look for responses from the recipients, formal committee assignments, subpoenas or a House vote on Massie’s bill.",
+        "watch": "Look for a scheduled floor motion and a recorded vote on Massie’s bill. Separately, check whether Drew Lynch gives House Oversight Democrats the records they requested about former ambassador Kimberly Guilfoyle.",
         "event_ids": [
           "mid-2026-11-06-doj-departures",
           "mid-2026-11-08-blanche-oversight-defense",
@@ -191,7 +191,7 @@
         "faction_ids": [
           "maximalists"
         ],
-        "reviewed_at": "2026-11-28"
+        "reviewed_at": "2026-11-30"
       },
       {
         "id": "hegseth-house-referral",
@@ -240,15 +240,15 @@
     ]
   },
   "nomination": {
-    "headline": "Vance leads, but rivals could win Republicans unhappy with Trump’s record.",
-    "summary": "The November 23 forecast carries forward. Barstool Sports founder Dave Portnoy publicly favored Florida Governor Ron DeSantis over Vice President JD Vance and Secretary of State Marco Rubio. His remarks show how one media figure weighs ties to Trump. Whether voters, donors and organizers make the same comparison remains open.",
-    "snapshot_id": "2026-11-30-daily",
+    "headline": "JD Vance still leads the forecast as Republican donors and organizers weigh alternatives",
+    "summary": "Vice President JD Vance retains the strongest route into the race, while some Republican organizers question whether he can lead a change in direction. Secretary of State Marco Rubio can draw on interest from primary voters and donors if he enters. Governors Ron DeSantis and Brian Kemp have a stronger argument if voters blame officials in Washington.",
+    "snapshot_id": "2026-11-30-weekly",
     "candidates": [
       {
         "candidate_id": "jd_vance",
         "person_id": "vance",
         "path": "The vice president can still launch with national fundraising contacts and Trump’s attention. His November 20 remarks showed he can criticize the political cost of the Iran war while deferring to Trump’s authority.",
-        "coalition": "A recent Echelon list still led with Vance, while Emerson favored Rubio. Vance can recruit people who want both Trump’s immigration program and an end to the war, but successive criticism without a credible next step could cost him their trust.",
+        "coalition": "Some likely Republican primary voters already name Vance, and veterans of his Senate campaign could help him enter. Ohio party official Dave Johnson praised his ability to connect with voters, while Vermont party chair Paul Dame doubted that he could break with Trump’s direction. If voters like Trump but want to change the war policy, Vance can compete for them by showing what he could deliver as president.",
         "advantage": "Humor and familiarity at Trump’s briefing can make Vance approachable to voters who identify with the administration. Trump’s November 29 praise and time with Vance show that the vice president still has personal access after criticizing the Iran war’s electoral cost.",
         "vulnerability": "Waiting gives Texas Senator Ted Cruz time to recruit. Trump has redirected Vance to domestic work, reducing his ability to deliver an Iran agreement. Representative Robert Garcia is seeking records about Vance’s role in White House meetings on release of the Epstein files. That gives investigators a specific line of questioning about his judgment. His role in deciding which records to release and Republican voters’ response to that inquiry remain unclear. The Daily Beast, citing the New York Times, reported that Trump was privately frustrated by Vance’s criticism of the Iran war. The original reporting was inaccessible. Whether Trump changes Vance’s duties or gives Rubio more influence remains open. Emerson found Rubio ahead of Vance in both its named and open-ended questions. Echelon found Vance ahead with a different list. Both have a plausible voter base, while the polling split leaves their relative strength unsettled. Trump publicly criticized the June Iran deal Vance helped negotiate. Trump also praised Vance’s work and denied the deal was why he redirected him. The exchange makes it harder for Vance to claim Trump’s backing for his diplomacy while appealing to Republicans who want the war to end. Talks on limits to Iran spending give Vance a chance to explain how he would change policy after blaming the war for Republican losses. He has yet to show that party voters will back his preferred course. Senator Maggie Hassan’s request for records about the selection of oil trader Vitol gives critics a specific question to press about Vance’s contacts with a donor. His office disputes the reported meeting. It remains unclear whether the request will change how Republican voters judge him. A precinct study found differences in who voted mattered more than switching parties across the Senate races it studied. That challenges Vance’s public explanation and gives party organizers a reason to ask how he would bring back people who stayed home. Illinois Governor JB Pritzker has tied Vance to Trump’s intervention at Nvidia. That gives Democrats an example to use when challenging Vance’s relationships with technology executives. The available evidence leaves Vance’s role in the board decision and Republican voters’ response open. Vance’s public defense of Nvidia’s role in competition with China ties him to Trump’s decision to press for Huang’s return. Republican calls for oversight give senators a reason to question how Vance would enforce chip export controls. Primary voters’ response remains open. Portnoy said Vance’s association with Trump hurt his prospects. Vance’s willingness to defend Nvidia’s role gives him a way to show loyalty and claim a stake in U.S. technology policy. Whether Republican primary voters share Portnoy’s view remains open. Thune’s call for oversight and bipartisan export controls gives Republicans an avenue to scrutinize Vance’s defense of Huang while debating which chips can be sold to China. A Republican strategist interviewed by The Atlantic questioned Vance’s general-election appeal. Ohio party official Dave Johnson defended his ability to bring Republicans together. Vance still needs to turn relationships with party officials into voters and campaign organizers.",
         "positions": "Vance favors tighter immigration rules and economic policies presented as helping American workers and families. He has also argued for negotiations over Iran; that does not erase his earlier public support for administration decisions.",
@@ -291,7 +291,10 @@
           "daily-20261127-axios",
           "daily-20261128-thune-axios",
           "daily-20261130-golf",
-          "daily-20261130-atlantic"
+          "daily-20261130-atlantic",
+          "weekly-20261130-atl",
+          "weekly-20261130-golf",
+          "weekly-20261130-poll"
         ],
         "reviewed_at": "2026-11-30"
       },
@@ -299,7 +302,7 @@
         "candidate_id": "marco_rubio",
         "person_id": "rubio",
         "path": "The secretary of state can cite direct experience negotiating abroad and can ask former campaign staff and interested donors to return. His stated deference to Vance constrains entry even when voters name him first.",
-        "coalition": "Emerson found Rubio ahead both with and without a supplied list. Echelon found Vance ahead on a different list. Some donors have expressed interest in Rubio. He needs to decide to run and show that people willing to name him will also vote or work for him.",
+        "coalition": "Rubio draws support in early Republican primary surveys. The Atlantic reported that investor Ken Griffin would back him if he runs. A campaign could connect voters who trust his diplomatic experience with donors looking for a strong general-election candidate. It still needs Rubio to enter and recruit people who can turn interest into primary votes.",
         "advantage": "As secretary of state, Rubio can point to his direct role in talks with foreign governments. At Trump’s November 20 briefing he made the case for negotiating with China and Russia. Rubio’s November 23 meeting with Qatar’s prime minister shows he retains direct access to a mediator while talks with Iran remain stalled.",
         "vulnerability": "Rubio competes with Vance and Cruz for some donors, and interest may yield little money or staff. Rubio defended the decision to go to war. Questions about troop protection could make defending the administration’s record harder. The complaint leaves his personal role in base-defense decisions open. Trump’s praise leaves open whether he will endorse Rubio or whether Republican donors and organizers will commit to a campaign. A congressional funding fight gives Rubio a reason to explain how he would defend the original decision to use force while securing a settlement voters will accept. Portnoy preferred Rubio to Vance but favored DeSantis over both. Axios reported that Rubio had warned Trump about Nvidia’s chief executive, while Rubio publicly defended the decision to strike Iran. These positions give Rubio ways to distinguish his judgment from Vance’s, while leaving his own exposure to criticism of the war in place.",
         "positions": "Rubio has defended Trump’s decision to use force against Iran. He could argue that pressure on U.S. adversaries is necessary, but voters may judge him by the war’s costs and results.",
@@ -324,7 +327,10 @@
           "daily-20261124-mofa",
           "daily-20261127-port",
           "daily-20261127-portclip",
-          "daily-20261127-axios"
+          "daily-20261127-axios",
+          "weekly-20261130-atl",
+          "weekly-20261130-poll",
+          "weekly-20261130-reuters"
         ],
         "reviewed_at": "2026-11-27"
       },
@@ -332,7 +338,7 @@
         "candidate_id": "ron_desantis",
         "person_id": null,
         "path": "The Florida governor can use a book to lay out a program and look for campaign staff. Axios reported the project and skepticism about a run. His 2024 campaign shows both a recruiting base and how quickly a well-funded campaign can stall.",
-        "coalition": "Florida allies could introduce donors and staff. Voters who like his record can also choose Kemp or stay with Trump’s allies. A book can test interest before either a campaign or a donor commitment exists.",
+        "coalition": "Some Republican primary voters already name DeSantis, and Florida gives him a record to campaign on. Donors and staff from his 2024 bid could help him run again. To enlist them, he would have to show how he would avoid the conflicts and spending problems that weakened that campaign.",
         "advantage": "A detailed governing record can reassure voters looking for delivery. Portnoy’s preference gives DeSantis a prominent public supporter in a hypothetical race. Florida’s disaster declaration also gives the governor a concrete example of securing federal approval after flooding. Whether residents receive aid promptly and whether that record helps him recruit nationally remain open.",
         "vulnerability": "Early conversations could reflect genuine preparation. A named presidential team would distinguish it from keeping his options open.",
         "positions": "His record includes conservative policies enacted in Florida. His support for limited military strikes means that distance from the White House does not necessarily mean opposition to intervention abroad.",
@@ -361,7 +367,10 @@
           "daily-20261127-port",
           "daily-20261127-portclip",
           "daily-20261127-axios",
-          "daily-20261127-fl"
+          "daily-20261127-fl",
+          "weekly-20261130-des",
+          "weekly-20261130-reuters",
+          "weekly-20261130-poll"
         ],
         "reviewed_at": "2026-11-27"
       },
@@ -369,7 +378,7 @@
         "candidate_id": "ted_cruz",
         "person_id": "cruz",
         "path": "The Texas senator can call Iowa contacts from his earlier bid and ask hawkish donors and tariff skeptics to back a new campaign. The reported intention to run gives him a reason to recruit while other candidates wait.",
-        "coalition": "Former Iowa organizers are a plausible source of experienced staff. Some security-minded voters could pick Rubio and fiscal critics can consider Paul. If Cruz recruits first, earlier ties may matter before Trump gives any endorsement.",
+        "coalition": "Cruz can ask conservatives and former presidential campaign staff in Iowa to organize for him. Reporting identifies Jeff Roe as a possible adviser, while a current campaign commitment remains open. A campaign would have to draw voters beyond the people who backed Cruz in 2016, including Republicans who disagree with his approach to Iran.",
         "advantage": "Cruz’s willingness to debate policy in detail can attract activists who want a confrontational candidate.",
         "vulnerability": "Cruz’s Iowa contacts give him a place to start. He would still have to win voters outside that group, especially if Trump backs Vance. Cruz echoed Vance’s emphasis on voters switching parties. A precinct study gives that explanation more weight in Texas than across the 13 states it studied. Cruz still needs evidence that his approach can also bring back people who sat out.",
         "positions": "Cruz generally favors a forceful foreign policy but has criticized tariffs. These positions may attract different groups of Republican voters rather than one united base.",
@@ -395,7 +404,9 @@
           "weekly-20261116-reuters",
           "weekly-20261116-poll",
           "weekly-20261116-paul",
-          "daily-20261125-post"
+          "daily-20261125-post",
+          "weekly-20261130-cruz",
+          "weekly-20261130-reuters"
         ],
         "reviewed_at": "2026-11-25"
       },
@@ -403,7 +414,7 @@
         "candidate_id": "john_mcentee",
         "person_id": null,
         "path": "John McEntee, who hired White House staff for Trump in his first term, said he was open to running. Turning Point USA announced he would speak at its December conference. The event gives him a chance to meet Republican activists who might help him start a campaign.",
-        "coalition": "McEntee can reach conservative viewers directly and meet activists through Turning Point USA. He could also approach people he worked with on first-term White House staffing and the Heritage Foundation’s Project 2025 preparations. It is unclear who would join a state campaign.",
+        "coalition": "McEntee already reaches a conservative online audience. His first-term White House personnel work and his later Project 2025 staffing work give him people to approach if he runs. His chances rise if viewers and former colleagues recruit Republican voters in early states. Their willingness to build a campaign remains unclear.",
         "advantage": "In a November podcast, McEntee openly criticized Vance and Rubio. That direct style may appeal to viewers who want someone to challenge Trump’s current advisers.",
         "vulnerability": "Rivals could question whom McEntee hired in Trump’s first term and whom he sought to bring into government through Project 2025. Axios, citing Politico, reported that he represents Tencent and Zhongji InnoLight as a lobbyist. His rivals could raise those clients when he discusses U.S. policy toward China.",
         "positions": "His first-term record includes support for restrictive immigration staffing and troop withdrawals. That record does not establish every position he would take in a presidential campaign today.",
@@ -421,7 +432,9 @@
           "weekly_tencent_ld2",
           "weekly-20261116-mcentee",
           "weekly-20261116-heritage",
-          "weekly-20261123-mcentee-axios"
+          "weekly-20261123-mcentee-axios",
+          "weekly-20261130-mce",
+          "weekly-20261130-mcep"
         ],
         "reviewed_at": "2026-11-23"
       },
@@ -429,7 +442,7 @@
         "candidate_id": "rand_paul",
         "person_id": "paul",
         "path": "The Kentucky senator voted to direct withdrawal and can ask people from his previous national campaign to help him test a bid. That gives him a concrete action to defend if negotiations produce a spending limit.",
-        "coalition": "War-powers voters can choose Paul for sustained opposition, Massie for more confrontational accountability or Vance for a course change from inside government. Previous campaign ties could recruit workers while present pledges remain open.",
+        "coalition": "Paul can appeal to Republicans who want Congress to limit the president’s power to wage war. A Kentucky public television panel reported that people at Massie’s concession chanted for Paul to run. The reaction points to some overlap between their supporters. Paul would need to turn that enthusiasm into primary participation while Massie decides what to do.",
         "advantage": "Senator Rand Paul voted to direct a withdrawal from hostilities with Iran despite opposition from most Republican senators. Voters who want Congress to limit the president’s authority over the war can point to that vote.",
         "vulnerability": "Republicans who want the war ended could credit an official who delivers a deal or stay with Trump while urging a policy change.",
         "positions": "Paul advocates limits on executive power, lower federal spending and freer trade. The review has not established all the immigration policies he would propose in a new presidential campaign.",
@@ -445,7 +458,9 @@
           "weekly-20261116-paul",
           "daily-20261117-kuwait-complaint",
           "daily-20261117-trump-cbs",
-          "daily-20261120-iran-senate-vote"
+          "daily-20261120-iran-senate-vote",
+          "weekly-20261130-paul",
+          "weekly-20261130-clerk"
         ],
         "event_ids": [
           "suc-2026-11-08-massie-party-route",
@@ -460,7 +475,7 @@
         "candidate_id": "brian_kemp",
         "person_id": null,
         "path": "Georgia Governor Brian Kemp could ask his state’s donors and campaign veterans to help him recruit outside Georgia. Waiting gives rivals more time to build teams for the early primaries.",
-        "coalition": "Georgia voters and campaign contacts can provide a foothold. Other voters seeking a governor can support DeSantis. National credibility would grow if someone with early-state reach commits to Kemp in public.",
+        "coalition": "Kemp can ask Georgia allies and Republicans he has helped in nearby states to recruit for him. He campaigned for Alan Wilson in South Carolina. That gives him a relationship in an early primary state, while his ability to win votes and enlist organizers outside Georgia remains uncertain.",
         "advantage": "Kemp can point to his experience running Georgia and winning statewide elections. That may reassure voters who want a governor’s record.",
         "vulnerability": "A choice to wait or local loyalties that stop at the state line would limit the value of his Georgia network.",
         "positions": "His Georgia record includes tax cuts and conservative immigration, policing and social policies. A state record does not establish a complete presidential platform.",
@@ -472,7 +487,9 @@
           "kemp_2019_life_act",
           "weekly_kemp_debate",
           "weekly-20261116-kemp",
-          "weekly-20261116-poll"
+          "weekly-20261116-poll",
+          "weekly-20261130-kemp",
+          "weekly-20261130-haley"
         ],
         "event_ids": [],
         "reviewed_at": "2026-11-23"
@@ -481,7 +498,7 @@
         "candidate_id": "thomas_massie",
         "person_id": "massie",
         "path": "The Kentucky representative forced a House vote on the Hegseth resolution. His own primary defeat and a reported Libertarian draft complicate a Republican route even if more voters are willing to hear him.",
-        "coalition": "Seven percent on Emerson’s open-ended Republican question named Massie. That gives him a starting point among voters interested in his candidacy. Some people who support his opposition to the war could prefer Rand Paul or urge Massie to run as a Libertarian.",
+        "coalition": "Massie’s push for access to the Epstein records and limits on the president’s war powers could attract Republican volunteers. Axios reported that Libertarian organizers are exploring a campaign for him. A bid through that party would put their organizing outside the Republican nomination race, and Massie’s choice of route remains open.",
         "advantage": "Representative Thomas Massie forced the House to vote on referring his impeachment resolution against Defense Secretary Pete Hegseth. The roll call gives voters a public record of which members resisted sending the case to committee. Incoming House Democrats may have more room to cooperate with Massie on records or war powers. Republican voters, donors and state organizers would still have to choose to support a presidential bid.",
         "vulnerability": "Coverage of a congressional vote or outside draft can raise his visibility without yielding Republican delegates.",
         "positions": "Massie has pushed for congressional approval of military action and disclosure of government records. The review has not established a complete current presidential platform.",
@@ -502,7 +519,12 @@
           "daily-20261117-kuwait-complaint",
           "daily-20261117-trump-cbs",
           "daily-20261120-polls-split-on-rubio-and-vance",
-          "daily-20261125-house"
+          "daily-20261125-house",
+          "weekly-20261130-mass",
+          "weekly-20261130-pet",
+          "weekly-20261130-petition",
+          "weekly-20261130-ags",
+          "weekly-20261130-paul"
         ],
         "event_ids": [
           "suc-2026-11-08-massie-party-route",
@@ -518,11 +540,11 @@
       }
     ],
     "scenario_labels": {
-      "wargame_ref": "2026-11-23-weekly",
+      "wargame_ref": "2026-11-30-weekly",
       "scenarios": {
         "recovery": {
-          "title": "Peace and lower household costs restore Republican confidence in Trump’s allies",
-          "summary": "War conditions and household costs improve enough that Republican voters regain confidence in Trump’s allies. Later disclosures do not undo that recovery."
+          "title": "Lower costs and an Iran settlement lead Republican voters to reward Trump’s allies",
+          "summary": "An agreement and lower costs make Republican voters more willing to support officials they credit with the recovery. Later disclosures do not persuade enough of those voters to change course."
         },
         "managed_costs": {
           "title": "Republican voters stay with Trump’s allies despite anger over costs",
@@ -533,8 +555,8 @@
           "summary": "Continuing policy failures or credible disclosures persuade a consequential group of Republican voters to blame senior Trump officials. Those voters reject an explanation that blames only subordinates and look for different leadership."
         },
         "selective": {
-          "title": "Republican voters keep backing Trump while demanding changes from his successor",
-          "summary": "Republican voters continue to support Trump while asking his successor to replace particular officials or change policies like the approach to Iran. Candidates gain support if voters trust them to make those changes."
+          "title": "Republican voters back Trump while pressing his successor to change policy on Iran or replace officials",
+          "summary": "Republican voters keep supporting Trump while asking for specific changes. They compare insiders who promise to make those changes with rivals who called for them earlier."
         },
         "backlash": {
           "title": "Republican voters rally behind Trump’s allies against Democratic investigations",

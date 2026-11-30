@@ -1460,6 +1460,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The bank-specific receivership does not establish a shift in control over monetary policy."
+    },
+    {
+      "id": "fed-2026-11-25-virginia-delays-medicaid-eligibility-changes",
+      "date": "2026-11-25",
+      "precision": "day",
+      "issues": [
+        "FED"
+      ],
+      "kind": "act",
+      "actor": "Virginia governor",
+      "text": "Virginia delays Medicaid eligibility changes through June 2027",
+      "context": "Virginia’s governor announced that the state chose the federal transition period through June 30, 2027. State agencies are preparing to apply new Medicaid eligibility requirements when that period ends.",
+      "source": "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130208-en.html",
+      "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/november-releases/name-1130208-en.html",
+      "tier": "documented",
+      "weight": 2,
+      "rationale": "My reading: The delay gives Virginia more time to update its enrollment systems and gives residents more time before the new rules can affect coverage. The federal requirements still apply after the transition.",
+      "origin": "weekly shared intake",
+      "added": "2026-11-30",
+      "by": [],
+      "fx": {},
+      "fxnote": "Virginia’s decision affects the timing of eligibility changes in the state."
     }
   ]
 }

@@ -790,6 +790,86 @@
       "publisher": "House Oversight Democrats",
       "title": "House Oversight Democrats letters index",
       "limitation": "Public letters include October 30 Lynch request and do not establish production."
+    },
+    {
+      "id": "weekly-20261130-clerk",
+      "title": "House votes to refer the Hegseth impeachment resolution to the Judiciary Committee",
+      "url": "https://clerk.house.gov/Votes/2026317?Page=1",
+      "publication_date": "2026-11-10",
+      "accessed_on": "2026-11-30",
+      "limitation": "House referred H.Res.1655 by 211–204; 18 did not vote."
+    },
+    {
+      "id": "weekly-20261130-lynch",
+      "title": "Representative Robert Garcia requests records from Drew Lynch about Kimberly Guilfoyle",
+      "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-10-30garciatodrewlynchreguilfoyleclean.pdf",
+      "publication_date": "2026-10-30",
+      "accessed_on": "2026-11-30",
+      "limitation": "Garcia requested production and a written answer from Drew Lynch by November 13."
+    },
+    {
+      "id": "weekly-20261130-oversight",
+      "title": "Current public press index did not establish a Lynch response or subpoena",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases",
+      "publication_date": "2026-11-30",
+      "accessed_on": "2026-11-30",
+      "limitation": "Current public press index did not establish a Lynch response or subpoena."
+    },
+    {
+      "id": "weekly-20261130-pet",
+      "title": "Thomas Massie asks House leaders to schedule an Epstein records vote",
+      "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-19/html/CREC-2026-11-19-pt1-PgH6314.htm",
+      "publication_date": "2026-11-19",
+      "accessed_on": "2026-11-30",
+      "limitation": "Massie discussed reaching the signature threshold and asked leaders to schedule the bill."
+    },
+    {
+      "id": "weekly-20261130-petition",
+      "title": "House Clerk records 218 signatures for Massie’s Epstein records petition",
+      "url": "https://clerk.house.gov/DischargePetition/2026083127",
+      "publication_date": "2026-11-11",
+      "accessed_on": "2026-11-30",
+      "limitation": "Official discharge petition and signatures for H.Res.1430."
+    },
+    {
+      "id": "weekly-20261130-ags",
+      "title": "State attorneys general urge Congress to let them sue to enforce Epstein records disclosure",
+      "url": "https://it.ag.ny.gov/sites/default/files/letters/ags-letter-to-congress-on-epstein-files-transparency-act-ii.pdf",
+      "publication_date": "2026-10-15",
+      "accessed_on": "2026-11-30",
+      "limitation": "State attorneys general urged Congress to pass the second disclosure bill with a legal enforcement route."
+    },
+    {
+      "id": "weekly-20261130-rsf",
+      "title": "Archived RSF release calls for FCC Chair Brendan Carr’s impeachment and alleges misuse of regulatory authority",
+      "url": "https://ebs.publicnow.com/view/A52B9F2BC6380E5907D14B526DAFCD8C0E65F7D4",
+      "publication_date": "2026-11-09",
+      "accessed_on": "2026-11-30",
+      "limitation": "Archived RSF release calls for FCC Chair Brendan Carr’s impeachment and alleges misuse of regulatory authority."
+    },
+    {
+      "id": "weekly-20261130-carr",
+      "title": "Senate investigators seek FCC records on speech and media consolidation",
+      "url": "https://www.blumenthal.senate.gov/imo/media/doc/2026-11-05_letter_from_sen_richardblumenthaltofcc.pdf",
+      "publication_date": "2026-11-05",
+      "accessed_on": "2026-11-30",
+      "limitation": "Senate investigators seek FCC records on speech and media consolidation."
+    },
+    {
+      "id": "weekly-20261130-himes",
+      "title": "Incoming Intelligence chair Jim Himes raised a specific oversight question about SpaceX",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/elon-musk-must-answer-irans-starlink-use-key-house-democrat-says/",
+      "publication_date": "2026-11-29",
+      "accessed_on": "2026-11-30",
+      "limitation": "Incoming Intelligence chair Jim Himes raised a specific oversight question about SpaceX."
+    },
+    {
+      "id": "weekly-20261130-spacex",
+      "title": "Reports SpaceX’s denial and Himes’s on-air response",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "publication_date": "2026-11-29",
+      "accessed_on": "2026-11-30",
+      "limitation": "Reports SpaceX’s denial and Himes’s on-air response. Underlying allegation traces to the Post."
     }
   ],
   "cases": [
@@ -1006,6 +1086,25 @@
       "source_ids": [],
       "event_ids": [],
       "watch": "Specific articles, evidence, defenses and support for post-departure proceedings."
+    },
+    {
+      "id": "carr",
+      "person_id": null,
+      "name": "Brendan Carr",
+      "office": "Federal Communications Commission chair",
+      "eligibility": "eligible",
+      "tenure": "in_office",
+      "title": "Reporters Without Borders asks Congress to impeach FCC Chair Brendan Carr",
+      "allegations": "Reporters Without Borders alleges that Carr used the commission’s powers to pressure broadcasters over protected speech. Senator Richard Blumenthal separately requested records about speech and media consolidation.",
+      "defense": "Evaluate Carr’s instructions and the legal basis the Federal Communications Commission gave for each action. The letters and public statements leave open whether Carr improperly directed any of those decisions.",
+      "source_ids": [
+        "weekly-20261130-rsf",
+        "weekly-20261130-carr"
+      ],
+      "event_ids": [
+        "mid-2026-11-11-rsf-urges-carr-impeachment"
+      ],
+      "watch": "Check whether a House member files articles, whether the FCC supplies the requested records and what the records show about Carr’s decisions."
     }
   ],
   "proceedings": [
@@ -9734,6 +9833,561 @@
           }
         }
       }
+    },
+    {
+      "id": "2026-11-30-weekly",
+      "as_of": "2026-11-30T16:00:00+00:00",
+      "deadline": "2027-11-10",
+      "run_id": "2026-11-30-weekly",
+      "type": "weekly",
+      "summary": "The House sent the Hegseth resolution to the Judiciary Committee. Lawmakers have separate lines of inquiry into the Pentagon, the Justice Department and the Federal Communications Commission. The review keeps the four existing probability estimates and adds FCC Chair Brendan Carr to the watchlist after Reporters Without Borders called for impeachment.",
+      "coverage": "Compared all carried cases with the House roll call and congressional records, the Oversight Democrats’ press index, original letters and public reporting. Senate commitments, private production and individual dockets received limited coverage.",
+      "context": {
+        "state": "unverified",
+        "assessment": "Separate oversight coalitions are the strongest explanation. The Hegseth referral and demands for records or testimony show that pursuing questions is easier than securing conviction. No Senate conviction was verified in the cases reviewed.",
+        "observation_ids": [],
+        "source_ids": [
+          "hegseth-house-roll-317",
+          "daily-house-attendance",
+          "daily-white-house-warning",
+          "daily-colom-call",
+          "daily-20261113-house",
+          "daily-20261113-doj",
+          "daily-20261116-house",
+          "daily-20261116-warren",
+          "weekly-20261116-kennedy",
+          "weekly-20261116-cantwell",
+          "weekly-20261116-rsf",
+          "daily-20261117-kuwait-complaint",
+          "daily-20261117-trump-cbs",
+          "daily-20261117-scharf-memo",
+          "daily-20261118-akgo",
+          "daily-20261118-garcia",
+          "daily-20261118-atlantic",
+          "daily-20261118-mast",
+          "daily-20261118-chip",
+          "daily-20261119-jeff",
+          "daily-20261119-patel",
+          "daily-20261119-guil",
+          "daily-20261119-ref",
+          "daily-20261120-ernst-questions-pentagon-disclosure",
+          "daily-20261120-justice-seeks-dismissal-alaska-suit",
+          "daily-20261120-gill-fallon-seek-oversight-post",
+          "daily-20261120-iran-senate-vote",
+          "daily-20261121-ap",
+          "daily-20261123-roll",
+          "daily-20261123-ap",
+          "daily-20261123-eo",
+          "daily-20261123-cnn",
+          "daily-20261123-can",
+          "daily-20261124-hassan",
+          "daily-20261124-roll",
+          "daily-20261125-house",
+          "daily-20261125-canada",
+          "daily-20261125-clerk",
+          "daily-20261125-oversight",
+          "daily-20261125-habeas",
+          "daily-20261127-essayli",
+          "daily-20261127-iowa",
+          "daily-20261127-time",
+          "daily-20261127-oversight",
+          "daily-20261128-cloud",
+          "daily-20261128-iowa",
+          "daily-20261128-notice",
+          "daily-20261128-oversight",
+          "daily-20261129-cloud-ap",
+          "daily-20261129-oversight",
+          "daily-20261130-himes",
+          "daily-20261130-starlink",
+          "daily-20261130-beast",
+          "weekly-20261130-clerk",
+          "weekly-20261130-lynch",
+          "weekly-20261130-oversight",
+          "weekly-20261130-pet",
+          "weekly-20261130-petition",
+          "weekly-20261130-ags",
+          "weekly-20261130-rsf",
+          "weekly-20261130-carr",
+          "weekly-20261130-himes",
+          "weekly-20261130-spacex"
+        ],
+        "event_ids": [
+          "mid-2026-11-10-hegseth-judiciary-referral",
+          "mid-2026-11-11-white-house-oversight-warning",
+          "mid-2026-11-11-colom-mississippi-senate-call",
+          "mid-2026-11-13-democrats-criticize-floor-preparation",
+          "mid-2026-11-11-blumenthal-reitz-preservation",
+          "mid-2026-11-16-reitz-warren-preservation",
+          "mid-2026-11-13-house-democrats-weigh-kennedy-impeachment",
+          "ai-2026-11-16-cantwell-demands-chip-enforcement",
+          "mid-2026-11-11-rsf-urges-carr-impeachment",
+          "mid-2026-11-15-blumenthal-requests-kuwait-base-defense-records",
+          "irn-2026-11-16-trump-disputes-cbs-account-of-iran-attacks",
+          "mid-2026-11-16-scharf-testimony-clearance",
+          "mid-2026-11-17-peltola-alaska-senate-call",
+          "mid-2026-11-18-garcia-requests-records-preservation",
+          "ai-2026-11-17-agencies-describe-megaspeed-investigation",
+          "mid-2026-11-18-democrats-nominate-jeffries",
+          "mid-2026-11-18-house-leaders-criticize-patel-absence",
+          "mid-2026-11-19-ernst-questions-pentagon-disclosure",
+          "mid-2026-11-19-justice-seeks-dismissal-alaska-suit",
+          "mid-2026-11-19-gill-fallon-seek-oversight-post",
+          "irn-2026-11-19-iran-senate-vote",
+          "ai-2026-11-20-trump-defends-lutnick",
+          "mid-2026-11-20-johnson-presses-republicans-to-attend-votes",
+          "mid-2026-11-22-ap-calls-hubbard-foxx-race",
+          "mid-2026-11-20-trump-orders-contractor-coordination",
+          "irn-2026-11-23-senators-discuss-restricting-iran-funding",
+          "mid-2026-11-20-post-reports-hegseth-canada-guidance",
+          "ven-2026-11-24-hassan-requests-vitol-records",
+          "mid-2026-11-25-ap-calls-broderick-race",
+          "mid-2026-11-25-pentagon-criticizes-canada",
+          "imm-2026-11-25-blanche-directs-detention-case-help",
+          "mid-2026-11-25-army-completes-iowa-disposal",
+          "mid-2026-11-25-court-blocks-fcc-abc-review",
+          "mid-2026-11-25-appeals-court-pauses-essayli-disqualification",
+          "mid-2026-11-26-epa-continues-iowa-lead-sampling",
+          "fed-2026-11-26-trump-demands-gdp-investigation",
+          "mid-2026-11-27-air-force-cloud-one-breach-reported",
+          "mid-2026-11-28-epa-reports-first-water-tests",
+          "mid-2026-11-27-iowa-lawmakers-criticize-army-notice",
+          "mid-2026-11-29-himes-seeks-answers-on-starlink"
+        ],
+        "pathways": [
+          {
+            "id": "normalization",
+            "title": "A Senate conviction could make it easier to pursue another case",
+            "assessment": "Senators who vote to convict across party lines could make witnesses more willing to cooperate in an unrelated case. A referral does not establish that precedent. Named senators inviting another case after a conviction would change this conclusion."
+          },
+          {
+            "id": "exception",
+            "title": "Senators could limit their support to one unusual case",
+            "assessment": "Case-specific scrutiny carries the most weight. Oversight members can seek records from different officials without agreeing on whether any case warrants removal or disqualification. A narrow coalition that explains its vote by an unusual record would reinforce this path."
+          },
+          {
+            "id": "backlash",
+            "title": "Voter backlash could discourage another impeachment",
+            "assessment": "Backlash is plausible if Trump retains supporters and convinces them a case is unfair. A warning from an allied health group gives that possibility a concrete constituency in Kennedy’s case. Look for actual pressure on senators or organizers shifting support."
+          }
+        ]
+      },
+      "forecasts": {
+        "hegseth": {
+          "house_pct": 50,
+          "conviction_given_impeachment_pct": 25,
+          "joint_pct": 12.5,
+          "joint_range_pct": [
+            5,
+            30
+          ],
+          "reason": "The House referred the resolution to Judiciary. The disputed Starlink briefing increases scrutiny of Pentagon supervision, while testimony or dated records would be needed to connect it to Hegseth personally. A higher estimate would treat incoming committee control as evidence of Senate votes. The referral and absence of a verified cross-party trial coalition favor holding 50% for adoption and 25% for conviction if impeached.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "hold",
+            "observation_ids": [],
+            "assessment": "A House referral neither tests senators’ willingness to convict nor establishes a coalition that would act again."
+          },
+          "basis": {
+            "allegations": "Eight articles allege war-powers violations and other abuses. Several concern the same Iran episode. The overlap limits what the number of articles tells us. An Army whistleblower separately alleges that military leaders dismissed concerns about defenses at a Kuwait command post before a fatal strike. Hegseth’s personal involvement remains unestablished. The Washington Post reported that Hegseth was briefed about Iranian use of Starlink. The Pentagon disputed that account.",
+            "defense": "He rejects the effort as a policy disagreement. Presidential protection and shared responsibility for military decisions constrain a conviction coalition. Hegseth described the site as fortified. Trump publicly defended U.S. interception performance after the CBS report.",
+            "eligibility": "eligible",
+            "office": "Secretary of Defense",
+            "source_ids": [
+              "massie",
+              "rollcall",
+              "hegseth-house-roll-317",
+              "hegseth-white-house-opposition",
+              "daily-20261117-kuwait-complaint",
+              "daily-20261117-trump-cbs",
+              "daily-20261119-vene",
+              "daily-20261119-ref",
+              "daily-20261120-ernst-questions-pentagon-disclosure",
+              "daily-20261120-iran-senate-vote",
+              "daily-20261123-can",
+              "daily-20261123-canr",
+              "daily-20261123-roll",
+              "daily-20261123-cnn",
+              "daily-20261126-iowa",
+              "daily-20261126-iowacbs",
+              "daily-20261127-iowa",
+              "daily-20261128-cloud",
+              "daily-20261128-iowa",
+              "daily-20261128-notice",
+              "daily-20261130-himes",
+              "daily-20261130-starlink",
+              "daily-20261130-beast",
+              "weekly-20261130-clerk",
+              "weekly-20261130-himes",
+              "weekly-20261130-spacex"
+            ],
+            "event_ids": [
+              "mid-2026-11-09-massie-hegseth-floor-action",
+              "mid-2026-11-10-hegseth-judiciary-referral",
+              "mid-2026-11-15-blumenthal-requests-kuwait-base-defense-records",
+              "irn-2026-11-16-trump-disputes-cbs-account-of-iran-attacks",
+              "ven-2026-11-18-hegseth-announces-venezuela-military-deal",
+              "mid-2026-11-19-ernst-questions-pentagon-disclosure",
+              "irn-2026-11-19-iran-senate-vote",
+              "mid-2026-11-20-post-reports-hegseth-canada-guidance",
+              "irn-2026-11-23-senators-discuss-restricting-iran-funding",
+              "mid-2026-11-25-army-completes-iowa-disposal",
+              "mid-2026-11-26-epa-continues-iowa-lead-sampling",
+              "mid-2026-11-27-air-force-cloud-one-breach-reported",
+              "mid-2026-11-28-epa-reports-first-water-tests",
+              "mid-2026-11-27-iowa-lawmakers-criticize-army-notice",
+              "mid-2026-11-29-himes-seeks-answers-on-starlink"
+            ],
+            "watch": "Watch for Judiciary action, named senators taking a position on conviction, Pentagon disclosures about Cloud One, and records showing when the Army briefed residents and the defense secretary’s office. Lab tests measure exposure. Dated notices and delivery records are needed to establish what officials knew before the blast. Look for dated Pentagon records that establish who received information on reported Iranian use of Starlink."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": [
+              "hegseth-referral-2026-11-10"
+            ]
+          }
+        },
+        "noem": {
+          "house_pct": 45,
+          "conviction_given_impeachment_pct": 40,
+          "joint_pct": 18.0,
+          "joint_range_pct": [
+            8,
+            35
+          ],
+          "reason": "Noem faces filed articles and a separate testimony referral. Her departure weakens the immediate removal incentive, though lawmakers could still seek accountability. A lower estimate would assume departure ends interest; Garcia’s records request makes that too strong. The review found no dated contracting evidence or Senate commitment supporting a move from 45% and 40%.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "hold",
+            "observation_ids": [],
+            "assessment": "A cross-party conviction elsewhere might reduce the political cost of a trial, but Noem’s departure and disputed link to the contracts still shape whether lawmakers spend time on this case."
+          },
+          "basis": {
+            "allegations": "Filed articles include self-dealing. A separate congressional referral alleges false testimony; neither establishes wrongdoing.",
+            "defense": "Noem defended the contracting process and described presidential approval. Contradictory accounts do not establish knowing deception or personal enrichment.",
+            "eligibility": "eligible",
+            "office": "Former Homeland Security secretary; later State adviser",
+            "source_ids": [
+              "noem-referral",
+              "noem-articles",
+              "noem-reuters",
+              "daily-20261118-garcia",
+              "daily-20261118-atlantic"
+            ],
+            "event_ids": [
+              "mid-2026-11-18-garcia-requests-records-preservation"
+            ],
+            "watch": "Check whether former Homeland Security Secretary Kristi Noem supplies the contracting records Garcia requested, whether those records show who approved the contracts, and whether members of Congress will pursue a former secretary."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "guilfoyle": {
+          "house_pct": 35,
+          "conviction_given_impeachment_pct": 45,
+          "joint_pct": 15.75,
+          "joint_range_pct": [
+            5,
+            30
+          ],
+          "reason": "The November 13 letter and renewed public index check establish the deadline, while production and subpoena status remain unresolved. A higher estimate would assume forthcoming evidence will connect payments to public duties; the reported timing and professional-fee defense still compete. Hold 35% and 45%, with any private response still possible.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "hold",
+            "observation_ids": [],
+            "assessment": "A conviction over a different official could encourage witnesses to cooperate. A precedent would change this case most if senators also support hearings on former officials and Lynch’s records clarify the timing."
+          },
+          "basis": {
+            "allegations": "House Oversight Democrats are investigating an allegation that former ambassador Kimberly Guilfoyle sought payment in exchange for access to senior Trump officials. The preservation letter leaves the allegation unresolved.",
+            "defense": "Her lawyers describe unpaid prior professional fees and compliance with travel guidance. The central demand reportedly preceded confirmation, complicating an impeachment case.",
+            "eligibility": "eligible",
+            "office": "Former ambassador to Greece",
+            "source_ids": [
+              "guilfoyle-letter",
+              "guilfoyle-continuation",
+              "guilfoyle-defense",
+              "barrasso",
+              "daily-20261118-garcia",
+              "daily-20261118-atlantic",
+              "daily-20261119-guil",
+              "daily-20261119-lynch",
+              "daily-20261127-oversight",
+              "daily-20261130-oversight",
+              "weekly-20261130-lynch",
+              "weekly-20261130-oversight"
+            ],
+            "event_ids": [
+              "mid-2026-10-13-guilfoyle-resigns",
+              "mid-2026-11-18-garcia-requests-records-preservation"
+            ],
+            "watch": "Look for contracts, payment records and messages about the alleged financial arrangement. Check Guilfoyle’s response to Garcia separately from whether Drew Lynch supplied the records due November 13."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "blanche": {
+          "house_pct": 45,
+          "conviction_given_impeachment_pct": 20,
+          "joint_pct": 9.0,
+          "joint_range_pct": [
+            3,
+            25
+          ],
+          "reason": "Blanche faces greater practical exposure because Massie and state attorneys general have an enforcement proposal aimed at the Justice Department. A petition gives Congress a route to debate. It does not establish improper withholding by Blanche, a new article or Senate votes. Hold 45% and 20%; production terms, identified instructions and voting commitments could change them.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "hold",
+            "observation_ids": [],
+            "assessment": "A coalition willing to pursue Pentagon supervision may support records scrutiny across departments. That alone gives no indication how the same senators would vote on Attorney General Todd Blanche."
+          },
+          "basis": {
+            "allegations": "House members have supported impeaching Attorney General Todd Blanche. Representative Robert Garcia is seeking records on Ghislaine Maxwell’s interview and prison transfer to establish Blanche’s role.",
+            "defense": "Executive direction, official representation and disputed legal arguments are not by themselves proof of impeachable abuse.",
+            "eligibility": "eligible",
+            "office": "Attorney General",
+            "source_ids": [
+              "blanche-support",
+              "daily-20261118-atlantic",
+              "daily-20261118-chip",
+              "daily-20261123-aph",
+              "daily-20261125-habeas",
+              "daily-20261127-essayli",
+              "weekly-20261130-pet",
+              "weekly-20261130-petition",
+              "weekly-20261130-ags"
+            ],
+            "event_ids": [
+              "mid-2026-11-08-blanche-oversight-defense",
+              "mid-2026-11-18-garcia-requests-records-preservation",
+              "ai-2026-11-17-agencies-describe-megaspeed-investigation",
+              "ai-2026-11-22-nvidia-board-reinstates-huang",
+              "imm-2026-11-25-blanche-directs-detention-case-help",
+              "mid-2026-11-25-appeals-court-pauses-essayli-disqualification"
+            ],
+            "watch": "Check whether the committee receives records about Ghislaine Maxwell’s interview and prison transfer, what those records show about Blanche’s decisions, and whether lawmakers support pursuing articles."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "wiles": {
+          "house_pct": null,
+          "conviction_given_impeachment_pct": null,
+          "joint_pct": null,
+          "joint_range_pct": null,
+          "reason": "Garcia’s request can expose who made records decisions. Wiles has left office and whether her role qualifies for impeachment remains unresolved. A conviction in another agency could increase cooperation by witnesses; jurisdiction and a case-specific coalition would still need evidence.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "unquantified",
+            "observation_ids": [],
+            "assessment": "Proven abuses in another office might encourage witnesses to answer Congress. The legal question about impeachment eligibility for a former chief of staff would remain."
+          },
+          "basis": {
+            "allegations": "House Oversight Democrat Robert Garcia asked former chief of staff Susie Wiles for records of White House meetings about the Epstein files. The request leaves her personal role in the decisions open.",
+            "defense": "Lobbying relationships and a relative’s clients supply context for the inquiry. The reviewed evidence leaves any exchange of favors and her eligibility for impeachment unresolved.",
+            "eligibility": "unresolved",
+            "office": "Former White House chief of staff",
+            "source_ids": [
+              "wiles-means",
+              "daily-20261118-garcia",
+              "daily-20261118-atlantic",
+              "daily-20261127-oversight"
+            ],
+            "event_ids": [
+              "mid-2026-11-18-garcia-requests-records-preservation"
+            ],
+            "watch": "Check whether Wiles supplies records about White House meetings on the Epstein files and what they show about her own actions. It remains unclear whether the former chief of staff can be impeached for conduct in that office."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "patel": {
+          "house_pct": null,
+          "conviction_given_impeachment_pct": null,
+          "joint_pct": null,
+          "joint_range_pct": null,
+          "reason": "Bipartisan criticism of Patel’s hearing absence gives committee leaders a concrete reason to seek his testimony. His deputy appeared. A later personal appearance, subpoena or identified FBI action could clarify the case; a future Pentagon conviction would supply no evidence about that absence.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "unquantified",
+            "observation_ids": [],
+            "assessment": "Bipartisan criticism of the FBI director’s hearing absence gives lawmakers scope to demand testimony even without a conviction elsewhere."
+          },
+          "basis": {
+            "allegations": "House Homeland Security Committee leaders from both parties criticized FBI Director Kash Patel for missing the November 18 hearing. His deputy testified in his place.",
+            "defense": "FBI Deputy Director Christopher Raia testified. The reporting reviewed here did not establish why Patel did not appear or whether lawmakers plan to bring articles.",
+            "eligibility": "eligible",
+            "office": "FBI director",
+            "source_ids": [
+              "daily-20261119-patel",
+              "daily-20261119-hear",
+              "daily-20261127-oversight"
+            ],
+            "event_ids": [
+              "mid-2026-11-18-house-leaders-criticize-patel-absence"
+            ],
+            "watch": "Check whether FBI Director Kash Patel explains his absence from the November 18 House hearing, appears later or receives a subpoena."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "kennedy-jr": {
+          "house_pct": null,
+          "conviction_given_impeachment_pct": null,
+          "joint_pct": null,
+          "joint_range_pct": null,
+          "reason": "Filed articles and separate disputes about testimony and gifts justify a watch. A Republican coalition willing to convict an unrelated official could still avoid Kennedy because allied health activists have warned against removing him. Public decisions by committee leaders and senators would distinguish those paths.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "unquantified",
+            "observation_ids": [],
+            "assessment": "An unrelated conviction could encourage a new case. Health activists’ warning makes backlash a concrete possibility even if senators supported a trial of another official."
+          },
+          "basis": {
+            "allegations": "Representative Haley Stevens introduced articles in December 2025. Senators are now examining Kennedy’s testimony about Samoa and gifts from a donor.",
+            "defense": "The inquiries raise distinct factual questions about testimony and gifts. AP reports that the leader of an allied health-policy group warned that pursuing Kennedy could alienate its supporters.",
+            "eligibility": "eligible",
+            "office": "Health and Human Services secretary",
+            "source_ids": [
+              "weekly-20261116-kennedy",
+              "weekly-20261116-samoa",
+              "weekly-20261116-gifts",
+              "weekly-20261116-stevens"
+            ],
+            "event_ids": [
+              "mid-2026-11-13-house-democrats-weigh-kennedy-impeachment"
+            ],
+            "watch": "Watch for records, Kennedy’s replies and whether House leaders schedule articles or choose hearings first."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "lutnick": {
+          "house_pct": null,
+          "conviction_given_impeachment_pct": null,
+          "joint_pct": null,
+          "joint_range_pct": null,
+          "reason": "Congress’s chip-export questions concern Commerce decisions. Reported blame-shifting put pressure on Lutnick’s job, while Trump publicly supported him and no job change was verified. Licensing records and a personal decision would matter more than a result in another agency.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "unquantified",
+            "observation_ids": [],
+            "assessment": "Reported blame and job pressure create an opening for oversight. Trump publicly supported Lutnick. Records about export licensing could alter senators’ views regardless of any other official’s case."
+          },
+          "basis": {
+            "allegations": "Cantwell asked Lutnick to stop chip diversion to firms tied to China. The Wall Street Journal reported that some Trump advisers were shifting blame for the Nvidia controversy toward Lutnick.",
+            "defense": "Commerce and Justice say investigators sought Nvidia records and inspected Megaspeed with Singaporean authorities. Commerce’s licensing records and Secretary Howard Lutnick’s own account could clarify his role. Trump said on November 20 that he retained confidence in Lutnick.",
+            "eligibility": "eligible",
+            "office": "Commerce secretary",
+            "source_ids": [
+              "weekly-20261116-cantwell",
+              "weekly-20261116-lutnick",
+              "daily-20261118-chip",
+              "daily-20261118-mast",
+              "daily-20261119-chips",
+              "daily-20261121-ap",
+              "daily-20261123-schumer",
+              "daily-20261123-aph",
+              "daily-20261124-bis",
+              "daily-20261127-time"
+            ],
+            "event_ids": [
+              "ai-2026-11-16-cantwell-demands-chip-enforcement",
+              "ai-2026-11-17-agencies-describe-megaspeed-investigation",
+              "ai-2026-11-15-commerce-remote-chip-rule",
+              "ai-2026-11-20-trump-defends-lutnick",
+              "ai-2026-11-22-nvidia-board-reinstates-huang",
+              "ai-2026-11-24-commerce-lists-megaspeed",
+              "fed-2026-11-26-trump-demands-gdp-investigation"
+            ],
+            "watch": "Check whether Commerce gives Representative Brian Mast the Megaspeed licensing and investigation records he requested, and whether lawmakers schedule a hearing or Trump changes Lutnick’s responsibilities."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "bondi": {
+          "house_pct": null,
+          "conviction_given_impeachment_pct": null,
+          "joint_pct": null,
+          "joint_range_pct": null,
+          "reason": "Documented individual decisions and a case-specific coalition remain necessary. A conviction over unrelated conduct could make post-departure proceedings more acceptable if senators explicitly say so. Blanche’s current exposure and the second disclosure bill cannot be assigned to Bondi without evidence of her actions.",
+          "confidence": "low",
+          "momentum": {
+            "direction": "unquantified",
+            "observation_ids": [],
+            "assessment": "A Senate decision to hear a case after an official leaves could help clarify the path for Bondi. A trial of a serving official would not resolve that question."
+          },
+          "basis": {
+            "allegations": "Congressional interest in the Justice Department’s handling of the Epstein files could reach former Attorney General Pam Bondi’s decisions while in office. Her personal role remains open.",
+            "defense": "Lawmakers would need to decide whether to pursue a former attorney general, and the case would require evidence of actions Pam Bondi took while in office.",
+            "eligibility": "eligible",
+            "office": "Former Attorney General",
+            "source_ids": [
+              "weekly-20261130-pet",
+              "weekly-20261130-ags"
+            ],
+            "event_ids": [],
+            "watch": "Check whether a member introduces articles about former Attorney General Pam Bondi, what evidence the member cites, and whether other lawmakers support trying her after she left office."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        },
+        "carr": {
+          "house_pct": null,
+          "conviction_given_impeachment_pct": null,
+          "joint_pct": null,
+          "joint_range_pct": null,
+          "confidence": "low",
+          "reason": "A press-freedom organization called for impeachment and a senator requested FCC records. The sources establish advocacy and oversight. They leave articles, Senate commitments and the merits of alleged abuses unresolved. Carr’s position as a Senate-confirmed commissioner supplies a plausible civil-officer basis. Review eligibility in any actual proceeding.",
+          "momentum": {
+            "direction": "unquantified",
+            "observation_ids": [],
+            "assessment": "Advocacy has produced a request for Congress to act. Carr’s case would still need a sponsor, a record about specific regulatory decisions and lawmakers willing to pursue articles."
+          },
+          "basis": {
+            "allegations": "Reporters Without Borders alleges that Carr used the commission’s powers to pressure broadcasters over protected speech. Senator Richard Blumenthal separately requested records about speech and media consolidation.",
+            "defense": "Evaluate Carr’s instructions and the legal basis the Federal Communications Commission gave for each action. The letters and public statements leave open whether Carr improperly directed any of those decisions.",
+            "eligibility": "eligible",
+            "office": "Federal Communications Commission chair",
+            "source_ids": [
+              "weekly-20261130-rsf",
+              "weekly-20261130-carr"
+            ],
+            "event_ids": [
+              "mid-2026-11-11-rsf-urges-carr-impeachment"
+            ],
+            "watch": "Check whether a House member files articles, whether the FCC supplies the requested records and what the records show about Carr’s decisions."
+          },
+          "outcomes": {
+            "house": "pending",
+            "conviction": "pending",
+            "proceeding_ids": []
+          }
+        }
+      }
     }
   ],
   "tests": [
@@ -9758,7 +10412,7 @@
       "resolve_by": "2026-11-14",
       "claim": "Check responses to the November 13 records deadline; record missing or inaccessible material honestly.",
       "status": "unresolved",
-      "resolution": "The committee’s public letters confirm that Representative Robert Garcia requested records from Drew Lynch about former ambassador Kimberly Guilfoyle. The review found no public confirmation that Lynch supplied them or that the committee issued a subpoena. A private response remains possible.",
+      "resolution": "The letter confirms the November 13 deadline. A refreshed public committee index and a targeted search did not establish production or a subpoena. Private production remains possible.",
       "source_ids": [
         "guilfoyle-letter",
         "daily-20261113-guilfoyle",
@@ -9775,7 +10429,9 @@
         "daily-20261127-oversight",
         "daily-20261128-oversight",
         "daily-20261129-oversight",
-        "daily-20261130-oversight"
+        "daily-20261130-oversight",
+        "weekly-20261130-lynch",
+        "weekly-20261130-oversight"
       ],
       "event_ids": [
         "mid-2026-11-18-garcia-requests-records-preservation"
