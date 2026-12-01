@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "research_as_of": "2026-11-30",
-  "last_substantive_change": "2026-11-30",
+  "research_as_of": "2026-12-01",
+  "last_substantive_change": "2026-12-01",
   "review": {
-    "date": "2026-11-30",
-    "run_id": "2026-11-30-weekly",
-    "type": "weekly_review",
-    "scope": "Reviewed Republican nomination prospects, personnel accountability, the Iran blockade, Iowa sampling and selected congressional oversight decisions. Carried other findings where sources or records were incomplete."
+    "date": "2026-12-01",
+    "run_id": "2026-12-01",
+    "type": "daily_review",
+    "scope": "Reviewed Nvidia oversight, Iran and Israel, Army accountability, House procedure and selected post-election reactions. Several votes, court dockets, agency records and private political reactions remain open."
   },
   "administration": {
-    "headline": "Trump urges Israel to delay Iran strikes as Congress prepares to question Nvidia and SpaceX",
-    "summary": "President Donald Trump urged Israel to delay new strikes against Iran, while an Iranian official said Tehran is preparing to challenge the U.S. blockade. Incoming House Intelligence chair Jim Himes called for SpaceX to answer questions about reported Iranian use of Starlink. SpaceX disputes the report. Himes’s remarks give the next Congress a specific line of inquiry into a company the military relies on. The Senate Banking Committee is due to question Nvidia CEO Jensen Huang on chip export controls after the White House defended his return. On a separate track, Republican Representative Thomas Massie gathered enough House signatures to seek a vote on a bill that would let Epstein survivors and others sue over withheld records. The House has yet to vote on Massie’s bill in the records reviewed. The Judiciary Committee can take up the separate resolution to impeach Defense Secretary Pete Hegseth.",
+    "headline": "House Intelligence Committee drops out of interview with Nvidia CEO Jensen Huang",
+    "summary": "The House Intelligence Committee is out of the scheduled interview with Nvidia chief executive Jensen Huang. Two other House panels can still question him, and the Senate Banking Committee has scheduled public testimony. Nvidia announced new checks to verify where some overseas customers use its chips. Separately, officials told AP that Israeli Prime Minister Benjamin Netanyahu backed off an Iran strike after failing to secure U.S. support. The U.S. naval blockade of Iran continues. A bipartisan group of lawmakers wants the Army to explain its handling of the Iowa blast. The House vote on Thomas Massie’s Epstein records bill remains open.",
     "contests": [
       {
         "id": "white-house-access",
@@ -43,7 +43,7 @@
         "issue_id": "IRN",
         "title": "Trump urges Israel to wait for a new government before striking Iran",
         "status": "contested",
-        "assessment": "Republicans seeking to avoid a shutdown can negotiate with Democrats over spending. Congress would have to pass a restriction before it could constrain how the Pentagon spends the money.",
+        "assessment": "Republicans seeking to avoid a shutdown can negotiate with Democrats over spending. Congress would have to pass a restriction before it could constrain how the Pentagon spends the money. Officials told AP that Netanyahu backed off a strike after failing to secure U.S. support. Their account suggests Trump’s public position mattered to the immediate Israeli decision. The U.S. blockade and the next Israeli government’s choices remain open.",
         "authority": "Trump makes executive military decisions. Congress can authorize military action and decide funding; negotiations also require agreement from the other side.",
         "leverage": "Officials negotiating with Iran can shape the terms presented to Trump. Advisers arguing for more military pressure can offer competing options. Public criticism can change who receives blame even before policy changes.",
         "change": "Trump publicly tied his advice to Israel’s ability to form a government with a clear mandate. Eisenkot’s party backed that position. No new U.S. military order was confirmed.",
@@ -75,7 +75,8 @@
           "irn-2026-11-23-senators-discuss-restricting-iran-funding",
           "irn-2026-11-24-vance-rubio-meet-qatar",
           "irn-2026-11-27-us-says-it-disabled-pacific-archer",
-          "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes"
+          "irn-2026-11-29-trump-urges-israel-to-delay-iran-strikes",
+          "irn-2026-11-30-ap-reports-netanyahu-deferred-iran-strike"
         ],
         "faction_ids": [
           "vance",
@@ -83,7 +84,7 @@
           "deal-capital",
           "pentagon"
         ],
-        "reviewed_at": "2026-11-30",
+        "reviewed_at": "2026-12-01",
         "summary": "Trump’s warning gives Israeli opposition leader Gadi Eisenkot a public argument against launching strikes during coalition talks. The U.S. blockade continues, and Congress is debating military funding."
       },
       {
@@ -241,24 +242,26 @@
         "id": "nvidia-chip-oversight",
         "issue_id": "AI",
         "status": "contested",
-        "reviewed_at": "2026-11-30",
-        "title": "Trump helps bring back Nvidia’s CEO as senators press for chip export oversight",
-        "summary": "Nvidia’s board reinstated CEO Jensen Huang after receiving input from senior U.S. officials. Senate Republican leader John Thune called for tougher oversight of chip exports to China, and the Senate Banking Committee scheduled Huang to testify on December 3.",
-        "assessment": "Trump pressed for Huang’s return, and the board restored Huang’s authority to run Nvidia. Senate Republican leader John Thune called for bipartisan chip export controls, giving lawmakers from both parties a reason to press the administration on enforcement. The reinstatement left export rules in force. The hearing gives senators a chance to ask what the White House checked before intervening.",
+        "reviewed_at": "2026-12-01",
+        "title": "House Intelligence Committee drops out of Nvidia interview while senators plan public hearing",
+        "summary": "The Foreign Affairs Committee and the Select Committee on China are still scheduled to interview Nvidia CEO Jensen Huang. The House Intelligence Committee is no longer on the interview roster. The Senate Banking Committee lists Huang for December 3.",
+        "assessment": "House Intelligence Chair Rick Crawford’s staff told AP that his panel would focus on classified information. Ranking Democrat Jim Himes warned that the change could delay answers about chip exports. Two House panels and a public Senate hearing preserve other ways to question Huang. Nvidia announced new checks for certain overseas cloud customers. Their adoption and effect remain open.",
         "authority": "Nvidia’s board decides who serves as chief executive. The Commerce Department administers U.S. chip export restrictions.",
-        "leverage": "The White House shared information with Nvidia’s board and backed Huang’s return. Senators can ask Huang and administration officials how they verified where restricted chips went and pursue changes to oversight or legislation.",
-        "change": "Huang regained authority over Nvidia when the board voted. The White House defended its involvement publicly, and Thune called for stronger oversight.",
+        "leverage": "The White House supported Huang’s return. House panel leaders decide who questions him in their interviews, and senators can ask him in public how Nvidia verifies where restricted chips go.",
+        "change": "The revised House advisory lists two committees. Nvidia announced new company compliance roles and location checks. The Commerce Department still administers federal export restrictions.",
         "basis": {
-          "actions": "Nvidia’s filing dates the board vote to November 22. The Senate Banking Committee listed Huang for December 3 testimony.",
-          "positions": "White House economic adviser Kevin Hassett defended the administration’s role. Thune called for tougher oversight of exports to China.",
+          "actions": "Nvidia’s filing dates the board vote to November 22. The Senate Banking Committee listed Huang for December 3 testimony. The revised House advisory lists two committees. Nvidia announced expanded checks on November 30.",
+          "positions": "White House economic adviser Kevin Hassett defended the administration’s role. Senate Republican leader John Thune called for tougher oversight of exports to China. Representative Jim Himes warned that losing the Intelligence panel’s participation could delay answers.",
           "money": "Nvidia has a commercial interest in where it can sell advanced chips. The reported contacts do not establish why any individual official backed Huang’s return."
         },
-        "watch": "Watch whether the Senate hearing produces records about export enforcement, whether Commerce changes licensing or inspections, and whether senators introduce a bipartisan bill.",
+        "watch": "Look for the House interview, a separate classified session, the December 3 Senate hearing and evidence that overseas customers use the announced checks.",
         "faction_ids": [],
         "event_ids": [
           "ai-2026-11-22-nvidia-board-reinstates-huang",
           "ai-2026-11-28-thune-calls-for-chip-export-oversight",
-          "ai-2026-11-29-hassett-defends-huang-reinstatement"
+          "ai-2026-11-29-hassett-defends-huang-reinstatement",
+          "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
+          "ai-2026-11-30-nvidia-announces-new-chip-export-checks"
         ]
       }
     ],
@@ -274,15 +277,15 @@
   },
   "nomination": {
     "headline": "JD Vance still leads the forecast as Republican donors and organizers weigh alternatives",
-    "summary": "Vice President JD Vance retains the strongest route into the race, while some Republican organizers question whether he can lead a change in direction. Secretary of State Marco Rubio can draw on interest from primary voters and donors if he enters. Governors Ron DeSantis and Brian Kemp have a stronger argument if voters blame officials in Washington.",
-    "snapshot_id": "2026-11-30-weekly",
+    "summary": "The estimates are conditional on the eight authorized candidates and carry forward from November 30. JD Vance met Michigan Senator-elect Abdul El-Sayed after their midterm clashes. The next Nvidia hearings may clarify Vance’s role in the White House’s support for Jensen Huang. Thomas Massie’s possible House vote on Epstein records remains open.",
+    "snapshot_id": "2026-12-01-daily",
     "candidates": [
       {
         "candidate_id": "jd_vance",
         "person_id": "vance",
         "path": "The vice president can still launch with national fundraising contacts and Trump’s attention. His November 20 remarks showed he can criticize the political cost of the Iran war while deferring to Trump’s authority.",
         "coalition": "Some likely Republican primary voters already name Vance, and veterans of his Senate campaign could help him enter. Ohio party official Dave Johnson praised his ability to connect with voters, while Vermont party chair Paul Dame doubted that he could break with Trump’s direction. If voters like Trump but want to change the war policy, Vance can compete for them by showing what he could deliver as president.",
-        "advantage": "Humor and familiarity at Trump’s briefing can make Vance approachable to voters who identify with the administration. Trump’s November 29 praise and time with Vance show that the vice president still has personal access after criticizing the Iran war’s electoral cost.",
+        "advantage": "Humor and familiarity at Trump’s briefing can make Vance approachable to voters who identify with the administration. Trump’s November 29 praise and time with Vance show that the vice president still has personal access after criticizing the Iran war’s electoral cost. After the midterms, Vance met incoming Democratic Senator Abdul El-Sayed. The meeting gives Vance an example of talking with a former campaign opponent. A joint proposal has yet to emerge.",
         "vulnerability": "Waiting gives Texas Senator Ted Cruz time to recruit. Trump has redirected Vance to domestic work, reducing his ability to deliver an Iran agreement. Representative Robert Garcia is seeking records about Vance’s role in White House meetings on release of the Epstein files. That gives investigators a specific line of questioning about his judgment. His role in deciding which records to release and Republican voters’ response to that inquiry remain unclear. The Daily Beast, citing the New York Times, reported that Trump was privately frustrated by Vance’s criticism of the Iran war. The original reporting was inaccessible. Whether Trump changes Vance’s duties or gives Rubio more influence remains open. Emerson found Rubio ahead of Vance in both its named and open-ended questions. Echelon found Vance ahead with a different list. Both have a plausible voter base, while the polling split leaves their relative strength unsettled. Trump publicly criticized the June Iran deal Vance helped negotiate. Trump also praised Vance’s work and denied the deal was why he redirected him. The exchange makes it harder for Vance to claim Trump’s backing for his diplomacy while appealing to Republicans who want the war to end. Talks on limits to Iran spending give Vance a chance to explain how he would change policy after blaming the war for Republican losses. He has yet to show that party voters will back his preferred course. Senator Maggie Hassan’s request for records about the selection of oil trader Vitol gives critics a specific question to press about Vance’s contacts with a donor. His office disputes the reported meeting. It remains unclear whether the request will change how Republican voters judge him. A precinct study found differences in who voted mattered more than switching parties across the Senate races it studied. That challenges Vance’s public explanation and gives party organizers a reason to ask how he would bring back people who stayed home. Illinois Governor JB Pritzker has tied Vance to Trump’s intervention at Nvidia. That gives Democrats an example to use when challenging Vance’s relationships with technology executives. The available evidence leaves Vance’s role in the board decision and Republican voters’ response open. Vance’s public defense of Nvidia’s role in competition with China ties him to Trump’s decision to press for Huang’s return. Republican calls for oversight give senators a reason to question how Vance would enforce chip export controls. Primary voters’ response remains open. Portnoy said Vance’s association with Trump hurt his prospects. Vance’s willingness to defend Nvidia’s role gives him a way to show loyalty and claim a stake in U.S. technology policy. Whether Republican primary voters share Portnoy’s view remains open. Thune’s call for oversight and bipartisan export controls gives Republicans an avenue to scrutinize Vance’s defense of Huang while debating which chips can be sold to China. A Republican strategist interviewed by The Atlantic questioned Vance’s general-election appeal. Ohio party official Dave Johnson defended his ability to bring Republicans together. Vance still needs to turn relationships with party officials into voters and campaign organizers.",
         "positions": "Vance favors tighter immigration rules and economic policies presented as helping American workers and families. He has also argued for negotiations over Iran; that does not erase his earlier public support for administration decisions.",
         "money": "Peter Thiel previously financed Vance’s political rise. Rockbridge and other Republican fundraising relationships could help a campaign, but past support does not establish a new 2028 commitment.",
@@ -298,7 +301,9 @@
           "ai-2026-11-25-vance-downplays-huang-pardon",
           "suc-2026-11-25-portnoy-prefers-desantis",
           "ai-2026-11-28-thune-calls-for-chip-export-oversight",
-          "suc-2026-11-29-trump-plays-golf-with-vance"
+          "suc-2026-11-29-trump-plays-golf-with-vance",
+          "suc-2026-11-30-vance-meets-el-sayed-at-capitol",
+          "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview"
         ],
         "source_ids": [
           "daily_vance_brand_20261107",
@@ -327,9 +332,11 @@
           "daily-20261130-atlantic",
           "weekly-20261130-atl",
           "weekly-20261130-golf",
-          "weekly-20261130-poll"
+          "weekly-20261130-poll",
+          "daily-20261201-vance",
+          "daily-20261201-intel"
         ],
-        "reviewed_at": "2026-11-30"
+        "reviewed_at": "2026-12-01"
       },
       {
         "candidate_id": "marco_rubio",

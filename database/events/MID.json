@@ -3444,6 +3444,72 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The measurements cover air at monitored sites. The timing of warnings remains open."
+    },
+    {
+      "id": "mid-2026-11-30-bell-sorensen-seek-iowa-army-briefing",
+      "date": "2026-11-30",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "Wesley Bell and Eric Sorensen",
+      "text": "Representatives Wesley Bell and Eric Sorensen ask Army for briefing on Iowa blast",
+      "context": "Members and members-elect from both parties asked Acting Army Secretary Adam Telle to brief them this week on how the Army handled the November 25 detonation of degraded explosives at the Iowa Army Ammunition Plant, when it communicated with communities and how it plans to prevent a recurrence. The Environmental Protection Agency’s early air readings describe exposure at monitored sites. Lawmakers want a separate account of the Army’s decisions and the warnings residents received.",
+      "source": "https://bell.house.gov/media/press-releases/representatives-bell-sorensen-lead-bipartisan-letter-demanding-army-briefing",
+      "url": "https://bell.house.gov/media/press-releases/representatives-bell-sorensen-lead-bipartisan-letter-demanding-army-briefing",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The letter gives lawmakers a specific way to seek accountability for the Army’s communication and storage decisions. A briefing, investigation or personnel action has yet to be established.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The letter gives lawmakers a specific way to seek accountability for the Army’s communication and storage decisions. A briefing, investigation or personnel action has yet to be established."
+    },
+    {
+      "id": "mid-2026-11-30-judge-pauses-hasan-execution",
+      "date": "2026-11-30",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "U.S. District Court for Kansas",
+      "text": "Federal judge pauses Army’s planned execution of Nidal Hasan",
+      "context": "U.S. District Judge Anthony Mattivi stayed the Army’s December 3 execution date. The order gives Hasan until June 1, 2027, to file a petition challenging the legality of his detention or death sentence. Trump approved the sentence in October. The judge preserved the court’s ability to hear the challenge and left the merits for later proceedings. A court-martial convicted Hasan of killing 13 people at Fort Hood in 2009.",
+      "source": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2026cv3460-23=",
+      "url": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2026cv3460-23=",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The court can delay implementation of the president’s approval while it considers a challenge. The stay leaves the military conviction in place.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The court can delay implementation of the president’s approval while it considers a challenge. The stay leaves the military conviction in place."
+    },
+    {
+      "id": "mid-2026-12-01-duckworth-seeks-inspector-general-review-of-iowa-blast",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "Tammy Duckworth",
+      "text": "Senator Tammy Duckworth asks inspectors general to investigate Army’s Iowa detonation",
+      "context": "AP reports that Illinois Senator Tammy Duckworth led a request to the Army, Defense Department and Environmental Protection Agency inspectors general to examine how the stored lead-based explosive degraded and how the Army planned the detonation and warned the public. The signers were Democrats. A separate bipartisan group led by Representatives Wesley Bell and Eric Sorensen asked for an Army briefing the previous day.",
+      "source": "https://apnews.com/article/d103028597ae6f0c92597bb997da99f0",
+      "url": "https://apnews.com/article/d103028597ae6f0c92597bb997da99f0",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: The two requests show that bipartisan agreement on obtaining a briefing is broader than the coalition behind this particular investigation request. Whether the inspectors general open a review remains unknown.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The two requests show that bipartisan agreement on obtaining a briefing is broader than the coalition behind this particular investigation request. Whether the inspectors general open a review remains unknown."
     }
   ]
 }

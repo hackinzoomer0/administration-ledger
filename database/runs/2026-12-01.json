@@ -1,0 +1,2333 @@
+{
+  "date": "2026-12-01",
+  "type": "daily",
+  "added": 9,
+  "scope": "Reviewed Nvidia oversight, Iran and Israel, Army accountability, House procedure and selected post-election reactions. Several votes, court dockets, agency records and private political reactions remain open.",
+  "summary": "The House Intelligence Committee dropped out of the scheduled interview with Nvidia CEO Jensen Huang. Nvidia announced new compliance checks. Lawmakers sought an Army briefing and a separate investigation into the Iowa blast, a judge paused Nidal Hasan’s military execution, and Sweden’s parliament approved Ulf Kristersson as prime minister. Vice President JD Vance met Michigan Senator-elect Abdul El-Sayed. AP reported that Netanyahu backed off a strike after failing to secure U.S. support, and that Southern Command reported six deaths in a Caribbean strike. Homeland Security awarded its next voluntary departure contract to SOS International. The operational handover remains open. All nominee and personnel estimates held. Open decisions include the Senate Democratic leadership result, Nvidia House and Senate hearing outcomes, House Republican rules vote, Ueland confirmation and Republican objections, Gaza international force deployment, Massie Epstein records floor vote and Drew Lynch response, Venezuela assembly repeal disposition, December 11 federal funding deadline, and Supreme Court assault-weapons case. The review could not verify the Formal Commerce GDP inquiry, Cloud One official scope and accountability, Full FinCEN service restoration, Ballroom donor records production, or Lakenheath and Kuwait drone attribution. Individual immigration dockets and private voter, donor and lawmaker reactions received limited coverage.",
+  "reviewed_episode_ids": [
+    "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
+    "ai-2026-11-30-nvidia-announces-new-chip-export-checks",
+    "mid-2026-11-30-bell-sorensen-seek-iowa-army-briefing",
+    "mid-2026-11-30-judge-pauses-hasan-execution",
+    "suc-2026-11-30-vance-meets-el-sayed-at-capitol",
+    "irn-2026-11-30-ap-reports-netanyahu-deferred-iran-strike",
+    "ven-2026-11-30-southern-command-reports-six-deaths-caribbean",
+    "imm-2026-11-23-dhs-awards-voluntary-departure-contract-to-sos",
+    "mid-2026-12-01-duckworth-seeks-inspector-general-review-of-iowa-blast"
+  ],
+  "changed_entries": [
+    "Added nine episodes and updated the current administration and nomination assessments plus six issue summaries.",
+    "Appended linked personnel and nominee reviews and updated the Guilfoyle records test."
+  ],
+  "unresolved_claims": [
+    "Senate Democratic leadership result",
+    "Nvidia House and Senate hearing outcomes",
+    "House Republican rules vote",
+    "Ueland confirmation and Republican objections",
+    "Gaza international force deployment",
+    "Massie Epstein records floor vote and Drew Lynch response",
+    "Venezuela assembly repeal disposition",
+    "Formal Commerce GDP inquiry",
+    "Cloud One official scope and accountability",
+    "Full FinCEN service restoration",
+    "Ballroom donor records production",
+    "December 11 federal funding deadline",
+    "Supreme Court assault-weapons case",
+    "Lakenheath and Kuwait drone attribution"
+  ],
+  "evidence_needed": [
+    "Check chamber votes, interview records, procurement records, official agency responses and public commitments by named political actors."
+  ],
+  "coverage": {
+    "sourcesRead": [
+      "AP",
+      "Axios",
+      "CBS News and AP",
+      "DHS notice reproduced by Govly",
+      "Daily Beast",
+      "EPA",
+      "Estonia Foreign Ministry",
+      "FinCEN",
+      "GovInfo",
+      "Government Accountability Office",
+      "House Clerk",
+      "House Foreign Affairs Committee",
+      "House Oversight Democrats",
+      "Nvidia",
+      "Rep. Wesley Bell",
+      "Sen. Richard Blumenthal",
+      "Senate Banking Committee",
+      "Senate Democrats",
+      "Sky News",
+      "Supreme Court",
+      "Swedish Parliament",
+      "The Daily Beast",
+      "The Guardian",
+      "The War Zone",
+      "Time",
+      "U.S. District Court for Kansas",
+      "White House"
+    ],
+    "queries": 11,
+    "lookbackDays": 2,
+    "perIssue": {
+      "AI": "reviewed",
+      "MID": "reviewed",
+      "IRN": "reviewed",
+      "VEN": "reviewed",
+      "RUS": "reviewed",
+      "SUC": "reviewed",
+      "TAR": "reviewed",
+      "EPS": "carried",
+      "FED": "carried",
+      "IMM": "reviewed"
+    },
+    "blocked": [
+      "https://www.commerce.gov/news",
+      "https://www.congress.gov/"
+    ],
+    "gaps": [],
+    "deviations": [
+      "Focused intake. Several source indexes and official dockets were sampled and the full source registry was not swept."
+    ],
+    "propagation": {
+      "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview": [
+        "assessments/current",
+        "assessments/issues/AI"
+      ],
+      "ai-2026-11-30-nvidia-announces-new-chip-export-checks": [
+        "assessments/current",
+        "assessments/issues/AI"
+      ],
+      "mid-2026-11-30-bell-sorensen-seek-iowa-army-briefing": [
+        "assessments/current",
+        "assessments/issues/MID"
+      ],
+      "mid-2026-11-30-judge-pauses-hasan-execution": [
+        "assessments/current",
+        "assessments/issues/MID"
+      ],
+      "suc-2026-11-30-vance-meets-el-sayed-at-capitol": [
+        "assessments/current",
+        "assessments/issues/SUC"
+      ],
+      "irn-2026-11-30-ap-reports-netanyahu-deferred-iran-strike": [
+        "assessments/current",
+        "assessments/issues/IRN"
+      ],
+      "ven-2026-11-30-southern-command-reports-six-deaths-caribbean": [
+        "assessments/current",
+        "assessments/issues/VEN"
+      ],
+      "imm-2026-11-23-dhs-awards-voluntary-departure-contract-to-sos": [
+        "assessments/issues/IMM"
+      ],
+      "mid-2026-12-01-duckworth-seeks-inspector-general-review-of-iowa-blast": [
+        "assessments/issues/MID"
+      ]
+    },
+    "major_news": {
+      "opening": {
+        "source_receipt_ids": [
+          "4ded6725c23df48d75464e89",
+          "f6e0c6228e78d4264b7bd394",
+          "55aefb075eee39788e1da9ba"
+        ],
+        "story_ids": [
+          "senate-leader",
+          "huang-hearings",
+          "gop-rules",
+          "noem-firing",
+          "gaonom",
+          "eisenkot",
+          "gaza-force",
+          "china-warning",
+          "funding",
+          "gun-case",
+          "hern",
+          "health",
+          "scott"
+        ]
+      },
+      "closing": {
+        "source_receipt_ids": [
+          "1d2376fb753220ba6f37ed79",
+          "6960fabef3ac5a8009f3c4ad",
+          "5f360f3d84ee994bcb656435",
+          "cb1e85bbb046992174466c37"
+        ],
+        "story_ids": [
+          "senate-leader",
+          "huang-hearings",
+          "house-intel",
+          "nvidia-compliance",
+          "gop-rules",
+          "noem-firing",
+          "salus-contract",
+          "gaonom",
+          "israel-iran",
+          "eisenkot",
+          "gaza-force",
+          "china-warning",
+          "iowa-army",
+          "hasan",
+          "sweden",
+          "massie",
+          "boat",
+          "venezuela-repeal",
+          "ukraine",
+          "estonia",
+          "vance",
+          "scott",
+          "comp",
+          "cloud",
+          "fincen",
+          "ballroom",
+          "funding",
+          "gun-case",
+          "hern",
+          "health",
+          "drone-attribution",
+          "spain"
+        ]
+      },
+      "stories": {
+        "senate-leader": {
+          "headline": "Senate Democratic leadership result",
+          "status": "pending",
+          "reason": "AP and Axios confirmed the closed caucus vote was scheduled. Refreshed results remained previews. Check caucus statements and independent reporting after the meeting.",
+          "source_receipt_ids": [
+            "269208a819586dac36bc6139",
+            "f6e0c6228e78d4264b7bd394",
+            "7aba9097cd240e9a211c2a40",
+            "6960fabef3ac5a8009f3c4ad",
+            "44e5f14e690058028a4e7ad7"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "huang-hearings": {
+          "headline": "Nvidia House and Senate hearing outcomes",
+          "status": "pending",
+          "reason": "Official schedules confirm two House panels and the public Senate hearing. Check statements or transcripts after each session. The roster change is reflected separately.",
+          "source_receipt_ids": [
+            "e39188535e67f38783783ee0",
+            "8e3f67a80e9cd33073a94499",
+            "44e5f14e690058028a4e7ad7"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "house-intel": {
+          "headline": "House Intelligence Committee drops out of Huang interview",
+          "status": "reflected",
+          "reason": "The revised official advisory and AP reactions are reflected in the Nvidia assessment.",
+          "source_receipt_ids": [
+            "c97983e87b6a7f1510dfdf3d",
+            "e39188535e67f38783783ee0",
+            "4907051a3e11abf50299bb50",
+            "55aefb075eee39788e1da9ba"
+          ]
+        },
+        "nvidia-compliance": {
+          "headline": "Nvidia announces new export compliance checks",
+          "status": "reflected",
+          "reason": "Company announcement and independent AP coverage establish the announced plans. Implementation remains open.",
+          "source_receipt_ids": [
+            "3da539a1c086af2c57f0e3fa",
+            "1d2376fb753220ba6f37ed79"
+          ]
+        },
+        "gop-rules": {
+          "headline": "House Republican rules vote",
+          "status": "pending",
+          "reason": "Axios reported Eli Crane’s warning and the December 2 meeting. Exact rules, application and the caucus response await a vote.",
+          "source_receipt_ids": [
+            "98d63f8c2a8f7a35a2f2be47"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "noem-firing": {
+          "headline": "Noem firing cited in Axios retrospective",
+          "status": "held",
+          "reason": "The cited firing took place in March. The later contractor award is recorded separately and does not resolve earlier allegations.",
+          "source_receipt_ids": [
+            "f6e0c6228e78d4264b7bd394",
+            "84b144fad5a4811f06dfe76e",
+            "ea8c5bf27b4f757d951d5c43"
+          ]
+        },
+        "salus-contract": {
+          "headline": "Homeland Security awards voluntary departure contract to SOS International",
+          "status": "reflected",
+          "reason": "The SAM.gov page did not expose the notice. Govly reproduces the revised award and a GAO docket confirms a Salus protest dismissal. The operational handover remains open.",
+          "source_receipt_ids": [
+            "ea8c5bf27b4f757d951d5c43",
+            "b4c1e4f57d891d84d842d73d",
+            "15146ec5147084f12ec470bb",
+            "69d51ae57b15ea9ee8fe9e32"
+          ]
+        },
+        "gaonom": {
+          "headline": "Ueland confirmation and Republican objections",
+          "status": "pending",
+          "reason": "Press coverage reports an effort to confirm Ueland before the Senate changes hands. Congress.gov was blocked. Check Senate actions and any named hold.",
+          "source_receipt_ids": [
+            "7345eb357552726b52b24baf",
+            "c4ca2870ff1bc39a6216c68b",
+            "dc0c7f48d952a0684076c3c1",
+            "7aba9097cd240e9a211c2a40"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "israel-iran": {
+          "headline": "Netanyahu’s reported decision to defer an Iran strike",
+          "status": "reflected",
+          "reason": "Trump’s public statement is followed by an attributed account that Netanyahu backed off. The assessment retains the distinction.",
+          "source_receipt_ids": [
+            "fedcad7827e82e7ca6f5f4ad",
+            "57749bf4c5e6c7d17c665d52"
+          ]
+        },
+        "eisenkot": {
+          "headline": "Trump speaks with Israeli coalition negotiator Gadi Eisenkot",
+          "status": "held",
+          "reason": "His party described discussion of Iran, Hamas and normalization. It shows contact with Netanyahu’s rival while Israeli coalition formation remains open. The call alone establishes no new military commitment.",
+          "source_receipt_ids": [
+            "57749bf4c5e6c7d17c665d52",
+            "af44a1d29daa2a6c547ae466"
+          ]
+        },
+        "gaza-force": {
+          "headline": "Gaza international force deployment",
+          "status": "pending",
+          "reason": "AP reports Israel’s permission and briefings to Trump and the United Nations. Check for actual first deployment and participating countries.",
+          "source_receipt_ids": [
+            "54dc547c38416755bfb1ade6",
+            "4ded6725c23df48d75464e89",
+            "af44a1d29daa2a6c547ae466"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "china-warning": {
+          "headline": "U.S. agencies warn firms doing business in China",
+          "status": "held",
+          "reason": "The warning describes conflicting legal obligations. The materials reviewed establish no new U.S. tariff or chip licensing rule.",
+          "source_receipt_ids": [
+            "14e02e73e80c3fc05e5d3552",
+            "ed4394dc812d2dcba85c7a93",
+            "4ded6725c23df48d75464e89"
+          ]
+        },
+        "iowa-army": {
+          "headline": "Lawmakers ask Army for answers on Iowa blast",
+          "status": "reflected",
+          "reason": "The official Bell–Sorensen briefing request and AP reporting of Duckworth’s separate request to inspectors general are reflected. Advance warning and agency response remain open.",
+          "source_receipt_ids": [
+            "72a439faec574a771d7dc0f4",
+            "218f0a837e127150fb5f108f",
+            "70f6dfa909aa441e5d40bff3",
+            "87a616cea259a60bfd3908a7"
+          ]
+        },
+        "hasan": {
+          "headline": "Federal judge stays planned military execution",
+          "status": "reflected",
+          "reason": "The district court order confirms the temporary stay and deadline for a federal petition.",
+          "source_receipt_ids": [
+            "3ee4028fca7c1897beb0346e",
+            "cb1e85bbb046992174466c37"
+          ]
+        },
+        "sweden": {
+          "headline": "Sweden’s parliament approves Ulf Kristersson",
+          "status": "held",
+          "reason": "The official vote resolves the carried outcome. The Center Party switch produced a route to a minority government, but no new U.S.-related policy was established.",
+          "source_receipt_ids": [
+            "2289a88a523827b5e3719f13",
+            "1100d989bc7498a4c5f8de2a"
+          ]
+        },
+        "massie": {
+          "headline": "Massie Epstein records floor vote and Drew Lynch response",
+          "status": "pending",
+          "reason": "The House calendar lists the measure and reporting gives a possible vote date. The reviewed records do not confirm a vote, public Lynch response or subpoena. Garcia separately asked Blanche to respond by December 2.",
+          "source_receipt_ids": [
+            "724c6ce8cf804d694b3be475",
+            "03b2801adf4f28ebd9cef3d7",
+            "ef38a81a98d3b9fd16ac5068",
+            "fe71541f243f2e85674d0064",
+            "baf6b0f2b6b626ca2a6a0519",
+            "28d75f859f5d28c90dc53177",
+            "3d8dcf33989027e311aa48df"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "boat": {
+          "headline": "Southern Command says Caribbean strike killed six",
+          "status": "reflected",
+          "reason": "The episode records the military’s statement through AP and preserves uncertainty about the vessel. The official-site search did not retrieve the original statement directly.",
+          "source_receipt_ids": [
+            "df938cb599e5f26085dc1264",
+            "59dec47d642fc5ffa330abb1"
+          ]
+        },
+        "venezuela-repeal": {
+          "headline": "Venezuela assembly repeal disposition",
+          "status": "pending",
+          "reason": "Announcement surfaced, but no final vote or enacted text was established. Check the assembly agenda, vote and publication.",
+          "source_receipt_ids": [
+            "8a8a26360b50ed7774d7ac29",
+            "5aa46987e4be9442903d20ce"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "ukraine": {
+          "headline": "New Russian attacks on Ukraine",
+          "status": "held",
+          "reason": "Press reports describe another attack. The review did not verify new U.S. authority or a new agreement as a result.",
+          "source_receipt_ids": [
+            "6f0e4626ff1ec22977755c6c",
+            "5f360f3d84ee994bcb656435"
+          ]
+        },
+        "estonia": {
+          "headline": "Estonia closes road crossings with Russia",
+          "status": "held",
+          "reason": "Estonian decision and on-site reporting establish closure. Estonia’s call for allies to follow remains a request.",
+          "source_receipt_ids": [
+            "2bf0fbd5fab5f2bdb3d81c0c",
+            "5f360f3d84ee994bcb656435"
+          ]
+        },
+        "vance": {
+          "headline": "Vance and El-Sayed meet after midterm clashes",
+          "status": "reflected",
+          "reason": "Both offices confirmed the meeting. The assessment records the opening for cooperation and the lack of a disclosed joint proposal.",
+          "source_receipt_ids": [
+            "9737630bc637dae21bced3db",
+            "e87275f4166e7084037540a9"
+          ]
+        },
+        "scott": {
+          "headline": "Rick Scott reportedly plans New Hampshire visit",
+          "status": "held",
+          "reason": "The report warrants a weekly field-risk question. A book and planned trip do not establish presidential entry.",
+          "source_receipt_ids": [
+            "88764f5dec043dc4b86285f1",
+            "f6e0c6228e78d4264b7bd394"
+          ]
+        },
+        "comp": {
+          "headline": "Formal Commerce GDP inquiry",
+          "status": "unverified",
+          "reason": "Commerce index did not yield confirmation and targeted searches surfaced prior evidence. Check Commerce and its inspector general for an investigator or terms.",
+          "source_receipt_ids": [
+            "996d48cf2c1319fed69557a6",
+            "87a616cea259a60bfd3908a7",
+            "3d8dcf33989027e311aa48df"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "cloud": {
+          "headline": "Cloud One official scope and accountability",
+          "status": "unverified",
+          "reason": "Targeted search and Defense releases did not establish a named disclosure or personnel action. Check Air Force and committee statements.",
+          "source_receipt_ids": [
+            "480abaf4aac9aef0cfa1994b",
+            "87a616cea259a60bfd3908a7",
+            "99386b9f82235aa3d8a3a49f"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "fincen": {
+          "headline": "Full FinCEN service restoration",
+          "status": "unverified",
+          "reason": "The agency order establishes temporary relief for eligible institutions. An updated agency service notice is needed for full restoration.",
+          "source_receipt_ids": [
+            "57b8a84ab6694138e920f81d",
+            "99386b9f82235aa3d8a3a49f"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "ballroom": {
+          "headline": "Ballroom donor records production",
+          "status": "unverified",
+          "reason": "The letter asks donors to start production November 30. No public response was located in the targeted search. Check subcommittee communications and donor statements.",
+          "source_receipt_ids": [
+            "fba920b0809e6be69675c73f",
+            "99386b9f82235aa3d8a3a49f"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "funding": {
+          "headline": "December 11 federal funding deadline",
+          "status": "pending",
+          "reason": "Guardian coverage relays negotiations. Check appropriations text and chamber votes for any extension.",
+          "source_receipt_ids": [
+            "55aefb075eee39788e1da9ba",
+            "7aba9097cd240e9a211c2a40"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "gun-case": {
+          "headline": "Supreme Court assault-weapons case",
+          "status": "pending",
+          "reason": "The calendar and AP coverage describe the upcoming argument. Check the docket for argument and eventual disposition.",
+          "source_receipt_ids": [
+            "4ded6725c23df48d75464e89",
+            "978166c1c82dc19a96c0981b",
+            "8a7154eada2384f967b26537"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "hern": {
+          "headline": "Kevin Hern sworn into Senate",
+          "status": "held",
+          "reason": "AP reports that Vance administered the oath. This fills an outgoing Senate seat and does not alter the incoming majority.",
+          "source_receipt_ids": [
+            "4ded6725c23df48d75464e89",
+            "7aba9097cd240e9a211c2a40"
+          ]
+        },
+        "health": {
+          "headline": "Democrats discuss wider children’s health coverage",
+          "status": "held",
+          "reason": "Axios reports public advocacy and a proposal. Committee agreement, funding and votes remain open.",
+          "source_receipt_ids": [
+            "f6e0c6228e78d4264b7bd394",
+            "6960fabef3ac5a8009f3c4ad"
+          ]
+        },
+        "drone-attribution": {
+          "headline": "Lakenheath and Kuwait drone attribution",
+          "status": "unverified",
+          "reason": "Air Force confirmed a response at Lakenheath but did not identify operators. Kuwait attribution was not verified. Check named military statements and oversight records.",
+          "source_receipt_ids": [
+            "c33ea61ddce83f8fa42237ca",
+            "480abaf4aac9aef0cfa1994b",
+            "99386b9f82235aa3d8a3a49f"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "spain": {
+          "headline": "Spain’s right wins a parliamentary majority",
+          "status": "already_covered",
+          "reason": "The November 30 review covered the election and coalition leverage. Trump’s congratulations do not alone change a U.S. policy decision.",
+          "source_receipt_ids": [
+            "8335d00d5460087e04b0ad05"
+          ],
+          "prior_reference": "2026-11-30 daily review, Spain election outcome"
+        }
+      }
+    },
+    "outcome_watch": [
+      {
+        "outcome": "Senate Democratic leadership result",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "AP and Axios confirmed the closed caucus vote was scheduled. Refreshed results remained previews. Check caucus statements and independent reporting after the meeting.",
+        "source_receipt_ids": [
+          "269208a819586dac36bc6139",
+          "f6e0c6228e78d4264b7bd394",
+          "7aba9097cd240e9a211c2a40",
+          "6960fabef3ac5a8009f3c4ad",
+          "44e5f14e690058028a4e7ad7"
+        ]
+      },
+      {
+        "outcome": "Nvidia House and Senate hearing outcomes",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "Official schedules confirm two House panels and the public Senate hearing. Check statements or transcripts after each session. The roster change is reflected separately.",
+        "source_receipt_ids": [
+          "e39188535e67f38783783ee0",
+          "8e3f67a80e9cd33073a94499",
+          "44e5f14e690058028a4e7ad7"
+        ]
+      },
+      {
+        "outcome": "House Intelligence Committee drops out of Huang interview",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The revised official advisory and AP reactions are reflected in the Nvidia assessment.",
+        "source_receipt_ids": [
+          "c97983e87b6a7f1510dfdf3d",
+          "e39188535e67f38783783ee0",
+          "4907051a3e11abf50299bb50",
+          "55aefb075eee39788e1da9ba"
+        ]
+      },
+      {
+        "outcome": "Nvidia announces new export compliance checks",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "Company announcement and independent AP coverage establish the announced plans. Implementation remains open.",
+        "source_receipt_ids": [
+          "3da539a1c086af2c57f0e3fa",
+          "1d2376fb753220ba6f37ed79"
+        ]
+      },
+      {
+        "outcome": "House Republican rules vote",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "Axios reported Eli Crane’s warning and the December 2 meeting. Exact rules, application and the caucus response await a vote.",
+        "source_receipt_ids": [
+          "98d63f8c2a8f7a35a2f2be47"
+        ]
+      },
+      {
+        "outcome": "Noem firing cited in Axios retrospective",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The cited firing took place in March. The later contractor award is recorded separately and does not resolve earlier allegations.",
+        "source_receipt_ids": [
+          "f6e0c6228e78d4264b7bd394",
+          "84b144fad5a4811f06dfe76e",
+          "ea8c5bf27b4f757d951d5c43"
+        ]
+      },
+      {
+        "outcome": "Homeland Security awards voluntary departure contract to SOS International",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The SAM.gov page did not expose the notice. Govly reproduces the revised award and a GAO docket confirms a Salus protest dismissal. The operational handover remains open.",
+        "source_receipt_ids": [
+          "ea8c5bf27b4f757d951d5c43",
+          "b4c1e4f57d891d84d842d73d",
+          "15146ec5147084f12ec470bb",
+          "69d51ae57b15ea9ee8fe9e32"
+        ]
+      },
+      {
+        "outcome": "Ueland confirmation and Republican objections",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "Press coverage reports an effort to confirm Ueland before the Senate changes hands. Congress.gov was blocked. Check Senate actions and any named hold.",
+        "source_receipt_ids": [
+          "7345eb357552726b52b24baf",
+          "c4ca2870ff1bc39a6216c68b",
+          "dc0c7f48d952a0684076c3c1",
+          "7aba9097cd240e9a211c2a40"
+        ]
+      },
+      {
+        "outcome": "Netanyahu’s reported decision to defer an Iran strike",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "Trump’s public statement is followed by an attributed account that Netanyahu backed off. The assessment retains the distinction.",
+        "source_receipt_ids": [
+          "fedcad7827e82e7ca6f5f4ad",
+          "57749bf4c5e6c7d17c665d52"
+        ]
+      },
+      {
+        "outcome": "Trump speaks with Israeli coalition negotiator Gadi Eisenkot",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "His party described discussion of Iran, Hamas and normalization. It shows contact with Netanyahu’s rival while Israeli coalition formation remains open. The call alone establishes no new military commitment.",
+        "source_receipt_ids": [
+          "57749bf4c5e6c7d17c665d52",
+          "af44a1d29daa2a6c547ae466"
+        ]
+      },
+      {
+        "outcome": "Gaza international force deployment",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "AP reports Israel’s permission and briefings to Trump and the United Nations. Check for actual first deployment and participating countries.",
+        "source_receipt_ids": [
+          "54dc547c38416755bfb1ade6",
+          "4ded6725c23df48d75464e89",
+          "af44a1d29daa2a6c547ae466"
+        ]
+      },
+      {
+        "outcome": "U.S. agencies warn firms doing business in China",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The warning describes conflicting legal obligations. The materials reviewed establish no new U.S. tariff or chip licensing rule.",
+        "source_receipt_ids": [
+          "14e02e73e80c3fc05e5d3552",
+          "ed4394dc812d2dcba85c7a93",
+          "4ded6725c23df48d75464e89"
+        ]
+      },
+      {
+        "outcome": "Lawmakers ask Army for answers on Iowa blast",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The official Bell–Sorensen briefing request and AP reporting of Duckworth’s separate request to inspectors general are reflected. Advance warning and agency response remain open.",
+        "source_receipt_ids": [
+          "72a439faec574a771d7dc0f4",
+          "218f0a837e127150fb5f108f",
+          "70f6dfa909aa441e5d40bff3",
+          "87a616cea259a60bfd3908a7"
+        ]
+      },
+      {
+        "outcome": "Federal judge stays planned military execution",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The district court order confirms the temporary stay and deadline for a federal petition.",
+        "source_receipt_ids": [
+          "3ee4028fca7c1897beb0346e",
+          "cb1e85bbb046992174466c37"
+        ]
+      },
+      {
+        "outcome": "Sweden’s parliament approves Ulf Kristersson",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The official vote resolves the carried outcome. The Center Party switch produced a route to a minority government, but no new U.S.-related policy was established.",
+        "source_receipt_ids": [
+          "2289a88a523827b5e3719f13",
+          "1100d989bc7498a4c5f8de2a"
+        ]
+      },
+      {
+        "outcome": "Massie Epstein records floor vote and Drew Lynch response",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "The House calendar lists the measure and reporting gives a possible vote date. The reviewed records do not confirm a vote, public Lynch response or subpoena. Garcia separately asked Blanche to respond by December 2.",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "03b2801adf4f28ebd9cef3d7",
+          "ef38a81a98d3b9fd16ac5068",
+          "fe71541f243f2e85674d0064",
+          "baf6b0f2b6b626ca2a6a0519",
+          "28d75f859f5d28c90dc53177",
+          "3d8dcf33989027e311aa48df"
+        ]
+      },
+      {
+        "outcome": "Southern Command says Caribbean strike killed six",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The episode records the military’s statement through AP and preserves uncertainty about the vessel. The official-site search did not retrieve the original statement directly.",
+        "source_receipt_ids": [
+          "df938cb599e5f26085dc1264",
+          "59dec47d642fc5ffa330abb1"
+        ]
+      },
+      {
+        "outcome": "Venezuela assembly repeal disposition",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "Announcement surfaced, but no final vote or enacted text was established. Check the assembly agenda, vote and publication.",
+        "source_receipt_ids": [
+          "8a8a26360b50ed7774d7ac29",
+          "5aa46987e4be9442903d20ce"
+        ]
+      },
+      {
+        "outcome": "New Russian attacks on Ukraine",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "Press reports describe another attack. The review did not verify new U.S. authority or a new agreement as a result.",
+        "source_receipt_ids": [
+          "6f0e4626ff1ec22977755c6c",
+          "5f360f3d84ee994bcb656435"
+        ]
+      },
+      {
+        "outcome": "Estonia closes road crossings with Russia",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "Estonian decision and on-site reporting establish closure. Estonia’s call for allies to follow remains a request.",
+        "source_receipt_ids": [
+          "2bf0fbd5fab5f2bdb3d81c0c",
+          "5f360f3d84ee994bcb656435"
+        ]
+      },
+      {
+        "outcome": "Vance and El-Sayed meet after midterm clashes",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "Both offices confirmed the meeting. The assessment records the opening for cooperation and the lack of a disclosed joint proposal.",
+        "source_receipt_ids": [
+          "9737630bc637dae21bced3db",
+          "e87275f4166e7084037540a9"
+        ]
+      },
+      {
+        "outcome": "Rick Scott reportedly plans New Hampshire visit",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The report warrants a weekly field-risk question. A book and planned trip do not establish presidential entry.",
+        "source_receipt_ids": [
+          "88764f5dec043dc4b86285f1",
+          "f6e0c6228e78d4264b7bd394"
+        ]
+      },
+      {
+        "outcome": "Formal Commerce GDP inquiry",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "finding": "Commerce index did not yield confirmation and targeted searches surfaced prior evidence. Check Commerce and its inspector general for an investigator or terms.",
+        "source_receipt_ids": [
+          "996d48cf2c1319fed69557a6",
+          "87a616cea259a60bfd3908a7",
+          "3d8dcf33989027e311aa48df"
+        ]
+      },
+      {
+        "outcome": "Cloud One official scope and accountability",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "finding": "Targeted search and Defense releases did not establish a named disclosure or personnel action. Check Air Force and committee statements.",
+        "source_receipt_ids": [
+          "480abaf4aac9aef0cfa1994b",
+          "87a616cea259a60bfd3908a7",
+          "99386b9f82235aa3d8a3a49f"
+        ]
+      },
+      {
+        "outcome": "Full FinCEN service restoration",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "finding": "The agency order establishes temporary relief for eligible institutions. An updated agency service notice is needed for full restoration.",
+        "source_receipt_ids": [
+          "57b8a84ab6694138e920f81d",
+          "99386b9f82235aa3d8a3a49f"
+        ]
+      },
+      {
+        "outcome": "Ballroom donor records production",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "finding": "The letter asks donors to start production November 30. No public response was located in the targeted search. Check subcommittee communications and donor statements.",
+        "source_receipt_ids": [
+          "fba920b0809e6be69675c73f",
+          "99386b9f82235aa3d8a3a49f"
+        ]
+      },
+      {
+        "outcome": "December 11 federal funding deadline",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "Guardian coverage relays negotiations. Check appropriations text and chamber votes for any extension.",
+        "source_receipt_ids": [
+          "55aefb075eee39788e1da9ba",
+          "7aba9097cd240e9a211c2a40"
+        ]
+      },
+      {
+        "outcome": "Supreme Court assault-weapons case",
+        "date": "2026-12-01",
+        "status": "pending",
+        "finding": "The calendar and AP coverage describe the upcoming argument. Check the docket for argument and eventual disposition.",
+        "source_receipt_ids": [
+          "4ded6725c23df48d75464e89",
+          "978166c1c82dc19a96c0981b",
+          "8a7154eada2384f967b26537"
+        ]
+      },
+      {
+        "outcome": "Kevin Hern sworn into Senate",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "AP reports that Vance administered the oath. This fills an outgoing Senate seat and does not alter the incoming majority.",
+        "source_receipt_ids": [
+          "4ded6725c23df48d75464e89",
+          "7aba9097cd240e9a211c2a40"
+        ]
+      },
+      {
+        "outcome": "Democrats discuss wider children’s health coverage",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "Axios reports public advocacy and a proposal. Committee agreement, funding and votes remain open.",
+        "source_receipt_ids": [
+          "f6e0c6228e78d4264b7bd394",
+          "6960fabef3ac5a8009f3c4ad"
+        ]
+      },
+      {
+        "outcome": "Lakenheath and Kuwait drone attribution",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "finding": "Air Force confirmed a response at Lakenheath but did not identify operators. Kuwait attribution was not verified. Check named military statements and oversight records.",
+        "source_receipt_ids": [
+          "c33ea61ddce83f8fa42237ca",
+          "480abaf4aac9aef0cfa1994b",
+          "99386b9f82235aa3d8a3a49f"
+        ]
+      },
+      {
+        "outcome": "Spain’s right wins a parliamentary majority",
+        "date": "2026-12-01",
+        "status": "reviewed",
+        "finding": "The November 30 review covered the election and coalition leverage. Trump’s congratulations do not alone change a U.S. policy decision.",
+        "source_receipt_ids": [
+          "8335d00d5460087e04b0ad05"
+        ]
+      }
+    ]
+  },
+  "assessment_audit": {
+    "major_developments": [
+      {
+        "finding": "House Intelligence Committee drops out of Nvidia CEO Jensen Huang’s interview",
+        "event_ids": [
+          "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI"
+        ],
+        "reason": "The two House panels retain a way to question Huang. The Intelligence Committee’s absence limits who can press him in this interview. Whether Crawford secures a separate classified session remains open."
+      },
+      {
+        "finding": "Nvidia announces overseas chip-location checks and new compliance roles",
+        "event_ids": [
+          "ai-2026-11-30-nvidia-announces-new-chip-export-checks"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI"
+        ],
+        "reason": "The announcement gives lawmakers a specific company commitment to test against customer compliance and Commerce Department enforcement."
+      },
+      {
+        "finding": "Representatives Wesley Bell and Eric Sorensen ask Army for briefing on Iowa blast",
+        "event_ids": [
+          "mid-2026-11-30-bell-sorensen-seek-iowa-army-briefing"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "The letter gives lawmakers a specific way to seek accountability for the Army’s communication and storage decisions. A briefing, investigation or personnel action has yet to be established."
+      },
+      {
+        "finding": "Federal judge pauses Army’s planned execution of Nidal Hasan",
+        "event_ids": [
+          "mid-2026-11-30-judge-pauses-hasan-execution"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "The court can delay implementation of the president’s approval while it considers a challenge. The stay leaves the military conviction in place."
+      },
+      {
+        "finding": "Vice President JD Vance meets Michigan Senator-elect Abdul El-Sayed after midterm campaign attacks",
+        "event_ids": [
+          "suc-2026-11-30-vance-meets-el-sayed-at-capitol"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/SUC"
+        ],
+        "reason": "The meeting gives Vance an example of talking to an incoming Democratic senator after Republican losses. It also gives El-Sayed access to the administration. Neither office disclosed an agreement or a joint proposal."
+      },
+      {
+        "finding": "AP reports Netanyahu backed off an Iran strike after failing to secure U.S. support",
+        "event_ids": [
+          "irn-2026-11-30-ap-reports-netanyahu-deferred-iran-strike"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/IRN"
+        ],
+        "reason": "The report supports a near-term limit on Netanyahu’s freedom of action. The degree to which U.S. backing would constrain a later Israeli government remains open."
+      },
+      {
+        "finding": "U.S. Southern Command says Caribbean boat strike killed six people",
+        "event_ids": [
+          "ven-2026-11-30-southern-command-reports-six-deaths-caribbean"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/VEN"
+        ],
+        "reason": "The strike shows the administration’s military campaign in the Caribbean continues. The allegation about this boat and the government’s authority to strike it remain separate questions."
+      },
+      {
+        "finding": "Homeland Security awards next voluntary departure contract to SOS International",
+        "event_ids": [
+          "imm-2026-11-23-dhs-awards-voluntary-departure-contract-to-sos"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/IMM"
+        ],
+        "reason": "Homeland Security selected a different contractor for the next phase. Future task orders, payments and departure figures will show how the award changes the program."
+      },
+      {
+        "finding": "Senator Tammy Duckworth asks inspectors general to investigate Army’s Iowa detonation",
+        "event_ids": [
+          "mid-2026-12-01-duckworth-seeks-inspector-general-review-of-iowa-blast"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "The two requests show that bipartisan agreement on obtaining a briefing is broader than the coalition behind this particular investigation request. Whether the inspectors general open a review remains unknown."
+      }
+    ],
+    "issue_coverage": {
+      "AI": {
+        "status": "reviewed",
+        "reason": "Read updated House advisory and Nvidia announcement. Hearing results pending."
+      },
+      "MID": {
+        "status": "reviewed",
+        "reason": "Checked Senate and House calendars, Swedish vote, Army letter and Kansas court order. Full docket coverage and private political reactions remain limited."
+      },
+      "IRN": {
+        "status": "reviewed",
+        "reason": "Compared Trump’s public position with the AP account of Netanyahu’s decision and Eisenkot’s party account of the call."
+      },
+      "VEN": {
+        "status": "reviewed",
+        "reason": "Verified what Southern Command reported through AP. Assembly repeal disposition remains open."
+      },
+      "RUS": {
+        "status": "reviewed",
+        "reason": "Reviewed Estonia’s official closure and press reports on renewed attacks. U.S. policy and full outage effects received limited coverage."
+      },
+      "SUC": {
+        "status": "reviewed",
+        "reason": "Reviewed the Vance meeting and field signals. Voter, donor and organizer reaction was not systematically measured."
+      },
+      "TAR": {
+        "status": "reviewed",
+        "reason": "Reviewed the China business advisory. No comprehensive schedule comparison was attempted."
+      },
+      "EPS": {
+        "status": "carried",
+        "reason": "The Massie vote and Lynch response remain open. Garcia’s deadline is December 2."
+      },
+      "FED": {
+        "status": "carried",
+        "reason": "The FinCEN relief order and prior GDP release record still apply. Restoration and a formal inquiry remain open."
+      },
+      "IMM": {
+        "status": "reviewed",
+        "reason": "Reviewed the voluntary departure contract award and one Salus protest. Individual court dockets and actual contractor performance remain open."
+      }
+    },
+    "summary_changed": true,
+    "summary_reason": "The Nvidia interview roster changes which lawmakers can question Huang. The company made measurable commitments, and the attributed Netanyahu account and Army request add distinct evidence about how outside actors constrain the administration.",
+    "dated_assumptions": [
+      {
+        "assumption": "Senate Democratic leadership result",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "AP and Axios confirmed the closed caucus vote was scheduled. Refreshed results remained previews. Check caucus statements and independent reporting after the meeting."
+      },
+      {
+        "assumption": "Nvidia House and Senate hearing outcomes",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "Official schedules confirm two House panels and the public Senate hearing. Check statements or transcripts after each session. The roster change is reflected separately."
+      },
+      {
+        "assumption": "House Intelligence Committee drops out of Huang interview",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The revised official advisory and AP reactions are reflected in the Nvidia assessment."
+      },
+      {
+        "assumption": "Nvidia announces new export compliance checks",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "Company announcement and independent AP coverage establish the announced plans. Implementation remains open."
+      },
+      {
+        "assumption": "House Republican rules vote",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "Axios reported Eli Crane’s warning and the December 2 meeting. Exact rules, application and the caucus response await a vote."
+      },
+      {
+        "assumption": "Noem firing cited in Axios retrospective",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The cited firing took place in March. The later contractor award is recorded separately and does not resolve earlier allegations."
+      },
+      {
+        "assumption": "Homeland Security awards voluntary departure contract to SOS International",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The SAM.gov page did not expose the notice. Govly reproduces the revised award and a GAO docket confirms a Salus protest dismissal. The operational handover remains open."
+      },
+      {
+        "assumption": "Ueland confirmation and Republican objections",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "Press coverage reports an effort to confirm Ueland before the Senate changes hands. Congress.gov was blocked. Check Senate actions and any named hold."
+      },
+      {
+        "assumption": "Netanyahu’s reported decision to defer an Iran strike",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "Trump’s public statement is followed by an attributed account that Netanyahu backed off. The assessment retains the distinction."
+      },
+      {
+        "assumption": "Trump speaks with Israeli coalition negotiator Gadi Eisenkot",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "His party described discussion of Iran, Hamas and normalization. It shows contact with Netanyahu’s rival while Israeli coalition formation remains open. The call alone establishes no new military commitment."
+      },
+      {
+        "assumption": "Gaza international force deployment",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "AP reports Israel’s permission and briefings to Trump and the United Nations. Check for actual first deployment and participating countries."
+      },
+      {
+        "assumption": "U.S. agencies warn firms doing business in China",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The warning describes conflicting legal obligations. The materials reviewed establish no new U.S. tariff or chip licensing rule."
+      },
+      {
+        "assumption": "Lawmakers ask Army for answers on Iowa blast",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The official Bell–Sorensen briefing request and AP reporting of Duckworth’s separate request to inspectors general are reflected. Advance warning and agency response remain open."
+      },
+      {
+        "assumption": "Federal judge stays planned military execution",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The district court order confirms the temporary stay and deadline for a federal petition."
+      },
+      {
+        "assumption": "Sweden’s parliament approves Ulf Kristersson",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The official vote resolves the carried outcome. The Center Party switch produced a route to a minority government, but no new U.S.-related policy was established."
+      },
+      {
+        "assumption": "Massie Epstein records floor vote and Drew Lynch response",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "The House calendar lists the measure and reporting gives a possible vote date. The reviewed records do not confirm a vote, public Lynch response or subpoena. Garcia separately asked Blanche to respond by December 2."
+      },
+      {
+        "assumption": "Southern Command says Caribbean strike killed six",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The episode records the military’s statement through AP and preserves uncertainty about the vessel. The official-site search did not retrieve the original statement directly."
+      },
+      {
+        "assumption": "Venezuela assembly repeal disposition",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "Announcement surfaced, but no final vote or enacted text was established. Check the assembly agenda, vote and publication."
+      },
+      {
+        "assumption": "New Russian attacks on Ukraine",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "Press reports describe another attack. The review did not verify new U.S. authority or a new agreement as a result."
+      },
+      {
+        "assumption": "Estonia closes road crossings with Russia",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "Estonian decision and on-site reporting establish closure. Estonia’s call for allies to follow remains a request."
+      },
+      {
+        "assumption": "Vance and El-Sayed meet after midterm clashes",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "Both offices confirmed the meeting. The assessment records the opening for cooperation and the lack of a disclosed joint proposal."
+      },
+      {
+        "assumption": "Rick Scott reportedly plans New Hampshire visit",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The report warrants a weekly field-risk question. A book and planned trip do not establish presidential entry."
+      },
+      {
+        "assumption": "Formal Commerce GDP inquiry",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "reason": "Commerce index did not yield confirmation and targeted searches surfaced prior evidence. Check Commerce and its inspector general for an investigator or terms."
+      },
+      {
+        "assumption": "Cloud One official scope and accountability",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "reason": "Targeted search and Defense releases did not establish a named disclosure or personnel action. Check Air Force and committee statements."
+      },
+      {
+        "assumption": "Full FinCEN service restoration",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "reason": "The agency order establishes temporary relief for eligible institutions. An updated agency service notice is needed for full restoration."
+      },
+      {
+        "assumption": "Ballroom donor records production",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "reason": "The letter asks donors to start production November 30. No public response was located in the targeted search. Check subcommittee communications and donor statements."
+      },
+      {
+        "assumption": "December 11 federal funding deadline",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "Guardian coverage relays negotiations. Check appropriations text and chamber votes for any extension."
+      },
+      {
+        "assumption": "Supreme Court assault-weapons case",
+        "date": "2026-12-01",
+        "status": "pending",
+        "reason": "The calendar and AP coverage describe the upcoming argument. Check the docket for argument and eventual disposition."
+      },
+      {
+        "assumption": "Kevin Hern sworn into Senate",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "AP reports that Vance administered the oath. This fills an outgoing Senate seat and does not alter the incoming majority."
+      },
+      {
+        "assumption": "Democrats discuss wider children’s health coverage",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "Axios reports public advocacy and a proposal. Committee agreement, funding and votes remain open."
+      },
+      {
+        "assumption": "Lakenheath and Kuwait drone attribution",
+        "date": "2026-12-01",
+        "status": "unreviewed",
+        "reason": "Air Force confirmed a response at Lakenheath but did not identify operators. Kuwait attribution was not verified. Check named military statements and oversight records."
+      },
+      {
+        "assumption": "Spain’s right wins a parliamentary majority",
+        "date": "2026-12-01",
+        "status": "verified",
+        "reason": "The November 30 review covered the election and coalition leverage. Trump’s congratulations do not alone change a U.S. policy decision."
+      }
+    ],
+    "challenges": [
+      {
+        "alternative": "The change ends congressional scrutiny of Nvidia.",
+        "finding": "Two House panels remain on the schedule and Senate Banking still lists Huang.",
+        "consequence": "Hold the conclusion that Congress can question Nvidia while recording the narrower House interview."
+      }
+    ]
+  },
+  "nominee_review": {
+    "snapshot_id": "2026-12-01-daily",
+    "wargame_ref": "2026-11-30-weekly",
+    "roster_changed": false,
+    "odds_changed": false,
+    "reason": "The November 30 weekly estimates carry forward. No terminal prediction is due December 1.",
+    "summary": "The November 30 estimates carry forward. JD Vance met Michigan Senator-elect Abdul El-Sayed after their campaign attacks. The House changed who will question Nvidia chief Jensen Huang, and Thomas Massie’s possible floor vote on Epstein records remains open."
+  },
+  "research_review": {
+    "standard": "question_review_v1",
+    "priorities": [
+      {
+        "id": "nvidia-hearing-control",
+        "question": "Who can question Huang, and can congressional scrutiny still affect Nvidia’s decisions?",
+        "importance": "Lawmakers’ access to testimony determines what they can establish about chip exports.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/AI"
+        ],
+        "current_answer": "The published roster narrows the House interview. Two House committees and Senate Banking retain a way to question Huang. Nvidia’s compliance announcement gives them a specific commitment to test.",
+        "explanations": [
+          {
+            "explanation": "A narrower roster changes who can question Huang in the first interview.",
+            "weight": "dominant",
+            "reason": "The revised advisory omits a panel that signed the earlier announcement.",
+            "discriminating_observation": "Read the interview transcript or public statement identifying participants."
+          },
+          {
+            "explanation": "Crawford is moving sensitive issues to a separate classified setting.",
+            "weight": "credible",
+            "reason": "His staff gave that explanation to AP. A specific session has yet to be established.",
+            "discriminating_observation": "Find a confirmed classified session or named participation."
+          },
+          {
+            "explanation": "The roster change ends congressional scrutiny.",
+            "weight": "contradicted",
+            "reason": "Two House panels remain listed and Senate Banking has posted a public hearing.",
+            "discriminating_observation": "Check whether the remaining sessions occur."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "A classified session is confirmed",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "Committee staff described the rationale without a verified date.",
+            "assessment_effect": "Reassess access to sensitive testimony."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The published roster narrows the House interview. Two House committees and Senate Banking retain a way to question Huang. Nvidia’s compliance announcement gives them a specific commitment to test.",
+        "next_action": "Check interview and hearing dispositions.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "c97983e87b6a7f1510dfdf3d",
+          "e39188535e67f38783783ee0",
+          "4907051a3e11abf50299bb50",
+          "8e3f67a80e9cd33073a94499",
+          "3da539a1c086af2c57f0e3fa",
+          "55aefb075eee39788e1da9ba"
+        ]
+      },
+      {
+        "id": "iowa-disposal",
+        "question": "Who got a warning before the Iowa blast, and what did EPA measure?",
+        "importance": "The Army’s conduct and the public health result may have different explanations.",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "current_answer": "EPA’s monitor readings support limited reassurance at sampled sites. A new bipartisan letter presses the Army for its decision and warning timeline.",
+        "explanations": [
+          {
+            "explanation": "The monitored air results narrow immediate exposure concerns.",
+            "weight": "dominant",
+            "reason": "EPA reported no detectable airborne lead during the monitored period.",
+            "discriminating_observation": "Compare lab results by location and material."
+          },
+          {
+            "explanation": "Notice to government offices may have preceded direct warning to communities.",
+            "weight": "credible",
+            "reason": "Members from affected states asked for a detailed timeline, and prior accounts distinguished notice types.",
+            "discriminating_observation": "Obtain dated dispatch and receipt records."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Army briefs lawmakers with dated warning records",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "The group requested a briefing this week.",
+            "assessment_effect": "Determine which officials and communities received direct warning and when."
+          }
+        ],
+        "status": "partial",
+        "outcome": "EPA’s monitor readings support limited reassurance at sampled sites. A new bipartisan letter presses the Army for its decision and warning timeline.",
+        "next_action": "Check for the Army briefing, the separate investigation request and new lab results.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "72a439faec574a771d7dc0f4",
+          "218f0a837e127150fb5f108f",
+          "70f6dfa909aa441e5d40bff3",
+          "87a616cea259a60bfd3908a7"
+        ]
+      },
+      {
+        "id": "epstein-records-catchup",
+        "question": "Has Massie secured a floor vote or has Drew Lynch produced records?",
+        "importance": "Either outcome could change who can enforce disclosure.",
+        "affected_assessments": [
+          "assessments/issues/EPS"
+        ],
+        "current_answer": "The petition and request remain the verified milestones. The House vote is possible and production remains unresolved.",
+        "explanations": [
+          {
+            "explanation": "The petition creates a route to a vote while the request can still be answered privately.",
+            "weight": "dominant",
+            "reason": "The House calendar and original request establish the procedures. The public committee material did not confirm completion.",
+            "discriminating_observation": "Find a roll call, production acknowledgment or subpoena."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "A recorded floor vote occurs",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "Massie indicated that a vote could occur soon. The floor sequence remains open.",
+            "assessment_effect": "Reassess which members support a new remedy for withheld records."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The petition and request remain the verified milestones. The House vote is possible and production remains unresolved.",
+        "next_action": "Check House roll calls and Oversight releases, including the December 2 Blanche deadline.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "724c6ce8cf804d694b3be475",
+          "03b2801adf4f28ebd9cef3d7",
+          "ef38a81a98d3b9fd16ac5068",
+          "fe71541f243f2e85674d0064",
+          "baf6b0f2b6b626ca2a6a0519",
+          "28d75f859f5d28c90dc53177",
+          "3d8dcf33989027e311aa48df"
+        ]
+      },
+      {
+        "id": "gop-discipline-discovery",
+        "question": "Can House leaders deter procedural defections after the Republican election losses?",
+        "importance": "The rules would determine which tools leaders have to discipline members when in the majority.",
+        "affected_assessments": [
+          "assessments/issues/MID",
+          "assessments/current"
+        ],
+        "current_answer": "Axios reported an active rules fight and a warning from Representative Eli Crane. The announced penalties would apply when Republicans are in the majority.",
+        "explanations": [
+          {
+            "explanation": "The dispute is bargaining over future control of House floor votes.",
+            "weight": "dominant",
+            "reason": "The proposal targets procedural votes and reserves penalties for a Republican majority.",
+            "discriminating_observation": "Read the adopted conference rules and how committee positions are protected."
+          },
+          {
+            "explanation": "Dissidents could create a separate conference.",
+            "weight": "limited",
+            "reason": "Crane described a possibility and no members were shown to have joined one.",
+            "discriminating_observation": "Check for named commitments or formal organization."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Conference adopts a penalty rule",
+            "likelihood": "moderate",
+            "impact": "moderate",
+            "reason": "The vote is contested, and the proposed rule would take effect in a future majority.",
+            "assessment_effect": "Reassess future negotiating leverage for rank-and-file Republicans."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Axios reported an active rules fight and a warning from Representative Eli Crane. The announced penalties would apply when Republicans are in the majority.",
+        "next_action": "Check the December 2 meeting and follow-up statements.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "98d63f8c2a8f7a35a2f2be47",
+          "7e06d1b721e2dce089ef8677"
+        ]
+      },
+      {
+        "id": "iran-restraint",
+        "question": "Did Trump’s public request affect Israel’s immediate choice on Iran?",
+        "importance": "The answer clarifies U.S. leverage over an ally’s use of force.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/IRN"
+        ],
+        "current_answer": "Officials told AP Netanyahu backed off after failing to secure U.S. support. Details of other Israeli considerations and later plans remain open.",
+        "explanations": [
+          {
+            "explanation": "Lack of U.S. support constrained Netanyahu’s immediate choice.",
+            "weight": "dominant",
+            "reason": "Attributed officials’ account aligns with Trump’s explicit request for a delay.",
+            "discriminating_observation": "Check direct accounts of the decision from the Israeli government or named officials."
+          },
+          {
+            "explanation": "Israeli leadership and coalition incentives helped shape the timing.",
+            "weight": "credible",
+            "reason": "The decision came as Eisenkot worked to form a government, but no direct causal account established the relative weight.",
+            "discriminating_observation": "Check accounts from Israeli decision-makers and the new cabinet’s policy."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Israel resumes strikes after a new government forms",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "Trump’s statement was about timing and the incoming government’s position remains open.",
+            "assessment_effect": "Reassess military escalation and scope of U.S. support."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Officials told AP Netanyahu backed off after failing to secure U.S. support. Details of other Israeli considerations and later plans remain open.",
+        "next_action": "Check coalition appointment and official military or diplomatic statements.",
+        "next_check": "2026-12-02",
+        "source_receipt_ids": [
+          "fedcad7827e82e7ca6f5f4ad",
+          "57749bf4c5e6c7d17c665d52",
+          "af44a1d29daa2a6c547ae466"
+        ]
+      }
+    ],
+    "source_receipts": [
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/5d49d292fa11694f31e006229b9d51c9",
+        "status": "read",
+        "purpose": "US news scan",
+        "result": "China advisory, Gaza briefing, Hern swearing-in, Iran warning and Supreme Court arguments.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "4ded6725c23df48d75464e89"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/newsletters/axios-am-236c5b59-dd1f-4f2b-bd6c-febead1ec2b3",
+        "status": "read",
+        "purpose": "US news scan",
+        "result": "Senate leader vote, Rick Scott travel, retrospective Noem item and proposed children's health coverage.",
+        "reporting_origin": "Axios",
+        "window": "2026-11-30/2026-12-01",
+        "id": "f6e0c6228e78d4264b7bd394"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates?page=with%3Ablock-6b0df6c68f084848ddf2832c",
+        "status": "read",
+        "purpose": "Congress and reactions",
+        "result": "Panel withdrawal, Himes and Jeffries reactions, spending deadline.",
+        "reporting_origin": "The Guardian",
+        "window": "2026-11-30/2026-12-01",
+        "id": "55aefb075eee39788e1da9ba"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/cd7901af20eab71fd9a282c3a7d665c4",
+        "status": "read",
+        "purpose": "Senate leadership vote",
+        "result": "Pre-result coverage of Schumer and Van Hollen secret-ballot contest.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "269208a819586dac36bc6139"
+      },
+      {
+        "kind": "source",
+        "value": "https://time.com/article/2026/12/01/democrats-senate-filibuster-reform/",
+        "status": "read",
+        "purpose": "Closing general-news scan",
+        "result": "Van Hollen backs reform and Schumer emphasizes affordability. No new Senate rule.",
+        "reporting_origin": "Time",
+        "window": "2026-11-30/2026-12-01",
+        "id": "6960fabef3ac5a8009f3c4ad"
+      },
+      {
+        "kind": "source",
+        "value": "https://news.sky.com/story/ukraine-war-latest-uk-to-develop-nightfall-missiles-for-kyiv-as-russias-war-reaches-grim-new-milestone-12541713?postid=10846099",
+        "status": "read",
+        "purpose": "Closing international scan",
+        "result": "Estonian border closure is in effect. Prime minister seeks similar steps from allies.",
+        "reporting_origin": "Sky News",
+        "window": "2026-11-30/2026-12-01",
+        "id": "5f360f3d84ee994bcb656435"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/Votes",
+        "status": "headline_only",
+        "purpose": "House dispositions",
+        "result": "Vote index shell did not show a readable current roll-call list.",
+        "reporting_origin": "House Clerk",
+        "window": "2026-11-30/2026-12-01",
+        "id": "724c6ce8cf804d694b3be475"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/Votes/2026317?Page=1",
+        "status": "read",
+        "purpose": "Impeachment procedure",
+        "result": "November 10 roll call records referral of the Hegseth resolution.",
+        "reporting_origin": "House Clerk",
+        "window": "2026-11-30/2026-12-01",
+        "id": "7facf8583e1da9d62a7664cb"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.democrats.senate.gov/floor/senate-schedule",
+        "status": "read",
+        "purpose": "Official Senate calendar",
+        "result": "Floor schedule checked. Caucus result requires separate confirmation.",
+        "reporting_origin": "Senate Democrats",
+        "window": "2026-11-30/2026-12-01",
+        "id": "7aba9097cd240e9a211c2a40"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.supremecourt.gov/orders/ordersofthecourt/26",
+        "status": "read",
+        "purpose": "Court orders",
+        "result": "Official orders index checked separately from argument calendar.",
+        "reporting_origin": "Supreme Court",
+        "window": "2026-11-30/2026-12-01",
+        "id": "8a7154eada2384f967b26537"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.supremecourt.gov/oral_arguments/argument_calendars/monthlyargumentcaldecember2026.pdf",
+        "status": "read",
+        "purpose": "Court calendar",
+        "result": "December session lists arguments. Argument does not resolve the cases.",
+        "reporting_origin": "Supreme Court",
+        "window": "2026-11-30/2026-12-01",
+        "id": "978166c1c82dc19a96c0981b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/presidential-actions/?stream=top",
+        "status": "read",
+        "purpose": "Executive announcements",
+        "result": "November 30 nominations appear on actions index.",
+        "reporting_origin": "White House",
+        "window": "2026-11-30/2026-12-01",
+        "id": "cb18e2ff82f7fa20808fc85b"
+      },
+      {
+        "kind": "source",
+        "value": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+        "status": "read",
+        "purpose": "Who can question Huang",
+        "result": "November 30 advisory lists two committees for December 1 interview.",
+        "reporting_origin": "House Foreign Affairs Committee",
+        "window": "2026-11-30/2026-12-01",
+        "id": "e39188535e67f38783783ee0"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/2bce623a6511e031b82aa4da7e511f7e",
+        "status": "read",
+        "purpose": "Huang interview and reactions",
+        "result": "Staff cited classified issues. Himes warned of delay and Jeffries accused Republicans of burying the scandal.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "4907051a3e11abf50299bb50"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "status": "read",
+        "purpose": "Huang Senate schedule",
+        "result": "Public December 3 hearing lists Huang.",
+        "reporting_origin": "Senate Banking Committee",
+        "window": "2026-11-30/2026-12-01",
+        "id": "8e3f67a80e9cd33073a94499"
+      },
+      {
+        "kind": "source",
+        "value": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-moolenaar-and-crawford-release-statement-on-jensen-huangs-reinstatement",
+        "status": "read",
+        "purpose": "Prior committee commitment",
+        "result": "November 23 joint statement included Crawford.",
+        "reporting_origin": "House Foreign Affairs Committee",
+        "window": "2026-11-30/2026-12-01",
+        "id": "c97983e87b6a7f1510dfdf3d"
+      },
+      {
+        "kind": "source",
+        "value": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
+        "status": "read",
+        "purpose": "Company compliance response",
+        "result": "Nvidia announced location verification for certain overseas customers and new leadership roles.",
+        "reporting_origin": "Nvidia",
+        "window": "2026-11-30/2026-12-01",
+        "id": "3da539a1c086af2c57f0e3fa"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/c4e33f1998a29b8f1497c6d8fe6aa5f5",
+        "status": "read",
+        "purpose": "Closing chip coverage",
+        "result": "Nvidia compliance announcement and existing U.S. export rules.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "1d2376fb753220ba6f37ed79"
+      },
+      {
+        "kind": "source",
+        "value": "https://bell.house.gov/media/press-releases/representatives-bell-sorensen-lead-bipartisan-letter-demanding-army-briefing",
+        "status": "read",
+        "purpose": "Iowa warning and Army oversight",
+        "result": "Bipartisan letter requests timeline, community impacts and prevention briefing.",
+        "reporting_origin": "Rep. Wesley Bell",
+        "window": "2026-11-30/2026-12-01",
+        "id": "72a439faec574a771d7dc0f4"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/d103028597ae6f0c92597bb997da99f0",
+        "status": "read",
+        "purpose": "Iowa independent follow-up",
+        "result": "Separate lawmakers seek an investigation; EPA results and earlier criticism are reported.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "218f0a837e127150fb5f108f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.epa.gov/newsreleases/new-lab-results-epa-provides-update-latest-sample-results-received-regarding-armys",
+        "status": "read",
+        "purpose": "Iowa exposure evidence",
+        "result": "No lead detected during 30 hours at the monitored air sites. Does not establish notice timing.",
+        "reporting_origin": "EPA",
+        "window": "2026-11-30/2026-12-01",
+        "id": "70f6dfa909aa441e5d40bff3"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.commerce.gov/news",
+        "status": "blocked",
+        "purpose": "Commerce inquiry check",
+        "result": "No usable public release index returned for confirmation.",
+        "reporting_origin": "Commerce Department",
+        "window": "2026-11-30/2026-12-01",
+        "id": "996d48cf2c1319fed69557a6"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.war.gov/News/Releases/",
+        "status": "headline_only",
+        "purpose": "Defense oversight and service incidents",
+        "result": "Index route did not establish a named Cloud One disclosure or relevant personnel action.",
+        "reporting_origin": "Defense Department",
+        "window": "2026-11-30/2026-12-01",
+        "id": "480abaf4aac9aef0cfa1994b"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/imo/media/doc/2026-10-30garciatodrewlynchreguilfoyleclean.pdf#page=2",
+        "status": "read",
+        "purpose": "Original Drew Lynch request",
+        "result": "November 13 request deadline, without evidence of production.",
+        "reporting_origin": "House Oversight Democrats",
+        "window": "2026-11-30/2026-12-01",
+        "id": "fe71541f243f2e85674d0064"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/news/press-releases",
+        "status": "read",
+        "purpose": "Refresh committee releases",
+        "result": "No public production or subpoena identified in reviewed material.",
+        "reporting_origin": "House Oversight Democrats",
+        "window": "2026-11-30/2026-12-01",
+        "id": "baf6b0f2b6b626ca2a6a0519"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/imo/media/doc/2026-11-18garciatoblanchedojre120thcongressefta.pdf",
+        "status": "read",
+        "purpose": "Epstein disclosure deadline",
+        "result": "Garcia asks Blanche for responses by December 2.",
+        "reporting_origin": "House Oversight Democrats",
+        "window": "2026-11-30/2026-12-01",
+        "id": "28d75f859f5d28c90dc53177"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.thedailybeast.com/gavin-newsom-roasts-melania-trumps-hologram-xmas-tree-with-epstein-reminder",
+        "status": "read",
+        "purpose": "Massie vote timing",
+        "result": "Reports Massie identified December 1 as a possible vote date.",
+        "reporting_origin": "Daily Beast",
+        "window": "2026-11-30/2026-12-01",
+        "id": "ef38a81a98d3b9fd16ac5068"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-11-30/html/CCAL-119hcal-2026-11-30-pt22.htm",
+        "status": "read",
+        "purpose": "House calendar",
+        "result": "November 30 index lists the measure and discharge process.",
+        "reporting_origin": "GovInfo",
+        "window": "2026-11-30/2026-12-01",
+        "id": "03b2801adf4f28ebd9cef3d7"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+        "status": "read",
+        "purpose": "Verify scheduled election outcome",
+        "result": "Riksdag approved Kristersson and distinguished vote from government taking office.",
+        "reporting_origin": "Swedish Parliament",
+        "window": "2026-11-30/2026-12-01",
+        "id": "2289a88a523827b5e3719f13"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/4f34d81527cdd5419b84eca32bc09f17",
+        "status": "read",
+        "purpose": "Sweden reactions",
+        "result": "Center Party switch and opposition criticism; minority government may rely on Sweden Democrats.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "1100d989bc7498a4c5f8de2a"
+      },
+      {
+        "kind": "source",
+        "value": "https://ecf.ksd.uscourts.gov/cgi-bin/show_public_doc?2026cv3460-23=",
+        "status": "read",
+        "purpose": "Verify military execution order",
+        "result": "Court stayed Hasan’s December 3 execution to allow his first federal habeas petition.",
+        "reporting_origin": "U.S. District Court for Kansas",
+        "window": "2026-11-30/2026-12-01",
+        "id": "3ee4028fca7c1897beb0346e"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.cbsnews.com/news/nidal-hasan-fort-hood-firing-squad-execution-halted/",
+        "status": "read",
+        "purpose": "Closing court check",
+        "result": "Reports stay of December 3 execution.",
+        "reporting_origin": "CBS News and AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "cb1e85bbb046992174466c37"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/1360fa25538b670257c39475448133a6",
+        "status": "read",
+        "purpose": "Post-election countermove",
+        "result": "Both offices confirmed Vance and El-Sayed met. Accounts disagreed over whose side initiated contact.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "9737630bc637dae21bced3db"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/12/01/rick-scott-book-2028-president",
+        "status": "headline_only",
+        "purpose": "Field discovery",
+        "result": "Book and reported planned New Hampshire trip. No entry established.",
+        "reporting_origin": "Axios",
+        "window": "2026-11-30/2026-12-01",
+        "id": "88764f5dec043dc4b86285f1"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote",
+        "status": "read",
+        "purpose": "House Republican post-loss reaction",
+        "result": "Eli Crane floated possible separate conference. December 2 rules meeting pending. Proposed penalties apply in majority.",
+        "reporting_origin": "Axios",
+        "window": "2026-11-30/2026-12-01",
+        "id": "98d63f8c2a8f7a35a2f2be47"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7",
+        "status": "read",
+        "purpose": "Follow Trump restraint statement",
+        "result": "Officials told AP Netanyahu backed off after failing to obtain U.S. support. Attributed report.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "fedcad7827e82e7ca6f5f4ad"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/cc674d27b102be4d9707105a774afc06",
+        "status": "read",
+        "purpose": "Israel talks and implementation",
+        "result": "Eisenkot’s party described discussion of Iran, Hamas and regional normalization with Trump.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "57749bf4c5e6c7d17c665d52"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/ad677780bf755628174b988c788afc92",
+        "status": "read",
+        "purpose": "Gaza implementation",
+        "result": "Officials briefed Trump and UN after Israel agreed to permit an initial international deployment.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "54dc547c38416755bfb1ade6"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1",
+        "status": "read",
+        "purpose": "Caribbean military decision",
+        "result": "AP relayed Southern Command’s report of six deaths. Public evidence of drug cargo was not provided.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "df938cb599e5f26085dc1264"
+      },
+      {
+        "kind": "source",
+        "value": "https://situation.mto.sh/read/63534532",
+        "status": "headline_only",
+        "purpose": "Venezuela repeal disposition",
+        "result": "December 1 action was announced. No final enactment confirmed.",
+        "reporting_origin": "La Nación via Situation Monitor",
+        "window": "2026-11-30/2026-12-01",
+        "id": "8a8a26360b50ed7774d7ac29"
+      },
+      {
+        "kind": "source",
+        "value": "https://vm.ee/en/news/foreign-minister-tsahkna-border-closure-russias-hostile-activities-against-estonia-and-europe",
+        "status": "read",
+        "purpose": "Verify Russia border action",
+        "result": "November 20 decree set December 1 road crossing closure.",
+        "reporting_origin": "Estonia Foreign Ministry",
+        "window": "2026-11-30/2026-12-01",
+        "id": "2bf0fbd5fab5f2bdb3d81c0c"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/d5fbe5175ca3b5deb4baa7a6e61319d5",
+        "status": "headline_only",
+        "purpose": "Ukraine military and utility coverage",
+        "result": "Fresh reported attacks. Local death and infrastructure details not independently checked.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "6f0e4626ff1ec22977755c6c"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/15c8a251dd64e1de31eb6e3f72e9b8a0",
+        "status": "read",
+        "purpose": "Trade and business policy",
+        "result": "Departments warn of legal conflicts from six Chinese decrees. AP source denied timing was tied to Nvidia.",
+        "reporting_origin": "AP",
+        "window": "2026-11-30/2026-12-01",
+        "id": "14e02e73e80c3fc05e5d3552"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.pubt.io/view/095C7C8641E73C39BA46DA7471FB17EA16DDB944",
+        "status": "headline_only",
+        "purpose": "Trade advisory text",
+        "result": "Syndicated agency text describes legal risks for businesses.",
+        "reporting_origin": "State Department via Public Technologies",
+        "window": "2026-11-30/2026-12-01",
+        "id": "ed4394dc812d2dcba85c7a93"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf#page=1",
+        "status": "read",
+        "purpose": "Service outage status",
+        "result": "Limited filing relief through December 30 for eligible users. No full restoration established.",
+        "reporting_origin": "FinCEN",
+        "window": "2026-11-30/2026-12-01",
+        "id": "57b8a84ab6694138e920f81d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.blumenthal.senate.gov/imo/media/doc/2026-11-05_letters_from_sen_blumenthal_to_wh_ballroom_donors.pdf#page=99",
+        "status": "read",
+        "purpose": "Ballroom records deadline",
+        "result": "Rolling production requested starting November 30. Compliance remains open.",
+        "reporting_origin": "Sen. Richard Blumenthal",
+        "window": "2026-11-30/2026-12-01",
+        "id": "fba920b0809e6be69675c73f"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.thedailybeast.com/trumps-last-minute-eric-ueland-scramble-sparks-gop-fury",
+        "status": "headline_only",
+        "purpose": "GAO confirmation and reaction",
+        "result": "Reports push for vote before Senate handover and criticism of nominee's dual roles.",
+        "reporting_origin": "The Daily Beast",
+        "window": "2026-11-30/2026-12-01",
+        "id": "7345eb357552726b52b24baf"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.congress.gov/",
+        "status": "blocked",
+        "purpose": "GAO nomination and legislative records",
+        "result": "Search access blocked by robots.",
+        "reporting_origin": "Congress.gov",
+        "window": "2026-11-30/2026-12-01",
+        "id": "c4ca2870ff1bc39a6216c68b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/?intcid=CNR-02-0623",
+        "status": "headline_only",
+        "purpose": "Compare private claims to public statements",
+        "result": "Earlier attributed private reservations by Rubio and Bessent. No public break established.",
+        "reporting_origin": "CBS News",
+        "window": "2026-11-30/2026-12-01",
+        "id": "c1486605831cba4c9e5810e3"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Politics/top-democrats-refer-noem-doj-perjury/story?id=131126051",
+        "status": "headline_only",
+        "purpose": "Date check for quoted Noem story",
+        "result": "March firing and perjury referral, rather than a new departure.",
+        "reporting_origin": "ABC News",
+        "window": "2026-11-30/2026-12-01",
+        "id": "84b144fad5a4811f06dfe76e"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.thedailybeast.com/markwayne-mullin-dumps-kristi-noems-scandal-hit-firm-for-good",
+        "status": "read",
+        "purpose": "DHS contractor follow-up",
+        "result": "Reports contractor transition and prior spending. Underlying procurement details need verification.",
+        "reporting_origin": "The Daily Beast",
+        "window": "2026-11-30/2026-12-01",
+        "id": "ea8c5bf27b4f757d951d5c43"
+      },
+      {
+        "kind": "source",
+        "value": "https://sam.gov/opp/657ccd8c131f4cac812f45f3a95358de/view",
+        "status": "headline_only",
+        "purpose": "Find original DHS award notice linked in article",
+        "result": "The direct page returned a one-line shell without the operative notice.",
+        "reporting_origin": "SAM.gov",
+        "window": "2026-11-30/2026-12-01",
+        "id": "b4c1e4f57d891d84d842d73d"
+      },
+      {
+        "kind": "source",
+        "value": "https://app.govly.com/public/opportunities/16701796",
+        "status": "read",
+        "purpose": "Verify published DHS award text via accessible procurement index",
+        "result": "Revised notice names SOS International and gives November 23 as effective date.",
+        "reporting_origin": "DHS notice reproduced by Govly",
+        "window": "2026-11-30/2026-12-01",
+        "id": "15146ec5147084f12ec470bb"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.gao.gov/docket/b-424929.2",
+        "status": "read",
+        "purpose": "Verify Salus bid protest disposition",
+        "result": "Docket records dismissal on October 20 of the October 9 protest.",
+        "reporting_origin": "Government Accountability Office",
+        "window": "2026-11-30/2026-12-01",
+        "id": "69d51ae57b15ea9ee8fe9e32"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.twz.com/air/suspected-drones-over-raf-lakenheath-just-triggered-security-response-u-s-air-force",
+        "status": "read",
+        "purpose": "Check Lakenheath attribution",
+        "result": "Air Force confirmed response to suspected activity and declined to identify operators.",
+        "reporting_origin": "The War Zone",
+        "window": "2026-11-30/2026-12-01",
+        "id": "c33ea61ddce83f8fa42237ca"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates?page=with%3Ablock-6b0db0e68f084848ddf28110",
+        "status": "read",
+        "purpose": "Review reaction to Spain’s election",
+        "result": "Trump publicly congratulated Feijóo and criticized the outgoing leader. No U.S. policy action announced in the item.",
+        "reporting_origin": "The Guardian",
+        "window": "2026-11-30/2026-12-01",
+        "id": "8335d00d5460087e04b0ad05"
+      },
+      {
+        "kind": "query",
+        "value": "Reuters AP latest US politics November 30 December 1 2026 Congress Trump major news",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "AP Senate leadership and Israel stories surfaced.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "7e06d1b721e2dce089ef8677"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 latest Schumer won Senate Democratic leaders Massie Epstein floor Huang interviews results December 1",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "Search returned previews and a possible floor vote, without verified outcomes.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "44e5f14e690058028a4e7ad7"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 December 1 EPA Iowa disposal blast results Cloud One Pentagon GDP Commerce inquiry Drew Lynch Massie Blumenthal ballroom",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "EPA data and Army records surfaced. Cloud One, inquiry and production remain open.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "87a616cea259a60bfd3908a7"
+      },
+      {
+        "kind": "query",
+        "value": "Hegseth Blanche Carr Patel Kennedy Lutnick impeachment November 30 December 1 2026 filing subpoena",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "No new case disposition isolated in sampled results.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "f55755c054470e5c61acdfab"
+      },
+      {
+        "kind": "query",
+        "value": "Garcia Drew Lynch November 30 December 1 subpoena Commerce GDP investigation November 30 EPA Iowa December 1 new lab results",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "Earlier sources and Iowa follow-up surfaced. No identified production or inquiry.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "3d8dcf33989027e311aa48df"
+      },
+      {
+        "kind": "query",
+        "value": "Venezuela assembly repeal December 1 November 30 2026 law AP Reuters Machado",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "Announcement surfaced, final enactment unverified.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "5aa46987e4be9442903d20ce"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 2026 federal outage FinCEN service restored Blumenthal ballroom donors response Hegseth Cloud One",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "Deadline relief and original donor request surfaced without confirming restoration or production.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "99386b9f82235aa3d8a3a49f"
+      },
+      {
+        "kind": "query",
+        "value": "SOUTHCOM November 30 2026 Caribbean six site:southcom.mil OR site:x.com/SOUTHCOM",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "No independently retrieved original statement in results; AP quoted Southern Command.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "59dec47d642fc5ffa330abb1"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 December 1 2026 Eric Ueland nomination Eric Ueland Tillis hold site:congress.gov OR site:tillis.senate.gov",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "Congress.gov inaccessible; continued to attributed press account.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "dc0c7f48d952a0684076c3c1"
+      },
+      {
+        "kind": "query",
+        "value": "November 30 December 1 2026 Israel judicial overhaul repeal Eisenkot vote president Knesset Gaza UN Board of Peace December 1",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "First-reading vote and Gaza briefing surfaced.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "af44a1d29daa2a6c547ae466"
+      },
+      {
+        "kind": "query",
+        "value": "Thomas Massie Ted Cruz Rand Paul JD Vance Marco Rubio Ron DeSantis Brian Kemp John McEntee December 1 2026 November 30 Republican nominee",
+        "status": "headline_only",
+        "purpose": "Shared daily discovery and adjudication",
+        "result": "Vance meeting and attributed reporting surfaced; no terminal forecast test resolved.",
+        "reporting_origin": "Web search",
+        "window": "2026-11-30/2026-12-01",
+        "id": "e87275f4166e7084037540a9"
+      }
+    ],
+    "prior_dispositions": {
+      "cloud-accountability": "Attempted Defense and press checks. Named disclosure remains unverified and is carried in outcome watch.",
+      "gdp-revision": "Attempted Commerce and alternate search. The existing schedule remains the best evidence for timing. A formal inquiry remains unverified."
+    },
+    "coverage_debt": {
+      "EPS": {
+        "last_verified": "2026-11-19",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "The Massie vote and Lynch response remain open. Garcia’s deadline is December 2.",
+        "attempt_receipt_ids": [
+          "3d8dcf33989027e311aa48df",
+          "baf6b0f2b6b626ca2a6a0519"
+        ],
+        "escalation": "The carried verification date is more than seven days old. Use the Clerk’s floor records and Oversight releases at the next possible vote or production deadline."
+      },
+      "FED": {
+        "last_verified": "2026-11-29",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "The FinCEN relief order and prior GDP release record still apply. Restoration and a formal inquiry remain open.",
+        "attempt_receipt_ids": [
+          "99386b9f82235aa3d8a3a49f",
+          "996d48cf2c1319fed69557a6"
+        ]
+      },
+      "IMM": {
+        "last_verified": "2026-12-01",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "Reviewed the voluntary departure contract award and one Salus protest. Individual court dockets and actual contractor performance remain open.",
+        "attempt_receipt_ids": [
+          "ea8c5bf27b4f757d951d5c43",
+          "b4c1e4f57d891d84d842d73d",
+          "15146ec5147084f12ec470bb",
+          "69d51ae57b15ea9ee8fe9e32"
+        ]
+      },
+      "MID": {
+        "last_verified": "2026-12-01",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "Checked Senate and House calendars, Swedish vote, Army letter and Kansas court order. Full docket coverage and private political reactions remain limited.",
+        "attempt_receipt_ids": [
+          "87a616cea259a60bfd3908a7",
+          "480abaf4aac9aef0cfa1994b"
+        ]
+      },
+      "RUS": {
+        "last_verified": "2026-12-01",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "Reviewed Estonia’s official closure and press reports on renewed attacks. U.S. policy and full outage effects received limited coverage.",
+        "attempt_receipt_ids": [
+          "5f360f3d84ee994bcb656435"
+        ]
+      },
+      "TAR": {
+        "last_verified": "2026-12-01",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "Reviewed the China business advisory. No comprehensive schedule comparison was attempted.",
+        "attempt_receipt_ids": [
+          "14e02e73e80c3fc05e5d3552"
+        ]
+      },
+      "VEN": {
+        "last_verified": "2026-12-01",
+        "next_action": "Check official dispositions and the remaining issue-specific gaps in the outcome watch.",
+        "next_check": "2026-12-02",
+        "reason": "Verified what Southern Command reported through AP. Assembly repeal disposition remains open.",
+        "attempt_receipt_ids": [
+          "5aa46987e4be9442903d20ce"
+        ]
+      },
+      "AI": {
+        "last_verified": "2026-12-01",
+        "next_check": "2026-12-02",
+        "next_action": "Follow up on the scheduled decisions and unanswered questions in the outcome watch.",
+        "reason": "Read updated House advisory and Nvidia announcement. Hearing results pending.",
+        "attempt_receipt_ids": [
+          "e39188535e67f38783783ee0"
+        ]
+      },
+      "IRN": {
+        "last_verified": "2026-12-01",
+        "next_check": "2026-12-02",
+        "next_action": "Follow up on the scheduled decisions and unanswered questions in the outcome watch.",
+        "reason": "Compared Trump’s public position with the AP account of Netanyahu’s decision and Eisenkot’s party account of the call.",
+        "attempt_receipt_ids": [
+          "fedcad7827e82e7ca6f5f4ad"
+        ]
+      },
+      "SUC": {
+        "last_verified": "2026-12-01",
+        "next_check": "2026-12-02",
+        "next_action": "Follow up on the scheduled decisions and unanswered questions in the outcome watch.",
+        "reason": "Reviewed the Vance meeting and field signals. Voter, donor and organizer reaction was not systematically measured.",
+        "attempt_receipt_ids": [
+          "9737630bc637dae21bced3db"
+        ]
+      }
+    },
+    "discovery_question": "Can House leaders deter procedural defections after the Republican election losses?",
+    "discovery_disposition": "Record the reported dispute and keep the rules vote pending. No application to current House votes was established.",
+    "premise_reconciliation": "Used maintained authority and event references for the executive and congressional decisions. The latest weekly candidate estimates carry forward. No adopted article or Senate conviction was verified."
+  },
+  "editorial_notes": [
+    "Checked each new title for a distinct named actor and action and qualified the reported cases.",
+    "Expanded the Army and court context, explained which chips Nvidia plans to track, removed repeated personnel reasoning and grouped pending decisions in the run summary.",
+    "Distinguished the bipartisan request for an Army briefing from the Democrats’ investigation request. Described the Homeland Security award separately from the contractor handover and actual departures.",
+    "Explained what the voluntary departure contractor supports and identified the stored material in Duckworth’s request."
+  ],
+  "validation_results": [
+    "The slicer found no duplicates for the nine candidate episodes. Checked dates, attribution, evidence tiers and links.",
+    "Completed the reader-copy review and ran the scheduled read-only preflight."
+  ],
+  "reader_copy_review": {
+    "standard": "reader_copy_v1",
+    "mode": "single_analyst_second_pass",
+    "documents": {
+      "assessments/current": {
+        "fingerprint": "2b42983ab59d59381facbb052976d206ff7ae0fc5aff8536d953f010cc12bb83",
+        "reader_takeaway": "Congress retains ways to question Nvidia after the House Intelligence Committee dropped out.",
+        "context_check": "Named both the company chief and the committee in the headline and identified which blockade continues.",
+        "uncertainty_check": "Separated scheduled testimony, announced company plans and reported Israeli action.",
+        "changes_made": [
+          "Named Jensen Huang and the House Intelligence Committee in the headline.",
+          "Specified the U.S. naval blockade of Iran."
+        ]
+      },
+      "assessments/issues": {
+        "fingerprint": "35a54527a70ea23c10f941754fb2333d72f25fc4877efbb1f27193c2a3ed18ea",
+        "reader_takeaway": "The changes describe how lawmakers, a court and foreign officials shape specific decisions.",
+        "context_check": "Named Nvidia and Huang in the interview update and explained what export checks would do.",
+        "uncertainty_check": "Kept the Army warning question separate from EPA measurements and the military conviction separate from the stay.",
+        "changes_made": [
+          "Clarified the interview subject and what remains unknown about the company’s checks."
+        ]
+      },
+      "events/AI": {
+        "fingerprint": "e45d0805735fb5ee2f2f0eac1c2ff6e28911060ac95ea14be4aae64c41e9b669",
+        "reader_takeaway": "Fewer committees can question Huang in the first House session, and Nvidia announced new checks.",
+        "context_check": "The headlines identify which panel withdrew and whose chips could be tracked.",
+        "uncertainty_check": "Marked compliance as a plan and classified questioning as an open possibility.",
+        "changes_made": [
+          "Clarified the tracking plan in the title and specified Nvidia chips in the context."
+        ]
+      },
+      "events/IMM": {
+        "fingerprint": "597f9a527c0beadf1c6e61d191f64c2e89590249aedf4e61551b84bcb35c2159",
+        "reader_takeaway": "Homeland Security chose a different contractor for the next voluntary departure phase.",
+        "context_check": "Named the agency, vendor and service the contract supports.",
+        "uncertainty_check": "Distinguished the award and a protest dismissal from the operational handover and actual departures.",
+        "changes_made": [
+          "Explained voluntary departure in ordinary language."
+        ]
+      },
+      "events/IRN": {
+        "fingerprint": "2ba2fc5636ce126d51bdc8c78ce2561da2249fc9a4dbe537473e8c4558ae0b07",
+        "reader_takeaway": "Officials told AP that the lack of U.S. support constrained Netanyahu’s immediate strike decision.",
+        "context_check": "Named Netanyahu’s office, the strike at issue and the blockade.",
+        "uncertainty_check": "Attributed both the decision and why it occurred to AP’s sources.",
+        "changes_made": [
+          "Specified the naval blockade of Iran and simplified the attribution."
+        ]
+      },
+      "events/MID": {
+        "fingerprint": "eaace45da8d258f9450c44a858f5d15820c88ca82c2a7399a9abcf943122dd83",
+        "reader_takeaway": "Lawmakers want an Army briefing, and a judge delayed a separate Army decision.",
+        "context_check": "Explained the site and source of air readings and gave the relevant background for Hasan’s military conviction.",
+        "uncertainty_check": "Separated the request from an actual investigation and the stay from review of the merits.",
+        "changes_made": [
+          "Named the Iowa Army Ammunition Plant.",
+          "Added the Fort Hood conviction context.",
+          "Identified the stored material at issue in Duckworth’s investigation request."
+        ]
+      },
+      "events/SUC": {
+        "fingerprint": "ed46ce22a3473757eec5201e4a384aa99af6d34d0b830434cb040b74bd37b0e5",
+        "reader_takeaway": "Vance and El-Sayed met after an adversarial campaign.",
+        "context_check": "The title already identifies both officials and how the meeting relates to the election.",
+        "uncertainty_check": "The two offices disagree on the initiative and disclosed no joint policy.",
+        "changes_made": []
+      },
+      "events/VEN": {
+        "fingerprint": "ea37a11ff0a1ed7c8593cba19c5495e7242f256cd9b6674bbd32e585fd5557c2",
+        "reader_takeaway": "Southern Command reported a strike and six deaths.",
+        "context_check": "The actor, place and action are identified in the headline and context.",
+        "uncertainty_check": "Attributed the command’s account and retained the lack of public proof about cargo.",
+        "changes_made": []
+      },
+      "impeachments/all": {
+        "fingerprint": "1f3a4de7288d810a6d3f9f82282659f92f2214b3c409ed1034438395d35b6a1d",
+        "reader_takeaway": "The Iowa request shows cooperation on one safety issue while all case estimates hold.",
+        "context_check": "Named the lawmakers’ request and clarified what would link it to particular officials.",
+        "uncertainty_check": "The House referral, requests for documents and a potential conviction coalition remain distinct.",
+        "changes_made": [
+          "Removed duplicated case reasoning and described what the bipartisan Iowa request establishes."
+        ]
+      },
+      "nominations/republican_2028": {
+        "fingerprint": "c9698c92b88c2565ea10ceda9f89b00c8e04a8695d5b69ee19416e67d65d1b6d",
+        "reader_takeaway": "The new evidence warrants follow-up while the November 30 estimates hold.",
+        "context_check": "Identified the meetings, scheduled questioning and possible floor action behind the follow-ups.",
+        "uncertainty_check": "Kept source descriptions and attributed reporting separate from a verified candidate entry or new voter support.",
+        "changes_made": []
+      },
+      "runs/2026-12-01": {
+        "fingerprint": "271a6c8703639aa30ae784f80d06368dc42504b6b151b590cb2fbe8471d23185",
+        "reader_takeaway": "The daily review identifies new decisions and lists the major outcomes readers should watch.",
+        "context_check": "Named Huang, the vice president and Sweden’s prime minister in the summary.",
+        "uncertainty_check": "Grouped pending decisions separately from gaps in verification.",
+        "changes_made": [
+          "Expanded officials’ names and roles and grouped open events by verification status."
+        ]
+      }
+    }
+  }
+}

@@ -1158,6 +1158,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The assembly leader announced a plan. Votes and restored eligibility remain open."
+    },
+    {
+      "id": "ven-2026-11-30-southern-command-reports-six-deaths-caribbean",
+      "date": "2026-11-30",
+      "precision": "day",
+      "issues": [
+        "VEN"
+      ],
+      "kind": "act",
+      "actor": "U.S. Southern Command",
+      "text": "U.S. Southern Command says Caribbean boat strike killed six people",
+      "context": "AP reported that Southern Command said it struck a boat in the Caribbean on November 30 and killed six people. The command alleged involvement in drug trafficking. AP reported that the military publicly supplied no evidence the boat carried drugs.",
+      "source": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1",
+      "url": "https://apnews.com/article/5cf921063b8ed2273810e115c97bbae1",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: The strike shows the administration’s military campaign in the Caribbean continues. The allegation about this boat and the government’s authority to strike it remain separate questions.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The strike shows the administration’s military campaign in the Caribbean continues. The allegation about this boat and the government’s authority to strike it remain separate questions."
     }
   ]
 }

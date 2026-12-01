@@ -2293,6 +2293,50 @@
       "by": [],
       "fx": {},
       "fxnote": "The agreement leaves government procurement authority unchanged."
+    },
+    {
+      "id": "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
+      "date": "2026-11-30",
+      "precision": "day",
+      "issues": [
+        "AI"
+      ],
+      "kind": "act",
+      "actor": "House Intelligence Committee",
+      "text": "House Intelligence Committee drops out of Nvidia CEO Jensen Huang’s interview",
+      "context": "On November 23, House Intelligence Chair Rick Crawford joined two other committee chairs in announcing Huang’s interview. The November 30 advisory lists only House Foreign Affairs and the Select Committee on China. Committee staff told AP that Crawford wanted to focus on information that requires a classified setting. Ranking Democrat Jim Himes warned the change could delay answers, and Democratic leader Hakeem Jeffries accused Republicans of trying to bury the scandal. The Senate Banking Committee still lists Huang for December 3.",
+      "source": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The two House panels retain a way to question Huang. The Intelligence Committee’s absence limits who can press him in this interview. Whether Crawford secures a separate classified session remains open.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The two House panels retain a way to question Huang. The Intelligence Committee’s absence limits who can press him in this interview. Whether Crawford secures a separate classified session remains open."
+    },
+    {
+      "id": "ai-2026-11-30-nvidia-announces-new-chip-export-checks",
+      "date": "2026-11-30",
+      "precision": "day",
+      "issues": [
+        "AI"
+      ],
+      "kind": "act",
+      "actor": "Nvidia",
+      "text": "Nvidia announces a plan to verify chip locations at some overseas data centers",
+      "context": "Ahead of congressional questioning, Nvidia said it would require certain overseas cloud providers to use a tool that verifies the identity and location of Nvidia chips for export audits. Nvidia also announced new roles in compliance and security. The company has yet to show how widely customers use the tool or how it responds to violations.",
+      "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The announcement gives lawmakers a specific company commitment to test against customer compliance and Commerce Department enforcement.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The announcement gives lawmakers a specific company commitment to test against customer compliance and Commerce Department enforcement."
     }
   ]
 }

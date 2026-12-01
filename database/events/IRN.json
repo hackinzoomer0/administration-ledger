@@ -3271,6 +3271,28 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: Trump publicly urged restraint. The United States and Israel retain their own military decision-making powers."
+    },
+    {
+      "id": "irn-2026-11-30-ap-reports-netanyahu-deferred-iran-strike",
+      "date": "2026-11-30",
+      "precision": "day",
+      "issues": [
+        "IRN"
+      ],
+      "kind": "act",
+      "actor": "Benjamin Netanyahu",
+      "text": "AP reports Netanyahu backed off an Iran strike after failing to secure U.S. support",
+      "context": "Officials told AP that Israeli Prime Minister Benjamin Netanyahu backed away from a strike after failing to obtain U.S. backing. Trump had publicly urged Israel to wait until it had a government with a clear mandate. The officials’ account supplies an account of why he held off. The next Israeli government’s plans and the U.S. naval blockade of Iran remain separate questions.",
+      "source": "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7",
+      "url": "https://apnews.com/article/28df857a8d51388d7fc00c06fbdd1bd7",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: The report supports a near-term limit on Netanyahu’s freedom of action. The degree to which U.S. backing would constrain a later Israeli government remains open.",
+      "origin": "daily shared intake",
+      "added": "2026-12-01",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The report supports a near-term limit on Netanyahu’s freedom of action. The degree to which U.S. backing would constrain a later Israeli government remains open."
     }
   ]
 }
