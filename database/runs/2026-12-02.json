@@ -1,0 +1,2164 @@
+{
+  "date": "2026-12-02",
+  "type": "daily",
+  "added": 8,
+  "scope": "Reviewed congressional votes and leadership, Nvidia oversight, post-midterm Republican responses, Iowa testing and FDA leadership. Military disclosures, court and agency follow-through, private records and voter reactions received limited coverage.",
+  "summary": "Two House panels questioned Nvidia chief Jensen Huang. Senator Tim Scott pressed Commerce Secretary Howard Lutnick to testify. The House passed Thomas Massie’s Epstein records bill 419–4 and sent an energy permitting bill backed by the White House to President Trump. Senate Democrats chose Chuck Schumer to lead their incoming majority. JD Vance urged Republicans to address economic insecurity. Iowa reported additional lead sample results, and Robert F. Kennedy Jr. announced an FDA leadership change. All nomination and personnel estimates held. Follow-up is due on Supreme Court assault-weapons arguments, December 11 federal funding deadline, Nvidia’s next House and Senate hearings, Senate action on the Epstein records bill, House Republican rules vote, Eric Ueland confirmation, Senate vote on student visa rule, Gaza international force deployment, Venezuela assembly repeal and pardons, FDA handover to Sara Brenner, Cloud One official scope and accountability, Formal Commerce GDP inquiry, Full FinCEN service restoration, Drew Lynch records response, Azerbaijan aid decision text. Private congressional responses, voter and donor reactions, Ballroom donor records production and Lakenheath and Kuwait drone attribution received limited coverage.",
+  "coverage": {
+    "major_news": {
+      "opening": {
+        "source_receipt_ids": [
+          "633ddda8ac9d2f221b720c95",
+          "00933c86dd38f72b22695299",
+          "353a9e57ab2da6762b988c28"
+        ],
+        "story_ids": [
+          "leader",
+          "mass",
+          "huang",
+          "isr",
+          "guns",
+          "iowa",
+          "fund",
+          "cloud",
+          "gdp",
+          "lynch"
+        ]
+      },
+      "closing": {
+        "source_receipt_ids": [
+          "3a5decff2e4205276a26dde4",
+          "4f99e57a7ae47ddfbcbfbc4b",
+          "74c84804bd9d2ddfc14b5dce"
+        ],
+        "story_ids": [
+          "leader",
+          "mass",
+          "huang",
+          "lut",
+          "iowa",
+          "permit",
+          "vance",
+          "fda",
+          "isr",
+          "guns",
+          "fund",
+          "teter",
+          "senate-mass",
+          "gop",
+          "ueland",
+          "visa",
+          "gaza",
+          "ven",
+          "handover",
+          "cloud",
+          "gdp",
+          "fincen",
+          "lynch",
+          "az",
+          "levin",
+          "press",
+          "cornyn"
+        ]
+      },
+      "stories": {
+        "leader": {
+          "headline": "Schumer wins Senate Democratic leadership vote",
+          "status": "reflected",
+          "reason": "Caucus and challenger confirm the result. The vote gives Schumer future scheduling authority.",
+          "source_receipt_ids": [
+            "00933c86dd38f72b22695299",
+            "47f0df8c634d85b554e886d4",
+            "6fcf7d97549d87ff26923a3a"
+          ]
+        },
+        "mass": {
+          "headline": "House passes Massie’s Epstein records bill",
+          "status": "reflected",
+          "reason": "House clerk confirms 419–4. Senate passage remains open.",
+          "source_receipt_ids": [
+            "a1b45aa64434756877aefac6",
+            "9e32ef8e01086acb6a7a57b1"
+          ]
+        },
+        "huang": {
+          "headline": "House panels question Nvidia chief",
+          "status": "reflected",
+          "reason": "Committee statement and named lawmakers’ accounts establish the interview and disagreements.",
+          "source_receipt_ids": [
+            "862cf8275c859b2b3d171fdb",
+            "1b77d5cbfa8a49cb1cb84be1"
+          ]
+        },
+        "lut": {
+          "headline": "Senator Tim Scott presses Lutnick to testify",
+          "status": "reflected",
+          "reason": "Scott’s public warning and the attributed White House response are recorded separately.",
+          "source_receipt_ids": [
+            "98885d1fdfc1aa02ddab828a",
+            "e0d3da8151d2d3bd50573a83"
+          ]
+        },
+        "iowa": {
+          "headline": "Iowa releases lead sampling results",
+          "status": "reflected",
+          "reason": "State advisory adds soil and recreational water results. Warning timing remains open.",
+          "source_receipt_ids": [
+            "218f0a837e127150fb5f108f",
+            "cebc10e7b012eecdfb76097b",
+            "3721446d9ece07ce21438dc5"
+          ]
+        },
+        "permit": {
+          "headline": "House passes energy permitting bill",
+          "status": "reflected",
+          "reason": "Clerk documents the vote. White House and AP establish what the Senate amendment would do and that it went to Trump.",
+          "source_receipt_ids": [
+            "3b63d7de23edc8a2609184d3",
+            "f3bd1c29f1889cbce8db533d",
+            "10edab69a46f45f88b3aa471",
+            "d4c3200a2507d0a9b3995104"
+          ]
+        },
+        "vance": {
+          "headline": "Vance responds to midterm losses at Samford",
+          "status": "reflected",
+          "reason": "Recorded the speech and qualified the inference about voter appeal.",
+          "source_receipt_ids": [
+            "74c84804bd9d2ddfc14b5dce",
+            "91d72e8f9fa926402067b95c",
+            "831beab30592e74c419cbfef",
+            "f45947268b37af57c9dc0a39"
+          ]
+        },
+        "fda": {
+          "headline": "Kennedy announces FDA leadership handover",
+          "status": "reflected",
+          "reason": "ABC and STAT report the designation. The incumbent’s effective departure is still expected December 4.",
+          "source_receipt_ids": [
+            "b468fd6f7718e4b4dd522f09",
+            "2aee59ebce0be9bfc01e72d3",
+            "b0bf42f2136e3488aef2acb5"
+          ]
+        },
+        "isr": {
+          "headline": "Trump discusses Iran with Gadi Eisenkot",
+          "status": "already_covered",
+          "reason": "Axios provided Trump’s public account. The call was recorded in the previous run. Israeli coalition formation remained open.",
+          "source_receipt_ids": [
+            "61a383e68bbb3f2fb6d61fc7",
+            "af0356d9cc43733045ae031f"
+          ],
+          "prior_reference": "2026-12-01 run, Trump speaks with Israeli coalition negotiator Gadi Eisenkot"
+        },
+        "guns": {
+          "headline": "Supreme Court assault-weapons arguments",
+          "status": "pending",
+          "reason": "Official calendar shows arguments scheduled. This review did not establish a disposition.",
+          "source_receipt_ids": [
+            "6c4505835420df768585bae7",
+            "45c69a3b7b807c477cc2c156"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "fund": {
+          "headline": "December 11 federal funding deadline",
+          "status": "pending",
+          "reason": "Signed stopgap sets the deadline. A successor agreement remains open.",
+          "source_receipt_ids": [
+            "99548c6addee2b09f1083f17"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "teter": {
+          "headline": "Nvidia’s next House and Senate hearings",
+          "status": "pending",
+          "reason": "Tim Teter is scheduled for December 2 and Huang for December 3. Check the actual appearances.",
+          "source_receipt_ids": [
+            "862cf8275c859b2b3d171fdb",
+            "d3b0752922d19cc0c57d4bc3",
+            "8e3f67a80e9cd33073a94499"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "senate-mass": {
+          "headline": "Senate action on the Epstein records bill",
+          "status": "pending",
+          "reason": "House passage is established. Check the Senate floor schedule for action.",
+          "source_receipt_ids": [
+            "a1b45aa64434756877aefac6",
+            "9e32ef8e01086acb6a7a57b1",
+            "4626862bb2dea3996b8915f8"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "gop": {
+          "headline": "House Republican rules vote",
+          "status": "pending",
+          "reason": "Prior reporting establishes the proposal. Check for a conference decision and the actual text.",
+          "source_receipt_ids": [
+            "dc10ed183690f2a0f08bd215",
+            "3a5decff2e4205276a26dde4"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "ueland": {
+          "headline": "Eric Ueland confirmation",
+          "status": "pending",
+          "reason": "Committee agenda lists the nomination. Check committee disposition and full Senate action.",
+          "source_receipt_ids": [
+            "855782b37b727530dd3910f9",
+            "e8a72d24fec237744556aa6d",
+            "4626862bb2dea3996b8915f8"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "visa": {
+          "headline": "Senate vote on student visa rule",
+          "status": "pending",
+          "reason": "Schedule lists a motion to proceed. Check the Senate roll call and distinguish it from a final vote.",
+          "source_receipt_ids": [
+            "4626862bb2dea3996b8915f8"
+          ],
+          "next_check": "2026-12-02"
+        },
+        "gaza": {
+          "headline": "Gaza international force deployment",
+          "status": "pending",
+          "reason": "Regional update does not establish a first deployment. Check named participants and field reports.",
+          "source_receipt_ids": [
+            "af0356d9cc43733045ae031f",
+            "8f9cb24a508fef8ef361a0ad"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "ven": {
+          "headline": "Venezuela assembly repeal and pardons",
+          "status": "pending",
+          "reason": "The pardon announcement concerns a separate action. Check assembly votes, enacted text and actual pardons.",
+          "source_receipt_ids": [
+            "05a448b27805ff9e79239421"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "handover": {
+          "headline": "FDA handover to Sara Brenner",
+          "status": "pending",
+          "reason": "Appointment announced. Confirm the effective transfer against the agency leadership record.",
+          "source_receipt_ids": [
+            "2aee59ebce0be9bfc01e72d3",
+            "b0bf42f2136e3488aef2acb5"
+          ],
+          "next_check": "2026-12-04"
+        },
+        "cloud": {
+          "headline": "Cloud One official scope and accountability",
+          "status": "unverified",
+          "reason": "Earlier anonymous AP account supports limited immediate impact. Check Air Force disclosures for scope and oversight.",
+          "source_receipt_ids": [
+            "ffca260534cccf3751f421d5"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "gdp": {
+          "headline": "Formal Commerce GDP inquiry",
+          "status": "unverified",
+          "reason": "BEA schedule does not establish a formal inquiry. Check Commerce and its inspector general.",
+          "source_receipt_ids": [
+            "6f9dc51f69ce11a8b05f379c",
+            "8f9cb24a508fef8ef361a0ad"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "fincen": {
+          "headline": "Full FinCEN service restoration",
+          "status": "unverified",
+          "reason": "Regulatory relief confirms disruption. Check FinCEN for a service notice.",
+          "source_receipt_ids": [
+            "e3b37f6631b41994d7267c33"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "lynch": {
+          "headline": "Drew Lynch records response",
+          "status": "unverified",
+          "reason": "Original request and release index checked. Check for publication, subpoena or committee acknowledgment.",
+          "source_receipt_ids": [
+            "fe71541f243f2e85674d0064",
+            "41639825ee500abb0eb4c925"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "az": {
+          "headline": "Azerbaijan aid decision text",
+          "status": "unverified",
+          "reason": "The White House signing event and Meeks’s statement surfaced. Check the operative text and effect on aid before updating policy.",
+          "source_receipt_ids": [
+            "c0ccc74a3b3a30008c8acc52",
+            "79cb1e075e529f8bb2bd2e1c"
+          ],
+          "next_check": "2026-12-03"
+        },
+        "levin": {
+          "headline": "Former immigration judge sues over firing",
+          "status": "held",
+          "reason": "AP reports the lawsuit. The stated link to a photograph is her allegation and the case has not established an agency-wide change. Follow the court docket.",
+          "source_receipt_ids": [
+            "ea65e73db6d5c6e272f503ea"
+          ]
+        },
+        "press": {
+          "headline": "Ayanna Pressley hospitalized during House votes",
+          "status": "held",
+          "reason": "The report concerns an individual absence. It did not change the recorded major vote outcomes.",
+          "source_receipt_ids": [
+            "47cfc0e4fc0c5c24d9fa54b1"
+          ]
+        },
+        "cornyn": {
+          "headline": "Trump withdraws judicial nomination after Cornyn objects",
+          "status": "held",
+          "reason": "The report suggests state senators can still affect nominees. The individual vacancy does not materially change the tracked policy contests.",
+          "source_receipt_ids": [
+            "6f00d4408b2536e0b1cd9cd4"
+          ]
+        }
+      }
+    },
+    "outcome_watch": [
+      {
+        "outcome": "Schumer wins Senate Democratic leadership vote",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "Caucus and challenger confirm the result. The vote gives Schumer future scheduling authority.",
+        "source_receipt_ids": [
+          "00933c86dd38f72b22695299",
+          "47f0df8c634d85b554e886d4",
+          "6fcf7d97549d87ff26923a3a"
+        ]
+      },
+      {
+        "outcome": "House passes Massie’s Epstein records bill",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "House clerk confirms 419–4. Senate passage remains open.",
+        "source_receipt_ids": [
+          "a1b45aa64434756877aefac6",
+          "9e32ef8e01086acb6a7a57b1"
+        ]
+      },
+      {
+        "outcome": "House panels question Nvidia chief",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "Committee statement and named lawmakers’ accounts establish the interview and disagreements.",
+        "source_receipt_ids": [
+          "862cf8275c859b2b3d171fdb",
+          "1b77d5cbfa8a49cb1cb84be1"
+        ]
+      },
+      {
+        "outcome": "Senator Tim Scott presses Lutnick to testify",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "Scott’s public warning and the attributed White House response are recorded separately.",
+        "source_receipt_ids": [
+          "98885d1fdfc1aa02ddab828a",
+          "e0d3da8151d2d3bd50573a83"
+        ]
+      },
+      {
+        "outcome": "Iowa releases lead sampling results",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "State advisory adds soil and recreational water results. Warning timing remains open.",
+        "source_receipt_ids": [
+          "218f0a837e127150fb5f108f",
+          "cebc10e7b012eecdfb76097b",
+          "3721446d9ece07ce21438dc5"
+        ]
+      },
+      {
+        "outcome": "House passes energy permitting bill",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "Clerk documents the vote. White House and AP establish what the Senate amendment would do and that it went to Trump.",
+        "source_receipt_ids": [
+          "3b63d7de23edc8a2609184d3",
+          "f3bd1c29f1889cbce8db533d",
+          "10edab69a46f45f88b3aa471",
+          "d4c3200a2507d0a9b3995104"
+        ]
+      },
+      {
+        "outcome": "Vance responds to midterm losses at Samford",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "Recorded the speech and qualified the inference about voter appeal.",
+        "source_receipt_ids": [
+          "74c84804bd9d2ddfc14b5dce",
+          "91d72e8f9fa926402067b95c",
+          "831beab30592e74c419cbfef",
+          "f45947268b37af57c9dc0a39"
+        ]
+      },
+      {
+        "outcome": "Kennedy announces FDA leadership handover",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "ABC and STAT report the designation. The incumbent’s effective departure is still expected December 4.",
+        "source_receipt_ids": [
+          "b468fd6f7718e4b4dd522f09",
+          "2aee59ebce0be9bfc01e72d3",
+          "b0bf42f2136e3488aef2acb5"
+        ]
+      },
+      {
+        "outcome": "Trump discusses Iran with Gadi Eisenkot",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "Axios provided Trump’s public account. The call was recorded in the previous run. Israeli coalition formation remained open.",
+        "source_receipt_ids": [
+          "61a383e68bbb3f2fb6d61fc7",
+          "af0356d9cc43733045ae031f"
+        ]
+      },
+      {
+        "outcome": "Supreme Court assault-weapons arguments",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Official calendar shows arguments scheduled. This review did not establish a disposition.",
+        "source_receipt_ids": [
+          "6c4505835420df768585bae7",
+          "45c69a3b7b807c477cc2c156"
+        ],
+        "next_check": "2026-12-02"
+      },
+      {
+        "outcome": "December 11 federal funding deadline",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Signed stopgap sets the deadline. A successor agreement remains open.",
+        "source_receipt_ids": [
+          "99548c6addee2b09f1083f17"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Nvidia’s next House and Senate hearings",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Tim Teter is scheduled for December 2 and Huang for December 3. Check the actual appearances.",
+        "source_receipt_ids": [
+          "862cf8275c859b2b3d171fdb",
+          "d3b0752922d19cc0c57d4bc3",
+          "8e3f67a80e9cd33073a94499"
+        ],
+        "next_check": "2026-12-02"
+      },
+      {
+        "outcome": "Senate action on the Epstein records bill",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "House passage is established. Check the Senate floor schedule for action.",
+        "source_receipt_ids": [
+          "a1b45aa64434756877aefac6",
+          "9e32ef8e01086acb6a7a57b1",
+          "4626862bb2dea3996b8915f8"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "House Republican rules vote",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Prior reporting establishes the proposal. Check for a conference decision and the actual text.",
+        "source_receipt_ids": [
+          "dc10ed183690f2a0f08bd215",
+          "3a5decff2e4205276a26dde4"
+        ],
+        "next_check": "2026-12-02"
+      },
+      {
+        "outcome": "Eric Ueland confirmation",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Committee agenda lists the nomination. Check committee disposition and full Senate action.",
+        "source_receipt_ids": [
+          "855782b37b727530dd3910f9",
+          "e8a72d24fec237744556aa6d",
+          "4626862bb2dea3996b8915f8"
+        ],
+        "next_check": "2026-12-02"
+      },
+      {
+        "outcome": "Senate vote on student visa rule",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Schedule lists a motion to proceed. Check the Senate roll call and distinguish it from a final vote.",
+        "source_receipt_ids": [
+          "4626862bb2dea3996b8915f8"
+        ],
+        "next_check": "2026-12-02"
+      },
+      {
+        "outcome": "Gaza international force deployment",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Regional update does not establish a first deployment. Check named participants and field reports.",
+        "source_receipt_ids": [
+          "af0356d9cc43733045ae031f",
+          "8f9cb24a508fef8ef361a0ad"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Venezuela assembly repeal and pardons",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "The pardon announcement concerns a separate action. Check assembly votes, enacted text and actual pardons.",
+        "source_receipt_ids": [
+          "05a448b27805ff9e79239421"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "FDA handover to Sara Brenner",
+        "date": "2026-12-02",
+        "status": "pending",
+        "finding": "Appointment announced. Confirm the effective transfer against the agency leadership record.",
+        "source_receipt_ids": [
+          "2aee59ebce0be9bfc01e72d3",
+          "b0bf42f2136e3488aef2acb5"
+        ],
+        "next_check": "2026-12-04"
+      },
+      {
+        "outcome": "Cloud One official scope and accountability",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "Earlier anonymous AP account supports limited immediate impact. Check Air Force disclosures for scope and oversight.",
+        "source_receipt_ids": [
+          "ffca260534cccf3751f421d5"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Formal Commerce GDP inquiry",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "BEA schedule does not establish a formal inquiry. Check Commerce and its inspector general.",
+        "source_receipt_ids": [
+          "6f9dc51f69ce11a8b05f379c",
+          "8f9cb24a508fef8ef361a0ad"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Full FinCEN service restoration",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "Regulatory relief confirms disruption. Check FinCEN for a service notice.",
+        "source_receipt_ids": [
+          "e3b37f6631b41994d7267c33"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Drew Lynch records response",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "Original request and release index checked. Check for publication, subpoena or committee acknowledgment.",
+        "source_receipt_ids": [
+          "fe71541f243f2e85674d0064",
+          "41639825ee500abb0eb4c925"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Azerbaijan aid decision text",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "The White House signing event and Meeks’s statement surfaced. Check the operative text and effect on aid before updating policy.",
+        "source_receipt_ids": [
+          "c0ccc74a3b3a30008c8acc52",
+          "79cb1e075e529f8bb2bd2e1c"
+        ],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Former immigration judge sues over firing",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "AP reports the lawsuit. The stated link to a photograph is her allegation and the case has not established an agency-wide change. Follow the court docket.",
+        "source_receipt_ids": [
+          "ea65e73db6d5c6e272f503ea"
+        ]
+      },
+      {
+        "outcome": "Ayanna Pressley hospitalized during House votes",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "The report concerns an individual absence. It did not change the recorded major vote outcomes.",
+        "source_receipt_ids": [
+          "47cfc0e4fc0c5c24d9fa54b1"
+        ]
+      },
+      {
+        "outcome": "Trump withdraws judicial nomination after Cornyn objects",
+        "date": "2026-12-02",
+        "status": "reviewed",
+        "finding": "The report suggests state senators can still affect nominees. The individual vacancy does not materially change the tracked policy contests.",
+        "source_receipt_ids": [
+          "6f00d4408b2536e0b1cd9cd4"
+        ]
+      },
+      {
+        "outcome": "Ballroom donor records production",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "The December 1 run identified this gap. Today’s targeted coverage did not resolve it.",
+        "source_receipt_ids": [],
+        "next_check": "2026-12-03"
+      },
+      {
+        "outcome": "Lakenheath and Kuwait drone attribution",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "finding": "The December 1 run identified this gap. Today’s targeted coverage did not resolve it.",
+        "source_receipt_ids": [],
+        "next_check": "2026-12-03"
+      }
+    ],
+    "sourcesRead": [
+      "ABC News",
+      "AP",
+      "Axios",
+      "House Clerk",
+      "House Foreign Affairs Democrats",
+      "House Oversight",
+      "Iowa HHS",
+      "Roll Call",
+      "STAT",
+      "Senate Banking Committee",
+      "Senate Democratic Caucus",
+      "Senate Homeland Security Committee",
+      "Senator Duckworth",
+      "Supreme Court",
+      "TIME",
+      "Van Hollen Senate office",
+      "White House"
+    ],
+    "queries": 13,
+    "lookbackDays": 1,
+    "perIssue": {
+      "AI": "reviewed selected issues",
+      "EPS": "reviewed selected issues",
+      "FED": "reviewed selected issues",
+      "IMM": "reviewed selected issues",
+      "IRN": "reviewed selected issues",
+      "MID": "reviewed selected issues",
+      "RUS": "carried",
+      "SUC": "reviewed selected issues",
+      "TAR": "carried",
+      "VEN": "reviewed selected issues"
+    },
+    "blocked": [
+      "https://www.reuters.com/world/us/",
+      "https://www.congress.gov/",
+      "https://www.pbs.org/newshour/"
+    ],
+    "deviations": [
+      "Focused intake. No full nomination wargame."
+    ],
+    "gaps": [
+      "Earlier anonymous AP account supports limited immediate impact. Check Air Force disclosures for scope and oversight.",
+      "BEA schedule does not establish a formal inquiry. Check Commerce and its inspector general.",
+      "Regulatory relief confirms disruption. Check FinCEN for a service notice.",
+      "Original request and release index checked. Check for publication, subpoena or committee acknowledgment.",
+      "The White House signing event and Meeks’s statement surfaced. Check the operative text and effect on aid before updating policy.",
+      "The December 1 run identified this gap. Today’s targeted coverage did not resolve it.",
+      "The December 1 run identified this gap. Today’s targeted coverage did not resolve it."
+    ],
+    "propagation": {
+      "eps-2026-12-01-house-passes-massie-epstein-records-bill": [
+        "assessments/issues/EPS"
+      ],
+      "ai-2026-12-01-house-panels-question-nvidia-chief": [
+        "assessments/issues/AI"
+      ],
+      "ai-2026-12-01-scott-threatens-lutnick-subpoena": [
+        "assessments/issues/AI"
+      ],
+      "mid-2026-12-01-senate-democrats-reelect-schumer": [
+        "assessments/issues/MID"
+      ],
+      "ai-2026-12-01-house-sends-permitting-bill-to-trump": [
+        "assessments/issues/AI"
+      ],
+      "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity": [
+        "assessments/issues/SUC"
+      ],
+      "mid-2026-12-01-iowa-health-agency-reports-lead-sampling": [
+        "assessments/issues/MID"
+      ],
+      "fed-2026-11-30-kennedy-names-brenner-acting-fda-chief": [
+        "assessments/issues/FED"
+      ]
+    }
+  },
+  "reviewed_episode_ids": [
+    "eps-2026-12-01-house-passes-massie-epstein-records-bill",
+    "ai-2026-12-01-house-panels-question-nvidia-chief",
+    "ai-2026-12-01-scott-threatens-lutnick-subpoena",
+    "mid-2026-12-01-senate-democrats-reelect-schumer",
+    "ai-2026-12-01-house-sends-permitting-bill-to-trump",
+    "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity",
+    "mid-2026-12-01-iowa-health-agency-reports-lead-sampling",
+    "fed-2026-11-30-kennedy-names-brenner-acting-fda-chief"
+  ],
+  "changed_entries": [
+    "Added eight source-linked episodes, updated the administration and nomination assessments and five issue summaries, and appended the linked daily nomination and personnel snapshots."
+  ],
+  "editorial_notes": [
+    "Reviewed titles, attribution and political consequences. Qualified the White House account of Lutnick’s expected appearance and distinguished the FDA announcement from the effective handover.",
+    "Second pass named the Senate Banking and House Foreign Affairs roles, explained what the recorded House majority gives disclosure supporters, and clarified what Vance and Massie can use in a primary argument."
+  ],
+  "unresolved_claims": [
+    "Cloud One official scope and accountability",
+    "Formal Commerce GDP inquiry",
+    "Full FinCEN service restoration",
+    "Drew Lynch records response",
+    "Azerbaijan aid decision text"
+  ],
+  "evidence_needed": [
+    "Read the Senate and committee records for the pending decisions and follow up on private production where a committee acknowledges it."
+  ],
+  "validation_results": [
+    "Slicer returned no duplicate matches for eight candidates. Checked event IDs, dates, sources and the two separate House votes.",
+    "Reviewed changed public text against the reader-copy inventory and corrected the event validator’s required explanation prefix."
+  ],
+  "nominee_review": {
+    "snapshot_id": "2026-12-02-daily",
+    "wargame_ref": "2026-11-30-weekly",
+    "roster_changed": false,
+    "odds_changed": false,
+    "reason": "Weekly cadence. No terminal prediction is due in the November 30 full review.",
+    "summary": "The November 30 estimates carry forward. JD Vance made affordability central to his response to the midterm losses. Thomas Massie won a broad House vote for his Epstein records bill. Whether either development brings new Republican primary support remains open."
+  },
+  "research_review": {
+    "standard": "question_review_v1",
+    "priorities": [
+      {
+        "id": "nvidia-hearing-control",
+        "question": "Can Congress move from questioning Nvidia to holding Commerce officials accountable for chip exports?",
+        "importance": "The answer affects who can shape export oversight before the new Congress.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/AI"
+        ],
+        "current_answer": "Two House panels questioned Huang. Scott threatened to compel Lutnick, and an unnamed White House official said he would attend a rescheduled hearing.",
+        "explanations": [
+          {
+            "explanation": "The inquiry has widened to the officials who enforce export controls.",
+            "weight": "dominant",
+            "reason": "Scott publicly pressed Lutnick and Meeks named officials he wants to hear from.",
+            "discriminating_observation": "Check a dated hearing notice and appearance."
+          },
+          {
+            "explanation": "Scheduling friction may explain Lutnick’s withdrawal.",
+            "weight": "credible",
+            "reason": "The White House official said he would appear later. The reason and date remain open.",
+            "discriminating_observation": "Compare a rescheduled hearing against Scott’s earlier request."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Lutnick appears and answers licensing questions.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "The White House signaled cooperation, with no verified date.",
+            "assessment_effect": "Reassess how much leverage the committee has over Commerce."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Two House panels questioned Huang. Scott threatened to compel Lutnick, and an unnamed White House official said he would attend a rescheduled hearing.",
+        "next_action": "Check a dated hearing notice and appearance.",
+        "next_check": "2026-12-03",
+        "source_receipt_ids": [
+          "862cf8275c859b2b3d171fdb",
+          "1b77d5cbfa8a49cb1cb84be1",
+          "98885d1fdfc1aa02ddab828a",
+          "e0d3da8151d2d3bd50573a83",
+          "8e3f67a80e9cd33073a94499"
+        ]
+      },
+      {
+        "id": "epstein-records-catchup",
+        "question": "Has the House passed Massie’s bill and has Drew Lynch produced records?",
+        "importance": "Floor action and production answer different accountability questions.",
+        "affected_assessments": [
+          "assessments/issues/EPS",
+          "assessments/current",
+          "impeachments/all"
+        ],
+        "current_answer": "The House passed the bill 419–4. A public Lynch response or subpoena remains unverified.",
+        "explanations": [
+          {
+            "explanation": "Massie assembled a broad coalition for this bill.",
+            "weight": "dominant",
+            "reason": "The clerk recorded 419 yes votes.",
+            "discriminating_observation": "Check Senate scheduling and whether the same members press for further action."
+          },
+          {
+            "explanation": "Lynch may have responded privately.",
+            "weight": "credible",
+            "reason": "Committee material can remain private, and the release archive cannot establish receipt.",
+            "discriminating_observation": "Check for a committee acknowledgment or subpoena."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Senate leadership schedules the bill.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "The House vote creates pressure, but there is no verified slot.",
+            "assessment_effect": "Reassess the chance that survivors and state prosecutors gain a route to sue."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The House passed the bill 419–4. A public Lynch response or subpoena remains unverified.",
+        "next_action": "Check Senate scheduling and whether the same members press for further action.",
+        "next_check": "2026-12-03",
+        "source_receipt_ids": [
+          "a1b45aa64434756877aefac6",
+          "9e32ef8e01086acb6a7a57b1",
+          "41639825ee500abb0eb4c925",
+          "fe71541f243f2e85674d0064"
+        ]
+      },
+      {
+        "id": "iowa-disposal",
+        "question": "What do additional lead samples establish, and who got notice before the detonation?",
+        "importance": "Exposure and responsibility for warnings have different evidence.",
+        "affected_assessments": [
+          "assessments/issues/MID",
+          "impeachments/all"
+        ],
+        "current_answer": "Iowa reported soil and recreational water results that narrow exposure concerns where samples were collected. Warning timing remains unresolved.",
+        "explanations": [
+          {
+            "explanation": "The available samples narrow immediate lead exposure concerns at sampled sites.",
+            "weight": "dominant",
+            "reason": "Iowa’s advisory reports the sample counts and results.",
+            "discriminating_observation": "Check paired results and dated notices to state and local officials."
+          },
+          {
+            "explanation": "Delayed direct warning remains plausible even if prior permit notices circulated.",
+            "weight": "credible",
+            "reason": "Officials publicly criticized notice and Duckworth asked for timed communications.",
+            "discriminating_observation": "Obtain dispatch and receipt logs."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "Inspectors general open or report an inquiry.",
+            "likelihood": "moderate",
+            "impact": "high",
+            "reason": "A written request asks for specific warning records.",
+            "assessment_effect": "Reassess Army accountability if the records establish which offices knew when."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Iowa reported soil and recreational water results that narrow exposure concerns where samples were collected. Warning timing remains unresolved.",
+        "next_action": "Check paired results and dated notices to state and local officials.",
+        "next_check": "2026-12-03",
+        "source_receipt_ids": [
+          "cebc10e7b012eecdfb76097b",
+          "218f0a837e127150fb5f108f",
+          "3721446d9ece07ce21438dc5"
+        ]
+      },
+      {
+        "id": "gop-discipline-discovery",
+        "question": "Can party leaders stop cross-party House coalitions on substantive votes after the midterms?",
+        "importance": "The votes show who can move legislation before the change in control.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/MID",
+          "assessments/issues/AI"
+        ],
+        "current_answer": "The House passed the energy bill with 46 Democratic votes despite opposition from Democratic leaders. The degree of caucus discipline varies by issue and vote.",
+        "explanations": [
+          {
+            "explanation": "Issue-specific coalitions can overcome leadership opposition.",
+            "weight": "dominant",
+            "reason": "The roll call documents the votes after leaders opposed the bill.",
+            "discriminating_observation": "Compare later procedural and final votes after the majority changes."
+          },
+          {
+            "explanation": "A one-off bill with district benefits may explain the crossover.",
+            "weight": "credible",
+            "reason": "A broad permitting bill gathers members with distinct energy and infrastructure interests.",
+            "discriminating_observation": "Compare coalition membership on a narrower bill without the same local benefits."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "A similar coalition bypasses leadership again.",
+            "likelihood": "moderate",
+            "impact": "moderate",
+            "reason": "Two different cross-party coalitions formed, but the next House will have new leaders.",
+            "assessment_effect": "Reassess leaders’ power to prevent floor action."
+          }
+        ],
+        "status": "partial",
+        "outcome": "The House passed the energy bill with 46 Democratic votes despite opposition from Democratic leaders. The degree of caucus discipline varies by issue and vote.",
+        "next_action": "Compare later procedural and final votes after the majority changes.",
+        "next_check": "2026-12-03",
+        "source_receipt_ids": [
+          "3b63d7de23edc8a2609184d3",
+          "f3bd1c29f1889cbce8db533d",
+          "d4c3200a2507d0a9b3995104",
+          "a1b45aa64434756877aefac6"
+        ]
+      },
+      {
+        "id": "vance-reception",
+        "question": "Can Vance turn post-election economic messaging into a broader coalition?",
+        "importance": "The speech tests whether an insider can acknowledge policy dissatisfaction while retaining Trump’s support.",
+        "affected_assessments": [
+          "assessments/current",
+          "assessments/issues/SUC"
+        ],
+        "current_answer": "Vance made a public pitch to a Christian college audience. Wider acceptance and commitments remain unmeasured.",
+        "explanations": [
+          {
+            "explanation": "Vance is positioning himself to speak for economically dissatisfied Republicans.",
+            "weight": "credible",
+            "reason": "He emphasized voters’ material concerns without directly blaming Trump.",
+            "discriminating_observation": "Look for repeated policy commitments, organizer support or comparable voter measures."
+          },
+          {
+            "explanation": "The speech mainly reassures existing allies.",
+            "weight": "credible",
+            "reason": "The audience and language fit his existing religious and populist appeals.",
+            "discriminating_observation": "Identify commitments from groups outside his existing network."
+          }
+        ],
+        "change_triggers": [
+          {
+            "development": "New state organizers back Vance after a concrete affordability proposal.",
+            "likelihood": "unknown",
+            "impact": "high",
+            "reason": "The evidence establishes a speech and limited reception coverage.",
+            "assessment_effect": "Reassess coalition expansion in the weekly review."
+          }
+        ],
+        "status": "partial",
+        "outcome": "Vance made a public pitch to a Christian college audience. Wider acceptance and commitments remain unmeasured.",
+        "next_action": "Look for repeated policy commitments, organizer support or comparable voter measures.",
+        "next_check": "2026-12-03",
+        "source_receipt_ids": [
+          "74c84804bd9d2ddfc14b5dce",
+          "91d72e8f9fa926402067b95c",
+          "831beab30592e74c419cbfef",
+          "f45947268b37af57c9dc0a39"
+        ]
+      }
+    ],
+    "coverage_debt": {
+      "EPS": {
+        "last_verified": "2026-12-02",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Reviewed House passage and prior records requests. Senate action and private production remain open.",
+        "attempt_receipt_ids": [
+          "a1b45aa64434756877aefac6",
+          "41639825ee500abb0eb4c925",
+          "606a272a32ef87019b53a741",
+          "c267b3453fac1e47e1b586e9",
+          "f2f7a66d21a0947c848cc310"
+        ],
+        "escalation": "The carried verification date is more than seven days old. Use the Clerk’s floor records and Oversight releases at the next possible vote or production deadline."
+      },
+      "FED": {
+        "last_verified": "2026-12-02",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Reviewed the announced FDA handover and checked the bureau’s release calendar. A formal Commerce inquiry remains unverified.",
+        "attempt_receipt_ids": [
+          "2aee59ebce0be9bfc01e72d3",
+          "6f9dc51f69ce11a8b05f379c",
+          "a72e31ee56c76819b205a2d4",
+          "d15317430977771e52e04323"
+        ]
+      },
+      "IMM": {
+        "last_verified": "2026-11-28",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date. Reviewed selected regional or procedural leads.",
+        "attempt_receipt_ids": [
+          "4626862bb2dea3996b8915f8",
+          "ea65e73db6d5c6e272f503ea"
+        ]
+      },
+      "MID": {
+        "last_verified": "2026-12-02",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Reviewed Senate leadership, House votes and Iowa testing. Private caucus voting and Army notice records remain incomplete.",
+        "attempt_receipt_ids": [
+          "47f0df8c634d85b554e886d4",
+          "cebc10e7b012eecdfb76097b",
+          "24aabd85515f4626e16e2e9a"
+        ]
+      },
+      "RUS": {
+        "last_verified": "2026-11-28",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date.",
+        "attempt_receipt_ids": []
+      },
+      "TAR": {
+        "last_verified": "2026-11-27",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date.",
+        "attempt_receipt_ids": []
+      },
+      "VEN": {
+        "last_verified": "2026-11-28",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "next_check": "2026-12-03",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date. Reviewed selected regional or procedural leads.",
+        "attempt_receipt_ids": [
+          "05a448b27805ff9e79239421"
+        ]
+      },
+      "AI": {
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-03",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "reason": "Reviewed chip oversight and federal permitting votes. Public testimony, a presidential signature and implementation remain open.",
+        "attempt_receipt_ids": [
+          "862cf8275c859b2b3d171fdb",
+          "3b63d7de23edc8a2609184d3",
+          "cc33b06f2e4cdec0c4daf084",
+          "e8c0cfca91c2d93afd2e0da2",
+          "37645b14952613e2dccb4f63"
+        ]
+      },
+      "IRN": {
+        "last_verified": "2026-11-28",
+        "next_check": "2026-12-03",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date. Reviewed selected regional or procedural leads.",
+        "attempt_receipt_ids": [
+          "61a383e68bbb3f2fb6d61fc7",
+          "af0356d9cc43733045ae031f"
+        ]
+      },
+      "SUC": {
+        "last_verified": "2026-12-02",
+        "next_check": "2026-12-03",
+        "next_action": "Check pending decisions and source gaps recorded in today’s outcome watch.",
+        "reason": "Reviewed the Vance speech and Massie floor vote. Private campaign plans and supporter response received limited coverage.",
+        "attempt_receipt_ids": [
+          "74c84804bd9d2ddfc14b5dce",
+          "a1b45aa64434756877aefac6",
+          "065f299eb114241c3eb8a777"
+        ]
+      }
+    },
+    "prior_dispositions": {
+      "cloud-accountability": "Targeted search surfaced the earlier AP account. Official scope and accountability remain unverified and carried.",
+      "gdp-revision": "BEA schedule checked. A formal Commerce inquiry remains unverified and carried.",
+      "iran-restraint": "Reviewed Trump’s public account and coalition reporting. No new verified military decision in intake."
+    },
+    "discovery_question": "Can party leaders stop cross-party House coalitions on substantive votes after the midterms?",
+    "discovery_disposition": "The House passed the energy bill with 46 Democratic votes despite opposition from Democratic leaders. The degree of caucus discipline varies by issue and vote.",
+    "premise_reconciliation": "The prior House interview and Epstein floor vote premises are now resolved. The public hearings, Senate action and FDA handover remain outstanding. Held odds are from November 30.",
+    "source_receipts": [
+      {
+        "kind": "source",
+        "value": "https://apnews.com/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Opening broad headlines and world leads",
+        "status": "read",
+        "result": "Opening broad headlines and world leads",
+        "reporting_origin": "AP",
+        "id": "633ddda8ac9d2f221b720c95"
+      },
+      {
+        "kind": "source",
+        "value": "https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Leadership vote and publicly identified supporters",
+        "status": "read",
+        "result": "Leadership vote and publicly identified supporters",
+        "reporting_origin": "TIME",
+        "id": "00933c86dd38f72b22695299"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.reuters.com/world/us/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: US headline index did not open",
+        "status": "blocked",
+        "result": "US headline index did not open",
+        "reporting_origin": "Reuters",
+        "id": "353a9e57ab2da6762b988c28"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.congress.gov/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Congress index did not open",
+        "status": "blocked",
+        "result": "Congress index did not open",
+        "reporting_origin": "Congress.gov",
+        "id": "c4ca2870ff1bc39a6216c68b"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.pbs.org/newshour/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: NewsHour index did not open",
+        "status": "blocked",
+        "result": "NewsHour index did not open",
+        "reporting_origin": "PBS",
+        "id": "d7a56e0c5a034adf20819189"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/briefings-statements/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Executive announcements and signature check",
+        "status": "read",
+        "result": "Executive announcements and signature check",
+        "reporting_origin": "White House",
+        "id": "8f9cb24a508fef8ef361a0ad"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.supremecourt.gov/oral_arguments/daycall/Day%20Call_12-02-26.pdf",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: December 2 argument schedule",
+        "status": "read",
+        "result": "December 2 argument schedule",
+        "reporting_origin": "Supreme Court",
+        "id": "45c69a3b7b807c477cc2c156"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/7371d9a97111adb88f681d051bdff427",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Assault weapons argument and administration position",
+        "status": "read",
+        "result": "Assault weapons argument and administration position",
+        "reporting_origin": "AP",
+        "id": "6c4505835420df768585bae7"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-senate-democratic-leadership-election",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Schumer reelected and joint remarks",
+        "status": "read",
+        "result": "Schumer reelected and joint remarks",
+        "reporting_origin": "Senate Democratic Caucus",
+        "id": "47f0df8c634d85b554e886d4"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.vanhollen.senate.gov/news/press-releases/van-hollen-statement-on-majority-leader-election",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Concession and stated priorities",
+        "status": "read",
+        "result": "Concession and stated priorities",
+        "reporting_origin": "Van Hollen Senate office",
+        "id": "6fcf7d97549d87ff26923a3a"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/evs/2026/roll333",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: House passed Epstein measure 419 to 4",
+        "status": "read",
+        "result": "House passed Epstein measure 419 to 4",
+        "reporting_origin": "House Clerk",
+        "id": "a1b45aa64434756877aefac6"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/3cf9436482317216df9a326aef3ee575",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Bill provisions and Johnson reaction",
+        "status": "read",
+        "result": "Bill provisions and Johnson reaction",
+        "reporting_origin": "AP",
+        "id": "9e32ef8e01086acb6a7a57b1"
+      },
+      {
+        "kind": "source",
+        "value": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Meeks confirms interview and further questions",
+        "status": "read",
+        "result": "Meeks confirms interview and further questions",
+        "reporting_origin": "House Foreign Affairs Democrats",
+        "id": "862cf8275c859b2b3d171fdb"
+      },
+      {
+        "kind": "source",
+        "value": "https://rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Mast recounts Huang defense and Meeks discusses future witnesses",
+        "status": "read",
+        "result": "Mast recounts Huang defense and Meeks discusses future witnesses",
+        "reporting_origin": "Roll Call",
+        "id": "1b77d5cbfa8a49cb1cb84be1"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: December 3 public hearing lists Huang",
+        "status": "read",
+        "result": "December 3 public hearing lists Huang",
+        "reporting_origin": "Senate Banking Committee",
+        "id": "8e3f67a80e9cd33073a94499"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Scott threatens subpoena and White House official says Lutnick will attend a rescheduled hearing",
+        "status": "read",
+        "result": "Scott threatens subpoena and White House official says Lutnick will attend a rescheduled hearing",
+        "reporting_origin": "Axios",
+        "id": "98885d1fdfc1aa02ddab828a"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/b198d4b37821cf50c874e6e0cdc87da9",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Scott statement and anonymous White House response",
+        "status": "read",
+        "result": "Scott statement and anonymous White House response",
+        "reporting_origin": "AP",
+        "id": "e0d3da8151d2d3bd50573a83"
+      },
+      {
+        "kind": "source",
+        "value": "https://hhs.iowa.gov/media/19881/download?inline=",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: State summarizes EPA soil and water results",
+        "status": "read",
+        "result": "State summarizes EPA soil and water results",
+        "reporting_origin": "Iowa HHS",
+        "id": "cebc10e7b012eecdfb76097b"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/d103028597ae6f0c92597bb997da99f0",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Duckworth request and local criticism",
+        "status": "read",
+        "result": "Duckworth request and local criticism",
+        "reporting_origin": "AP",
+        "id": "218f0a837e127150fb5f108f"
+      },
+      {
+        "kind": "source",
+        "value": "https://iowacapitaldispatch.com/wp-content/uploads/2026/12/duckworth-letter-detonation.pdf",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Inspector general request asks for dated notices",
+        "status": "read",
+        "result": "Inspector general request asks for dated notices",
+        "reporting_origin": "Senator Duckworth",
+        "id": "3721446d9ece07ce21438dc5"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversight.house.gov/release/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Committee release index did not establish a Lynch response",
+        "status": "read",
+        "result": "Committee release index did not establish a Lynch response",
+        "reporting_origin": "House Oversight",
+        "id": "41639825ee500abb0eb4c925"
+      },
+      {
+        "kind": "source",
+        "value": "https://oversightdemocrats.house.gov/imo/media/doc/2026-10-30garciatodrewlynchreguilfoyleclean.pdf",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Original letter surfaced in targeted search",
+        "status": "headline_only",
+        "result": "Original letter surfaced in targeted search",
+        "reporting_origin": "House Oversight Democrats",
+        "id": "fe71541f243f2e85674d0064"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/evs/2026/roll317",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Prior Hegseth roll call found",
+        "status": "headline_only",
+        "result": "Prior Hegseth roll call found",
+        "reporting_origin": "House Clerk",
+        "id": "769539f5a9bc4bded1e1305c"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Technology/wireStory/hackers-air-force-cloud-computing-system-critical-parts-138501478",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Carried attributed account of limited immediate effects",
+        "status": "headline_only",
+        "result": "Carried attributed account of limited immediate effects",
+        "reporting_origin": "AP",
+        "id": "ffca260534cccf3751f421d5"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.bea.gov/news/schedule?mod=article_inline",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Schedule lists GDP third estimate December 23 and no evidence of formal inquiry",
+        "status": "headline_only",
+        "result": "Schedule lists GDP third estimate December 23 and no evidence of formal inquiry",
+        "reporting_origin": "BEA",
+        "id": "6f9dc51f69ce11a8b05f379c"
+      },
+      {
+        "kind": "source",
+        "value": "https://occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-59a.pdf",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Regulatory relief for filing disruption does not establish restoration",
+        "status": "headline_only",
+        "result": "Regulatory relief for filing disruption does not establish restoration",
+        "reporting_origin": "OCC",
+        "id": "e3b37f6631b41994d7267c33"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/politics-policy/2026/12/02",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Closing broad scan and related permitting lead",
+        "status": "read",
+        "result": "Closing broad scan and related permitting lead",
+        "reporting_origin": "Axios",
+        "id": "3a5decff2e4205276a26dde4"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Politics",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Closing additional general-news scan surfaced FDA leadership and Vance speech",
+        "status": "read",
+        "result": "Closing additional general-news scan surfaced FDA leadership and Vance speech",
+        "reporting_origin": "ABC News",
+        "id": "4f99e57a7ae47ddfbcbfbc4b"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/aec4382c0da9dab773de9c4e0b534a5a",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Vance addresses affordability after the midterm defeat",
+        "status": "read",
+        "result": "Vance addresses affordability after the midterm defeat",
+        "reporting_origin": "AP",
+        "id": "74c84804bd9d2ddfc14b5dce"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Politics/vances-midterm-postmortem-republicans-failed-address-americans-struggles/story?id=138578151",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Vance speech coverage and appeal to Republicans",
+        "status": "read",
+        "result": "Vance speech coverage and appeal to Republicans",
+        "reporting_origin": "ABC News",
+        "id": "91d72e8f9fa926402067b95c"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/videos/vice-president-jd-vances-remarks-in-birmingham-al/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Official video landing page located",
+        "status": "read",
+        "result": "Official video landing page located",
+        "reporting_origin": "White House",
+        "id": "831beab30592e74c419cbfef"
+      },
+      {
+        "kind": "source",
+        "value": "https://rollcall.com/factbase/trump/transcript/donald-trump-speech-samford-university-birmingham-alabama-december-1-2026/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Transcript page and speech excerpts",
+        "status": "read",
+        "result": "Transcript page and speech excerpts",
+        "reporting_origin": "Roll Call",
+        "id": "f45947268b37af57c9dc0a39"
+      },
+      {
+        "kind": "source",
+        "value": "https://clerk.house.gov/evs/2026/roll332",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: House concurred in Senate amendment to H.R. 2347 by 249 to 176",
+        "status": "read",
+        "result": "House concurred in Senate amendment to H.R. 2347 by 249 to 176",
+        "reporting_origin": "House Clerk",
+        "id": "3b63d7de23edc8a2609184d3"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/83383dc30f5eabd8d75fd65d8d228cb7",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Permitting bill reached president after divided Democratic vote",
+        "status": "read",
+        "result": "Permitting bill reached president after divided Democratic vote",
+        "reporting_origin": "AP",
+        "id": "f3bd1c29f1889cbce8db533d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: White House confirms passage and describes measure as headed to president",
+        "status": "headline_only",
+        "result": "White House confirms passage and describes measure as headed to president",
+        "reporting_origin": "White House",
+        "id": "10edab69a46f45f88b3aa471"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/12/01/house-democrats-energy-permitting-baaja-vote",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Attributed reporting on private Democratic pressure against procedural support",
+        "status": "read",
+        "result": "Attributed reporting on private Democratic pressure against procedural support",
+        "reporting_origin": "Axios",
+        "id": "d4c3200a2507d0a9b3995104"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Health/acting-fda-commissioner-dr-sara-brenner/story?id=138560962",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Brenner designation",
+        "status": "read",
+        "result": "Brenner designation",
+        "reporting_origin": "ABC News",
+        "id": "b468fd6f7718e4b4dd522f09"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Kennedy announcement and reporting on December 4 effective resignation",
+        "status": "read",
+        "result": "Kennedy announcement and reporting on December 4 effective resignation",
+        "reporting_origin": "STAT",
+        "id": "2aee59ebce0be9bfc01e72d3"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.fda.gov/about-fda/fda-commissioner",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Agency page still described Diamantas as acting commissioner",
+        "status": "headline_only",
+        "result": "Agency page still described Diamantas as acting commissioner",
+        "reporting_origin": "FDA",
+        "id": "b0bf42f2136e3488aef2acb5"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/12/01/eisenkot-trump-call-israel-netanyahu",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Trump describes call and approach to Iran",
+        "status": "read",
+        "result": "Trump describes call and approach to Iran",
+        "reporting_origin": "Axios",
+        "id": "61a383e68bbb3f2fb6d61fc7"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/90dd8746db1111bc9d1837ef0ed12fbd",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Coalition still forming and regional developments",
+        "status": "read",
+        "result": "Coalition still forming and regional developments",
+        "reporting_origin": "AP",
+        "id": "af0356d9cc43733045ae031f"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/10aa01b8ce96a76814fdc2947d2ddc44",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Rodríguez announces December pardons",
+        "status": "headline_only",
+        "result": "Rodríguez announces December pardons",
+        "reporting_origin": "AP",
+        "id": "05a448b27805ff9e79239421"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.democrats.senate.gov/2026/12/01/schedule-for-wednesday-december-2-2026",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Vote scheduled on motion to take up student visa resolution",
+        "status": "read",
+        "result": "Vote scheduled on motion to take up student visa resolution",
+        "reporting_origin": "Senate Democratic Caucus",
+        "id": "4626862bb2dea3996b8915f8"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.hsgac.senate.gov/legislation/nominations/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Committee nomination index for Ueland and Davies",
+        "status": "read",
+        "result": "Committee nomination index for Ueland and Davies",
+        "reporting_origin": "Senate Homeland Security Committee",
+        "id": "e8a72d24fec237744556aa6d"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.hsgac.senate.gov/wp-content/uploads/2026-12-01-BUSINESS-MEETING.pdf",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: December 1 agenda includes Ueland",
+        "status": "headline_only",
+        "result": "December 1 agenda includes Ueland",
+        "reporting_origin": "Senate Homeland Security Committee",
+        "id": "855782b37b727530dd3910f9"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/briefings-statements/2026/09/congressional-bill-h-r-6500-signed-into-law/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Appropriations deadline December 11",
+        "status": "headline_only",
+        "result": "Appropriations deadline December 11",
+        "reporting_origin": "White House",
+        "id": "99548c6addee2b09f1083f17"
+      },
+      {
+        "kind": "source",
+        "value": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-statement-on-president-trumps-termination-of-the-freedom-support-act-section-907-prohibition-on-assistance-to-azerbaijan/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Meeks responds to announced Azerbaijan aid decision",
+        "status": "read",
+        "result": "Meeks responds to announced Azerbaijan aid decision",
+        "reporting_origin": "House Foreign Affairs Democrats",
+        "id": "c0ccc74a3b3a30008c8acc52"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-bilateral-signing-ceremony-with-the-president-of-azerbaijan/",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: December 1 bilateral signing event",
+        "status": "headline_only",
+        "result": "December 1 bilateral signing event",
+        "reporting_origin": "White House",
+        "id": "79cb1e075e529f8bb2bd2e1c"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/089955771ee35eaadefa20f0cc952911",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Immigration judge lawsuit and disputed motive",
+        "status": "read",
+        "result": "Immigration judge lawsuit and disputed motive",
+        "reporting_origin": "AP",
+        "id": "ea65e73db6d5c6e272f503ea"
+      },
+      {
+        "kind": "source",
+        "value": "https://www.axios.com/2026/11/17/jim-jordan-house-gop-rules",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Earlier rules proposal and December meeting",
+        "status": "headline_only",
+        "result": "Earlier rules proposal and December meeting",
+        "reporting_origin": "Axios",
+        "id": "dc10ed183690f2a0f08bd215"
+      },
+      {
+        "kind": "source",
+        "value": "https://abcnews.com/Politics/wireStory/rep-ayanna-pressley-hospitalized-after-debilitating-head-pain-138590366",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Individual absence during votes",
+        "status": "read",
+        "result": "Individual absence during votes",
+        "reporting_origin": "AP",
+        "id": "47cfc0e4fc0c5c24d9fa54b1"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/d6960b6119e4e3585cd54c2423b26493",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: Cornyn objected and Trump withdrew judicial nomination",
+        "status": "headline_only",
+        "result": "Cornyn objected and Trump withdrew judicial nomination",
+        "reporting_origin": "AP",
+        "id": "6f00d4408b2536e0b1cd9cd4"
+      },
+      {
+        "kind": "source",
+        "value": "https://apnews.com/article/1a64d4af96f4dba9240cffb351b6af8c",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Daily shared intake: December 2 counsel interview scheduled",
+        "status": "headline_only",
+        "result": "December 2 counsel interview scheduled",
+        "reporting_origin": "AP",
+        "id": "d3b0752922d19cc0c57d4bc3"
+      },
+      {
+        "kind": "query",
+        "value": "December 2 2026 December 1 2026 US politics headlines AP Reuters Congress election Supreme Court Trump",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Opening scan surfaced the Schumer result and the Supreme Court argument.",
+        "reporting_origin": "Web search",
+        "id": "9c800b67e7e8cc450fd8944a"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 Massie Epstein disclosure floor Lynch Guilfoyle House Oversight Hegseth inquiry",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Surfaced House passage. Followed it to the official roll call.",
+        "reporting_origin": "Web search",
+        "id": "606a272a32ef87019b53a741"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 Epstein House Massie roll call site:clerk.house.gov 2026",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Found roll call 333 and opened it.",
+        "reporting_origin": "Web search",
+        "id": "c267b3453fac1e47e1b586e9"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 Iowa EPA blast water samples Cloud One Pentagon outages Drew Lynch records Blumenthal GDP BEA December 1 2026",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Found Iowa sampling results and the inspector general request.",
+        "reporting_origin": "Web search",
+        "id": "24aabd85515f4626e16e2e9a"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 December 2 Cloud One Air Force breach Pentagon FinCEN outage Drew Lynch Guilfoyle Epstein records bipartisan",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Surfaced the prior AP account. Official scope and accountability remain open.",
+        "reporting_origin": "Web search",
+        "id": "2f9a3608684e2a23d4e1f165"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 BEA GDP release delayed Commerce inspector general December 2 FinCEN service restoration site:gov",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Surfaced the BEA schedule and banking regulators’ relief notice. Neither establishes follow-through.",
+        "reporting_origin": "Web search",
+        "id": "a72e31ee56c76819b205a2d4"
+      },
+      {
+        "kind": "query",
+        "value": "Drew Lynch Guilfoyle November 30 December 2 2026 Epstein Massie oversight Blanche Epstein site:house.gov OR DOJ",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "not_found",
+        "result": "No public response or subpoena located in this search.",
+        "reporting_origin": "Web search",
+        "id": "f2f7a66d21a0947c848cc310"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 Huang Mast Moolenaar Meeks statement site:house.gov Lutnick December 3 site:senate.gov",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Located Meeks’s committee statement and pursued the interview and next hearings.",
+        "reporting_origin": "Web search",
+        "id": "cc33b06f2e4cdec0c4daf084"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 Vance Samford Republican private blame reaction affordability speech AP Alabama",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Found public speech and reactions. Private Republican views and representative voter response remained unverified.",
+        "reporting_origin": "Web search",
+        "id": "065f299eb114241c3eb8a777"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 House permitting BAJA vote failed December 1 roll call 2026",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Found completed House passage and followed to the clerk’s record.",
+        "reporting_origin": "Web search",
+        "id": "e8c0cfca91c2d93afd2e0da2"
+      },
+      {
+        "kind": "query",
+        "value": "December 2 2026 signed H.R. 2347 Bipartisan American Affordability and Jobs Act site:whitehouse.gov",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Found White House passage announcement. No signed law located.",
+        "reporting_origin": "Web search",
+        "id": "37645b14952613e2dccb4f63"
+      },
+      {
+        "kind": "query",
+        "value": "December 1 2026 FDA Sara Brenner Kyle Diamantas steps down FDA acting commissioner official",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Found designation reporting and FDA leadership materials that still list Diamantas.",
+        "reporting_origin": "Web search",
+        "id": "d15317430977771e52e04323"
+      },
+      {
+        "kind": "query",
+        "value": "December 2 2026 latest US politics Axios AP NPR December 2 Ukraine Venezuela immigration Trump outages House Republicans rule Crane Ueland Senate",
+        "window": "2026-12-01/2026-12-02",
+        "purpose": "Locate decision-specific sources and identify follow-up gaps",
+        "status": "headline_only",
+        "result": "Expanded closing watch across agencies and legislatures.",
+        "reporting_origin": "Web search",
+        "id": "1d1653493d1f8af2d9b1d93c"
+      }
+    ]
+  },
+  "assessment_audit": {
+    "major_developments": [
+      {
+        "finding": "House passes Thomas Massie’s Epstein records bill 419–4",
+        "event_ids": [
+          "eps-2026-12-01-house-passes-massie-epstein-records-bill"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/EPS"
+        ],
+        "reason": "My reading: The vote gives disclosure supporters a public record of broad House support and leaves Senate scheduling as the next obstacle."
+      },
+      {
+        "finding": "Two House panels question Nvidia chief Jensen Huang about chip exports",
+        "event_ids": [
+          "ai-2026-12-01-house-panels-question-nvidia-chief"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI"
+        ],
+        "reason": "My reading: Lawmakers can follow the company’s assurances with questions for officials who approved and enforced chip licenses."
+      },
+      {
+        "finding": "Senator Tim Scott threatens to compel Howard Lutnick to testify on chip exports",
+        "event_ids": [
+          "ai-2026-12-01-scott-threatens-lutnick-subpoena"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI"
+        ],
+        "reason": "My reading: A Republican chair’s warning makes it harder for Commerce to avoid public questions even before Democrats assume Senate control."
+      },
+      {
+        "finding": "Senate Democrats choose Chuck Schumer to lead their incoming majority",
+        "event_ids": [
+          "mid-2026-12-01-senate-democrats-reelect-schumer"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "My reading: Schumer will have the majority leader’s ability to schedule Senate business when the new Congress convenes. The challenge gives him an incentive to make room for the issues Van Hollen elevated."
+      },
+      {
+        "finding": "House sends bipartisan energy permitting bill to President Trump",
+        "event_ids": [
+          "ai-2026-12-01-house-sends-permitting-bill-to-trump"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/AI"
+        ],
+        "reason": "My reading: The vote shows Republicans can still assemble a House majority with some Democrats on energy policy. A signature and agency decisions will determine when projects see changes."
+      },
+      {
+        "finding": "JD Vance urges Republicans to address economic insecurity after midterm losses",
+        "event_ids": [
+          "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/SUC"
+        ],
+        "reason": "My reading: Vance is trying to show Republicans he heard voters’ concerns while keeping his relationship with Trump. The speech establishes his message. Voter and organizer response remains uncertain."
+      },
+      {
+        "finding": "Iowa health officials report soil and water results after Army detonation",
+        "event_ids": [
+          "mid-2026-12-01-iowa-health-agency-reports-lead-sampling"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/MID"
+        ],
+        "reason": "My reading: The samples narrow immediate exposure concerns at the tested locations. Dated notice records are still needed to assess warning and accountability."
+      },
+      {
+        "finding": "Robert F. Kennedy Jr. names Sara Brenner to lead the FDA on an acting basis",
+        "event_ids": [
+          "fed-2026-11-30-kennedy-names-brenner-acting-fda-chief"
+        ],
+        "disposition": "reflected",
+        "affected_assessments": [
+          "assessments/issues/FED"
+        ],
+        "reason": "My reading: The announcement identifies who is expected to direct the agency after the handover. It leaves the actual transition and any changes in regulatory decisions to be verified."
+      }
+    ],
+    "issue_coverage": {
+      "EPS": {
+        "status": "reviewed",
+        "reason": "Reviewed House passage and prior records requests. Senate action and private production remain open."
+      },
+      "FED": {
+        "status": "reviewed",
+        "reason": "Reviewed the announced FDA handover and checked the bureau’s release calendar. A formal Commerce inquiry remains unverified."
+      },
+      "IMM": {
+        "status": "carried",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date. Reviewed selected regional or procedural leads."
+      },
+      "MID": {
+        "status": "reviewed",
+        "reason": "Reviewed Senate leadership, House votes and Iowa testing. Private caucus voting and Army notice records remain incomplete."
+      },
+      "RUS": {
+        "status": "carried",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date."
+      },
+      "TAR": {
+        "status": "carried",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date."
+      },
+      "VEN": {
+        "status": "carried",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date. Reviewed selected regional or procedural leads."
+      },
+      "AI": {
+        "status": "reviewed",
+        "reason": "Reviewed chip oversight and federal permitting votes. Public testimony, a presidential signature and implementation remain open."
+      },
+      "IRN": {
+        "status": "carried",
+        "reason": "Today’s focused checks did not close the carried issue gaps or justify advancing its broad verification date. Reviewed selected regional or procedural leads."
+      },
+      "SUC": {
+        "status": "reviewed",
+        "reason": "Reviewed the Vance speech and Massie floor vote. Private campaign plans and supporter response received limited coverage."
+      }
+    },
+    "summary_changed": true,
+    "summary_reason": "The House votes and confirmed leadership result warrant a synthesis about who can assemble a majority before January and who controls hearings and Senate floor time afterward.",
+    "dated_assumptions": [
+      {
+        "assumption": "Schumer wins Senate Democratic leadership vote",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "Caucus and challenger confirm the result. The vote gives Schumer future scheduling authority."
+      },
+      {
+        "assumption": "House passes Massie’s Epstein records bill",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "House clerk confirms 419–4. Senate passage remains open."
+      },
+      {
+        "assumption": "House panels question Nvidia chief",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "Committee statement and named lawmakers’ accounts establish the interview and disagreements."
+      },
+      {
+        "assumption": "Senator Tim Scott presses Lutnick to testify",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "Scott’s public warning and the attributed White House response are recorded separately."
+      },
+      {
+        "assumption": "Iowa releases lead sampling results",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "State advisory adds soil and recreational water results. Warning timing remains open."
+      },
+      {
+        "assumption": "House passes energy permitting bill",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "Clerk documents the vote. White House and AP establish what the Senate amendment would do and that it went to Trump."
+      },
+      {
+        "assumption": "Vance responds to midterm losses at Samford",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "Recorded the speech and qualified the inference about voter appeal."
+      },
+      {
+        "assumption": "Kennedy announces FDA leadership handover",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "ABC and STAT report the designation. The incumbent’s effective departure is still expected December 4."
+      },
+      {
+        "assumption": "Trump discusses Iran with Gadi Eisenkot",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "Axios provided Trump’s public account. The call was recorded in the previous run. Israeli coalition formation remained open."
+      },
+      {
+        "assumption": "Supreme Court assault-weapons arguments",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Official calendar shows arguments scheduled. This review did not establish a disposition."
+      },
+      {
+        "assumption": "December 11 federal funding deadline",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Signed stopgap sets the deadline. A successor agreement remains open."
+      },
+      {
+        "assumption": "Nvidia’s next House and Senate hearings",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Tim Teter is scheduled for December 2 and Huang for December 3. Check the actual appearances."
+      },
+      {
+        "assumption": "Senate action on the Epstein records bill",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "House passage is established. Check the Senate floor schedule for action."
+      },
+      {
+        "assumption": "House Republican rules vote",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Prior reporting establishes the proposal. Check for a conference decision and the actual text."
+      },
+      {
+        "assumption": "Eric Ueland confirmation",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Committee agenda lists the nomination. Check committee disposition and full Senate action."
+      },
+      {
+        "assumption": "Senate vote on student visa rule",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Schedule lists a motion to proceed. Check the Senate roll call and distinguish it from a final vote."
+      },
+      {
+        "assumption": "Gaza international force deployment",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Regional update does not establish a first deployment. Check named participants and field reports."
+      },
+      {
+        "assumption": "Venezuela assembly repeal and pardons",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "The pardon announcement concerns a separate action. Check assembly votes, enacted text and actual pardons."
+      },
+      {
+        "assumption": "FDA handover to Sara Brenner",
+        "date": "2026-12-02",
+        "status": "pending",
+        "reason": "Appointment announced. Confirm the effective transfer against the agency leadership record."
+      },
+      {
+        "assumption": "Cloud One official scope and accountability",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "Earlier anonymous AP account supports limited immediate impact. Check Air Force disclosures for scope and oversight."
+      },
+      {
+        "assumption": "Formal Commerce GDP inquiry",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "BEA schedule does not establish a formal inquiry. Check Commerce and its inspector general."
+      },
+      {
+        "assumption": "Full FinCEN service restoration",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "Regulatory relief confirms disruption. Check FinCEN for a service notice."
+      },
+      {
+        "assumption": "Drew Lynch records response",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "Original request and release index checked. Check for publication, subpoena or committee acknowledgment."
+      },
+      {
+        "assumption": "Azerbaijan aid decision text",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "The White House signing event and Meeks’s statement surfaced. Check the operative text and effect on aid before updating policy."
+      },
+      {
+        "assumption": "Former immigration judge sues over firing",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "AP reports the lawsuit. The stated link to a photograph is her allegation and the case has not established an agency-wide change. Follow the court docket."
+      },
+      {
+        "assumption": "Ayanna Pressley hospitalized during House votes",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "The report concerns an individual absence. It did not change the recorded major vote outcomes."
+      },
+      {
+        "assumption": "Trump withdraws judicial nomination after Cornyn objects",
+        "date": "2026-12-02",
+        "status": "verified",
+        "reason": "The report suggests state senators can still affect nominees. The individual vacancy does not materially change the tracked policy contests."
+      },
+      {
+        "assumption": "Ballroom donor records production",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "The December 1 run identified this gap. Today’s targeted coverage did not resolve it."
+      },
+      {
+        "assumption": "Lakenheath and Kuwait drone attribution",
+        "date": "2026-12-02",
+        "status": "unreviewed",
+        "reason": "The December 1 run identified this gap. Today’s targeted coverage did not resolve it."
+      }
+    ],
+    "challenges": [
+      {
+        "alternative": "December bipartisan votes predict a reusable Senate trial coalition.",
+        "finding": "The votes concern different legislative questions and no verified Senate conviction emerged.",
+        "consequence": "Keep personnel momentum unverified and retain the existing case estimates."
+      }
+    ]
+  },
+  "reader_copy_review": {
+    "standard": "reader_copy_v1",
+    "mode": "single_analyst_second_pass",
+    "documents": {
+      "assessments/current": {
+        "fingerprint": "d87a958fb2821b11b24606a75e96ec3f5cda58648c791dc4495a548c0ea89625",
+        "reader_takeaway": "House coalitions moved two bills while Congress pressed the Commerce secretary for testimony.",
+        "context_check": "Named the committee leaders and explained how the recorded Epstein vote helps supporters ask for Senate time.",
+        "uncertainty_check": "Distinguished House passage and published remarks from enactment, testimony and candidate support.",
+        "changes_made": [
+          "Replaced a generic headline with the bills and oversight decision.",
+          "Explained the significance of the 419–4 vote."
+        ]
+      },
+      "assessments/issues": {
+        "fingerprint": "54918b9668a97770dd1e0662c2be7cefa908c33a8dec43c866615a022effed63",
+        "reader_takeaway": "The issue summaries identify what changed in Congress, Iowa and FDA leadership.",
+        "context_check": "Named the Bureau of Economic Analysis and explained what the Vance speech and Massie vote give the two politicians.",
+        "uncertainty_check": "Separated exposure from warning, and the FDA announcement from the effective transfer.",
+        "changes_made": [
+          "Expanded the bureau name.",
+          "Specified the political argument Vance and Massie can make."
+        ]
+      },
+      "events/AI": {
+        "fingerprint": "1d74f33173e23f088a8bd4b97a5741582abd2146ea7394c9925e8e65fa203c4e",
+        "reader_takeaway": "Congress advanced the permitting bill and increased pressure for answers on chip exports.",
+        "context_check": "The headlines name the committee action, Commerce secretary and recipient of the permitting bill.",
+        "uncertainty_check": "Attributed the White House response and separated the permitting vote from implementation.",
+        "changes_made": [
+          "Clarified why the event leaves numerical faction scoring unchanged."
+        ]
+      },
+      "events/EPS": {
+        "fingerprint": "c54e7f1d047631c5197b9b4f3d6b943b19402dd74633aa9165e1d45ba790145e",
+        "reader_takeaway": "The House approved the Epstein records proposal and Senate action is next.",
+        "context_check": "Identified who could sue and how Massie got the vote.",
+        "uncertainty_check": "Separated House passage from Senate action and the disputed adequacy of disclosure.",
+        "changes_made": [
+          "Clarified why the event leaves numerical faction scoring unchanged."
+        ]
+      },
+      "events/FED": {
+        "fingerprint": "7a99892fc4de0766f233e22f39e910b5134b129ad32084a1df1a5b2798257624",
+        "reader_takeaway": "Kennedy named a new acting FDA chief with the transfer still ahead.",
+        "context_check": "Named the outgoing acting commissioner and the incoming drug official.",
+        "uncertainty_check": "Attributed the departure date to STAT and distinguished the current agency listing.",
+        "changes_made": [
+          "Clarified why the event leaves numerical faction scoring unchanged."
+        ]
+      },
+      "events/MID": {
+        "fingerprint": "da09a1dbfab6021494fbe8cd88b8795705f03af70e4e536e247d97d869c06e4c",
+        "reader_takeaway": "Schumer will gain authority over the Senate schedule, and Iowa’s samples narrow exposure concerns.",
+        "context_check": "The headlines name the caucus and state health officials, and the text explains the sample counts.",
+        "uncertainty_check": "Kept the closed caucus tally and timing of the Army’s warnings open.",
+        "changes_made": [
+          "Clarified why the events leave numerical faction scoring unchanged."
+        ]
+      },
+      "events/SUC": {
+        "fingerprint": "dbd7dc8c6964e585acfb2758fb48b53c1d49203251cc3ae85d731ab1cd40bc41",
+        "reader_takeaway": "Vance made a public appeal on economic concerns after the Republican losses.",
+        "context_check": "Named the university audience and explained why avoiding direct blame matters to Vance.",
+        "uncertainty_check": "Distinguished the speech from an inference about his incentives and unmeasured voter responses.",
+        "changes_made": [
+          "Clarified why the event leaves numerical faction scoring unchanged."
+        ]
+      },
+      "impeachments/all": {
+        "fingerprint": "385111b1396a799e552dbcafec12368123c8b25c19bd002c3647eaab473e4b5f",
+        "reader_takeaway": "Lutnick faces a stronger request for testimony while previously assessed personnel odds hold.",
+        "context_check": "Explained how Scott could compel testimony and why the Iowa test results do not address responsibility for warnings. The carried case snapshots keep their named subjects, roles, defenses and decisions.",
+        "uncertainty_check": "Preserved allegations and defenses, distinguished referral from adoption, and kept the anonymous assurance separate from an actual hearing.",
+        "changes_made": [
+          "Rewrote the context assessment and the Hegseth and Lutnick case updates."
+        ]
+      },
+      "nominations/republican_2028": {
+        "fingerprint": "5d850b8e213afc0e1f3d399fa54be0fba58283e1027982cc0bea15903adb7dc6",
+        "reader_takeaway": "Vance and Massie gained new public arguments, and chip oversight could expose differences between Vance and Rubio.",
+        "context_check": "Named Meeks and his committee role in the nominee monitoring entry. The source descriptions give the actor and topic.",
+        "uncertainty_check": "The same estimates hold under cadence. The speech and votes do not establish changes in voter support.",
+        "changes_made": [
+          "Added Gregory Meeks’s committee role to the stored monitoring entry."
+        ]
+      },
+      "runs/2026-12-02": {
+        "fingerprint": "66a5f3af73ec050bd98c63be8fab07b6796243ae5604ab7be7d265252385af20",
+        "reader_takeaway": "The daily review identifies the completed votes and the official actions still due.",
+        "context_check": "The summary names the principal actors and lists pending or unverified decisions by recognizable names.",
+        "uncertainty_check": "Distinguished reviewed developments, incomplete coverage and future checks.",
+        "changes_made": [
+          "Reworded the transition to follow-up items."
+        ]
+      }
+    }
+  }
+}

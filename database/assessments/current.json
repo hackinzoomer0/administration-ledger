@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "research_as_of": "2026-12-01",
-  "last_substantive_change": "2026-12-01",
+  "research_as_of": "2026-12-02",
+  "last_substantive_change": "2026-12-02",
   "review": {
-    "date": "2026-12-01",
-    "run_id": "2026-12-01",
+    "run_id": "2026-12-02",
+    "date": "2026-12-02",
     "type": "daily_review",
-    "scope": "Reviewed Nvidia oversight, Iran and Israel, Army accountability, House procedure and selected post-election reactions. Several votes, court dockets, agency records and private political reactions remain open."
+    "scope": "Reviewed congressional votes and leadership, Nvidia oversight, post-midterm Republican responses, Iowa testing and FDA leadership. Military disclosures, court and agency follow-through, private records and voter reactions received limited coverage."
   },
   "administration": {
-    "headline": "House Intelligence Committee drops out of interview with Nvidia CEO Jensen Huang",
-    "summary": "The House Intelligence Committee is out of the scheduled interview with Nvidia chief executive Jensen Huang. Two other House panels can still question him, and the Senate Banking Committee has scheduled public testimony. Nvidia announced new checks to verify where some overseas customers use its chips. Separately, officials told AP that Israeli Prime Minister Benjamin Netanyahu backed off an Iran strike after failing to secure U.S. support. The U.S. naval blockade of Iran continues. A bipartisan group of lawmakers wants the Army to explain its handling of the Iowa blast. The House vote on Thomas Massie’s Epstein records bill remains open.",
+    "headline": "House advances energy permitting and Epstein bills as lawmakers press Commerce on chips",
+    "summary": "Two House panels questioned Nvidia chief executive Jensen Huang, and Republican Senator Tim Scott threatened to compel Commerce Secretary Howard Lutnick to testify about chip exports. Thomas Massie secured a 419–4 House vote for a bill that would let survivors and other parties sue for Epstein records. Separately, 46 House Democrats joined Republicans and an independent to send a White House-backed energy permitting bill to President Trump. Incoming Senate Democratic leader Chuck Schumer will gain control of the Senate schedule when the new Congress convenes. Trump’s administration still directs chip licensing and the Iran blockade.",
     "contests": [
       {
         "id": "white-house-access",
@@ -90,18 +90,18 @@
       {
         "id": "succession-control",
         "issue_id": "SUC",
-        "title": "Vance and his rivals compete for Trump’s voters, donors and campaign teams",
+        "title": "JD Vance asks Republicans to address economic insecurity after the midterms",
         "status": "contested",
-        "assessment": "Vance’s Republican fundraising role and connections to donors and activist organizations could help him start a presidential campaign quickly. Rubio and other rivals have their own relationships and reasons to run. Public praise, donor interest and a formal endorsement are different levels of commitment. Trump defended the initial decision to fight on Fox News and criticized the June deal Vance helped negotiate. He also praised Vance’s work and denied the deal explained his reassignment. That gives Rubio and supporters of continued pressure a stronger case for alignment with Trump on Iran, while leaving a succession endorsement open. Sharing the briefing gives each a visible role. Their different accounts of the war matter to Republicans deciding whom to credit or blame. Organizer commitments and voter response remain open. A Washington Post study of 13 states challenges Vance and Senator Ted Cruz’s emphasis on vote switching. Republicans deciding where to spend and recruit face both a turnout problem and, in some states, a persuasion problem.",
+        "assessment": "Vance can use the speech to argue that he understands why voters turned away while avoiding a direct break with Trump. November polling still differs on whether Vance or Marco Rubio leads among Republicans.",
         "authority": "Republican primary voters and convention delegates select the nominee. Trump can endorse a candidate and encourage his supporters to back that person, but he does not select the nominee on his own.",
         "leverage": "Fundraisers can supply campaign money; activists can recruit volunteers; endorsements can help voters choose among candidates. A relationship helps only if the people involved actually commit support. Elon Musk’s midterm spending shows the scale of resources he can bring to Republican candidates. His public distancing makes that support less predictable for a successor. Trump publicly kept the relationship open, and Musk has made no verified commitment to a 2028 candidate in the evidence reviewed.",
-        "change": "Trump publicly accepted Vance’s assessment of the war’s electoral cost while defending his own decision to fight. Rubio retained a visible role in presenting the administration’s diplomacy. Vance publicly defended Nvidia’s importance as Republican senators called for oversight. This gives those senators a point of disagreement with Vance without establishing a new presidential endorsement or change in duties. On November 29 Trump praised Vance after golfing with him. The outing showed continued access to Trump while Republican insiders interviewed by The Atlantic voiced differing views about Vance’s electoral appeal.",
+        "change": "Vance put affordability at the center of his public response to the defeat. Actual changes in voter and organizer support remain uncertain.",
         "basis": {
-          "actions": "The RNC finance role, Malik fundraiser and Turning Point backing are concrete channels.",
+          "actions": "JD Vance urges Republicans to address economic insecurity after midterm losses.",
           "positions": "Public deferral, message support and a candidate endorsement mean different things.",
           "money": "Thiel’s historical backing and Rockbridge access help explain Vance’s network; Griffin’s reported preference is not a Rubio contribution pledge."
         },
-        "watch": "Watch for a Vance–El-Sayed meeting or joint proposal, evidence of which officials Trump assigns to major decisions, and public commitments by donors or early-state organizers.",
+        "watch": "Watch for a specific policy proposal, endorsements or organizers committing to Vance after the speech.",
         "event_ids": [
           "suc-2025-03-58b7aa",
           "suc-2026-08-19-b59801",
@@ -118,7 +118,8 @@
           "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
           "suc-2026-11-25-post-examines-midterm-turnout",
           "ai-2026-11-25-vance-downplays-huang-pardon",
-          "suc-2026-11-29-trump-plays-golf-with-vance"
+          "suc-2026-11-29-trump-plays-golf-with-vance",
+          "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity"
         ],
         "faction_ids": [
           "vance",
@@ -126,8 +127,8 @@
           "tech-right",
           "operation"
         ],
-        "reviewed_at": "2026-11-30",
-        "summary": "Vance and Rubio both joined Trump at his White House briefing. Vance avoided endorsing the political cost of the Iran war, and Rubio had previously defended starting it. November surveys still disagree about which man leads among Republicans."
+        "reviewed_at": "2026-12-02",
+        "summary": "Vice President JD Vance told a Christian college audience that voters saw Republicans as indifferent to their economic struggles."
       },
       {
         "id": "fed-governance",
@@ -158,19 +159,19 @@
       {
         "id": "justice-department-control",
         "issue_id": "MID",
-        "title": "Massie seeks an Epstein records vote while the White House oversees contractors’ replies to Congress",
+        "title": "House passes Massie’s bill to let Epstein survivors and others sue for records",
         "status": "contested",
-        "summary": "Representative Thomas Massie gathered 218 signatures on a petition that can bring his Epstein records bill to the House floor. State attorneys general are asking Congress to give them and other parties the right to sue over records they believe the Justice Department wrongfully withholds.",
-        "assessment": "The order gives agencies and the White House a role before contractors answer questions about covered federal work. Congress retains its power to seek records. How particular privilege claims fare remains open. The wider projected House majority gives incoming leaders room to pursue investigations alongside bills on living costs. Committee leaders still need to decide which requests to enforce. A separate lawsuit asks a federal judge to limit subpoenas that plaintiffs say seek to identify anonymous critics of immigration enforcement. A decision on the motion could limit this use of investigative power.",
+        "summary": "The House passed Representative Thomas Massie’s bill 419–4. The proposed right to sue still needs Senate approval and enactment.",
+        "assessment": "Massie used a bipartisan petition to get the bill to the floor. The broad vote gives survivors and state prosecutors a recorded majority they can cite when asking senators for a vote. Chuck Schumer will control the Senate schedule once his party takes the majority in January.",
         "authority": "The attorney general directs the Justice Department. Different jobs may require presidential appointment, Senate confirmation or a temporary acting appointment.",
         "leverage": "The Justice Department manages its own files and can contest demands in court. House members can use the petition to seek a vote. If the bill becomes law, state attorneys general could use the courts to seek release of records.",
-        "change": "Watch whether an agency directs a contractor to withhold documents and whether a committee challenges the decision.",
+        "change": "The House resolved the floor vote and moved the decision to the Senate. The Justice Department’s existing disclosure obligations remain in force.",
         "basis": {
-          "actions": "The House clerk recorded 218 signatures. The Associated Press reported the White House warning and Garcia’s public reply.",
+          "actions": "House passes Thomas Massie’s Epstein records bill 419–4. Senate Democrats choose Chuck Schumer to lead their incoming majority.",
           "positions": "The White House defended its prior release of records. Garcia says Congress will exercise its oversight authority.",
           "money": "The White House warning and the petition do not establish that a financial relationship drove a particular records decision."
         },
-        "watch": "Look for a scheduled floor motion and a recorded vote on Massie’s bill. Separately, check whether Drew Lynch gives House Oversight Democrats the records they requested about former ambassador Kimberly Guilfoyle.",
+        "watch": "Check for Senate scheduling and read any enacted text before treating the proposed right to sue as available.",
         "event_ids": [
           "mid-2026-11-06-doj-departures",
           "mid-2026-11-08-blanche-oversight-defense",
@@ -187,12 +188,14 @@
           "mid-2026-11-20-trump-orders-contractor-coordination",
           "mid-2026-11-22-ap-calls-hubbard-foxx-race",
           "mid-2026-11-25-ap-calls-broderick-race",
-          "imm-2026-11-27-aclu-challenges-ice-critic-subpoenas"
+          "imm-2026-11-27-aclu-challenges-ice-critic-subpoenas",
+          "eps-2026-12-01-house-passes-massie-epstein-records-bill",
+          "mid-2026-12-01-senate-democrats-reelect-schumer"
         ],
         "faction_ids": [
           "maximalists"
         ],
-        "reviewed_at": "2026-11-30"
+        "reviewed_at": "2026-12-02"
       },
       {
         "id": "hegseth-house-referral",
@@ -242,26 +245,28 @@
         "id": "nvidia-chip-oversight",
         "issue_id": "AI",
         "status": "contested",
-        "reviewed_at": "2026-12-01",
-        "title": "House Intelligence Committee drops out of Nvidia interview while senators plan public hearing",
-        "summary": "The Foreign Affairs Committee and the Select Committee on China are still scheduled to interview Nvidia CEO Jensen Huang. The House Intelligence Committee is no longer on the interview roster. The Senate Banking Committee lists Huang for December 3.",
-        "assessment": "House Intelligence Chair Rick Crawford’s staff told AP that his panel would focus on classified information. Ranking Democrat Jim Himes warned that the change could delay answers about chip exports. Two House panels and a public Senate hearing preserve other ways to question Huang. Nvidia announced new checks for certain overseas cloud customers. Their adoption and effect remain open.",
+        "reviewed_at": "2026-12-02",
+        "title": "House panels question Nvidia’s chief and senators press Commerce for testimony",
+        "summary": "Two House panels interviewed Jensen Huang. Senate Banking Chair Tim Scott threatened to compel Commerce Secretary Howard Lutnick to appear after Scott said he backed out.",
+        "assessment": "Huang said his affair with the chief executive of Megaspeed was separate from Nvidia’s business, according to House Foreign Affairs Chair Brian Mast. The committee’s senior Democrat, Gregory Meeks, wants further testimony about the administration’s supervision of chip exports. A White House official told Axios Lutnick would attend a rescheduled hearing.",
         "authority": "Nvidia’s board decides who serves as chief executive. The Commerce Department administers U.S. chip export restrictions.",
         "leverage": "The White House supported Huang’s return. House panel leaders decide who questions him in their interviews, and senators can ask him in public how Nvidia verifies where restricted chips go.",
-        "change": "The revised House advisory lists two committees. Nvidia announced new company compliance roles and location checks. The Commerce Department still administers federal export restrictions.",
+        "change": "Lawmakers moved from scheduling to questioning Huang and publicly pressing the secretary who oversees export licensing.",
         "basis": {
-          "actions": "Nvidia’s filing dates the board vote to November 22. The Senate Banking Committee listed Huang for December 3 testimony. The revised House advisory lists two committees. Nvidia announced expanded checks on November 30.",
+          "actions": "Two House panels question Nvidia chief Jensen Huang about chip exports. Senator Tim Scott threatens to compel Howard Lutnick to testify on chip exports.",
           "positions": "White House economic adviser Kevin Hassett defended the administration’s role. Senate Republican leader John Thune called for tougher oversight of exports to China. Representative Jim Himes warned that losing the Intelligence panel’s participation could delay answers.",
           "money": "Nvidia has a commercial interest in where it can sell advanced chips. The reported contacts do not establish why any individual official backed Huang’s return."
         },
-        "watch": "Look for the House interview, a separate classified session, the December 3 Senate hearing and evidence that overseas customers use the announced checks.",
+        "watch": "Check the December 3 public hearing with Huang, any date for Lutnick and licensing records that show how Commerce handled suspected violations.",
         "faction_ids": [],
         "event_ids": [
           "ai-2026-11-22-nvidia-board-reinstates-huang",
           "ai-2026-11-28-thune-calls-for-chip-export-oversight",
           "ai-2026-11-29-hassett-defends-huang-reinstatement",
           "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
-          "ai-2026-11-30-nvidia-announces-new-chip-export-checks"
+          "ai-2026-11-30-nvidia-announces-new-chip-export-checks",
+          "ai-2026-12-01-house-panels-question-nvidia-chief",
+          "ai-2026-12-01-scott-threatens-lutnick-subpoena"
         ]
       }
     ],
@@ -277,15 +282,15 @@
   },
   "nomination": {
     "headline": "JD Vance still leads the forecast as Republican donors and organizers weigh alternatives",
-    "summary": "The estimates are conditional on the eight authorized candidates and carry forward from November 30. JD Vance met Michigan Senator-elect Abdul El-Sayed after their midterm clashes. The next Nvidia hearings may clarify Vance’s role in the White House’s support for Jensen Huang. Thomas Massie’s possible House vote on Epstein records remains open.",
-    "snapshot_id": "2026-12-01-daily",
+    "summary": "The November 30 estimates carry forward. JD Vance made affordability central to his response to the midterm losses. Thomas Massie won a broad House vote for his Epstein records bill. Whether either development brings new Republican primary support remains open.",
+    "snapshot_id": "2026-12-02-daily",
     "candidates": [
       {
         "candidate_id": "jd_vance",
         "person_id": "vance",
         "path": "The vice president can still launch with national fundraising contacts and Trump’s attention. His November 20 remarks showed he can criticize the political cost of the Iran war while deferring to Trump’s authority.",
         "coalition": "Some likely Republican primary voters already name Vance, and veterans of his Senate campaign could help him enter. Ohio party official Dave Johnson praised his ability to connect with voters, while Vermont party chair Paul Dame doubted that he could break with Trump’s direction. If voters like Trump but want to change the war policy, Vance can compete for them by showing what he could deliver as president.",
-        "advantage": "Humor and familiarity at Trump’s briefing can make Vance approachable to voters who identify with the administration. Trump’s November 29 praise and time with Vance show that the vice president still has personal access after criticizing the Iran war’s electoral cost. After the midterms, Vance met incoming Democratic Senator Abdul El-Sayed. The meeting gives Vance an example of talking with a former campaign opponent. A joint proposal has yet to emerge.",
+        "advantage": "Vice President JD Vance can point to his Samford University speech when arguing that Republicans need to respond to voters’ economic concerns. He pressed that argument without directly blaming Trump. Support from new voters or organizers remains unmeasured.",
         "vulnerability": "Waiting gives Texas Senator Ted Cruz time to recruit. Trump has redirected Vance to domestic work, reducing his ability to deliver an Iran agreement. Representative Robert Garcia is seeking records about Vance’s role in White House meetings on release of the Epstein files. That gives investigators a specific line of questioning about his judgment. His role in deciding which records to release and Republican voters’ response to that inquiry remain unclear. The Daily Beast, citing the New York Times, reported that Trump was privately frustrated by Vance’s criticism of the Iran war. The original reporting was inaccessible. Whether Trump changes Vance’s duties or gives Rubio more influence remains open. Emerson found Rubio ahead of Vance in both its named and open-ended questions. Echelon found Vance ahead with a different list. Both have a plausible voter base, while the polling split leaves their relative strength unsettled. Trump publicly criticized the June Iran deal Vance helped negotiate. Trump also praised Vance’s work and denied the deal was why he redirected him. The exchange makes it harder for Vance to claim Trump’s backing for his diplomacy while appealing to Republicans who want the war to end. Talks on limits to Iran spending give Vance a chance to explain how he would change policy after blaming the war for Republican losses. He has yet to show that party voters will back his preferred course. Senator Maggie Hassan’s request for records about the selection of oil trader Vitol gives critics a specific question to press about Vance’s contacts with a donor. His office disputes the reported meeting. It remains unclear whether the request will change how Republican voters judge him. A precinct study found differences in who voted mattered more than switching parties across the Senate races it studied. That challenges Vance’s public explanation and gives party organizers a reason to ask how he would bring back people who stayed home. Illinois Governor JB Pritzker has tied Vance to Trump’s intervention at Nvidia. That gives Democrats an example to use when challenging Vance’s relationships with technology executives. The available evidence leaves Vance’s role in the board decision and Republican voters’ response open. Vance’s public defense of Nvidia’s role in competition with China ties him to Trump’s decision to press for Huang’s return. Republican calls for oversight give senators a reason to question how Vance would enforce chip export controls. Primary voters’ response remains open. Portnoy said Vance’s association with Trump hurt his prospects. Vance’s willingness to defend Nvidia’s role gives him a way to show loyalty and claim a stake in U.S. technology policy. Whether Republican primary voters share Portnoy’s view remains open. Thune’s call for oversight and bipartisan export controls gives Republicans an avenue to scrutinize Vance’s defense of Huang while debating which chips can be sold to China. A Republican strategist interviewed by The Atlantic questioned Vance’s general-election appeal. Ohio party official Dave Johnson defended his ability to bring Republicans together. Vance still needs to turn relationships with party officials into voters and campaign organizers.",
         "positions": "Vance favors tighter immigration rules and economic policies presented as helping American workers and families. He has also argued for negotiations over Iran; that does not erase his earlier public support for administration decisions.",
         "money": "Peter Thiel previously financed Vance’s political rise. Rockbridge and other Republican fundraising relationships could help a campaign, but past support does not establish a new 2028 commitment.",
@@ -303,7 +308,8 @@
           "ai-2026-11-28-thune-calls-for-chip-export-oversight",
           "suc-2026-11-29-trump-plays-golf-with-vance",
           "suc-2026-11-30-vance-meets-el-sayed-at-capitol",
-          "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview"
+          "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
+          "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity"
         ],
         "source_ids": [
           "daily_vance_brand_20261107",
@@ -334,9 +340,10 @@
           "weekly-20261130-golf",
           "weekly-20261130-poll",
           "daily-20261201-vance",
-          "daily-20261201-intel"
+          "daily-20261201-intel",
+          "daily-20261202-vance"
         ],
-        "reviewed_at": "2026-12-01"
+        "reviewed_at": "2026-12-02"
       },
       {
         "candidate_id": "marco_rubio",
@@ -539,7 +546,7 @@
         "person_id": "massie",
         "path": "The Kentucky representative forced a House vote on the Hegseth resolution. His own primary defeat and a reported Libertarian draft complicate a Republican route even if more voters are willing to hear him.",
         "coalition": "Massie’s push for access to the Epstein records and limits on the president’s war powers could attract Republican volunteers. Axios reported that Libertarian organizers are exploring a campaign for him. A bid through that party would put their organizing outside the Republican nomination race, and Massie’s choice of route remains open.",
-        "advantage": "Representative Thomas Massie forced the House to vote on referring his impeachment resolution against Defense Secretary Pete Hegseth. The roll call gives voters a public record of which members resisted sending the case to committee. Incoming House Democrats may have more room to cooperate with Massie on records or war powers. Republican voters, donors and state organizers would still have to choose to support a presidential bid.",
+        "advantage": "Representative Thomas Massie used a petition to secure a House vote on his Epstein records bill. The 419–4 result gives him a visible example of winning cooperation across party lines. His House primary defeat and unresolved choice of party leave his path to Republican delegates narrow.",
         "vulnerability": "Coverage of a congressional vote or outside draft can raise his visibility without yielding Republican delegates.",
         "positions": "Massie has pushed for congressional approval of military action and disclosure of government records. The review has not established a complete current presidential platform.",
         "money": "Groups spent money supporting Massie in his House primary. That does not establish that he controls those funds or that the same groups would finance a presidential campaign.",
@@ -564,7 +571,8 @@
           "weekly-20261130-pet",
           "weekly-20261130-petition",
           "weekly-20261130-ags",
-          "weekly-20261130-paul"
+          "weekly-20261130-paul",
+          "daily-20261202-mass"
         ],
         "event_ids": [
           "suc-2026-11-08-massie-party-route",
@@ -574,9 +582,10 @@
           "mid-2026-11-15-blumenthal-requests-kuwait-base-defense-records",
           "irn-2026-11-16-trump-disputes-cbs-account-of-iran-attacks",
           "suc-2026-11-19-polls-split-on-rubio-and-vance",
-          "mid-2026-11-25-ap-calls-broderick-race"
+          "mid-2026-11-25-ap-calls-broderick-race",
+          "eps-2026-12-01-house-passes-massie-epstein-records-bill"
         ],
-        "reviewed_at": "2026-11-25"
+        "reviewed_at": "2026-12-02"
       }
     ],
     "scenario_labels": {

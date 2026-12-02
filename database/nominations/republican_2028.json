@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "title": "2028 Republican nomination candidate wargame",
-  "as_of_date": "2026-12-01",
+  "as_of_date": "2026-12-02",
   "timezone": "America/Chicago",
   "scope": {
     "candidates": [
@@ -3695,6 +3695,38 @@
       "publisher": "CBS News",
       "url": "https://www.cbsnews.com/news/trump-jensen-huang-nvidia-ceo-reinstated/?intcid=CNR-02-0623",
       "description": "Earlier attributed private reservations by Rubio and Bessent. No public break established."
+    },
+    {
+      "id": "daily-20261202-mass",
+      "publication_date": "2026-12-01",
+      "accessed_on": "2026-12-02",
+      "publisher": "House Clerk",
+      "url": "https://clerk.house.gov/evs/2026/roll333",
+      "description": "House passed Epstein measure 419 to 4"
+    },
+    {
+      "id": "daily-20261202-huang",
+      "publication_date": "2026-12-01",
+      "accessed_on": "2026-12-02",
+      "publisher": "House Foreign Affairs Democrats",
+      "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+      "description": "Meeks confirms interview and further questions"
+    },
+    {
+      "id": "daily-20261202-lut",
+      "publication_date": "2026-12-01",
+      "accessed_on": "2026-12-02",
+      "publisher": "Axios",
+      "url": "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify",
+      "description": "Scott threatens subpoena and White House official says Lutnick will attend a rescheduled hearing"
+    },
+    {
+      "id": "daily-20261202-vance",
+      "publication_date": "2026-12-01",
+      "accessed_on": "2026-12-02",
+      "publisher": "AP",
+      "url": "https://apnews.com/article/aec4382c0da9dab773de9c4e0b534a5a",
+      "description": "Vance addresses affordability after the midterm defeat"
     }
   ],
   "roster_authorization": {
@@ -41977,6 +42009,383 @@
             }
           ],
           "prediction_updates": []
+        }
+      },
+      {
+        "id": "2026-12-02-daily",
+        "date": "2026-12-02",
+        "run_id": "2026-12-02",
+        "type": "daily_review",
+        "summary": "The November 30 estimates carry forward. JD Vance made affordability central to his response to the midterm losses. Thomas Massie won a broad House vote for his Epstein records bill. Whether either development brings new Republican primary support remains open.",
+        "probabilities_pct": {
+          "jd_vance": 28.51,
+          "marco_rubio": 14.36,
+          "ron_desantis": 17.7,
+          "ted_cruz": 8.34,
+          "john_mcentee": 6.3,
+          "rand_paul": 10.52,
+          "brian_kemp": 11.4,
+          "thomas_massie": 2.87
+        },
+        "assessments": {
+          "jd_vance": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Vance can present himself as responding to post-election economic concerns without directly blaming Trump. The speech establishes a pitch, while voter and organizer uptake remains open.",
+            "review_status": "partial",
+            "source_ids": [
+              "daily_vance_brand_20261107",
+              "weekly_vance_debate_poll",
+              "daily_20261116_vance",
+              "weekly-20261116-poll",
+              "weekly-20261116-reuters",
+              "daily-20261121-succ",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "daily-20261120-echelon",
+              "weekly-20261130-atl",
+              "weekly-20261130-golf",
+              "weekly-20261130-poll",
+              "daily-20261201-vance",
+              "daily-20261201-intel",
+              "daily-20261202-vance"
+            ],
+            "event_ids": [
+              "irn-2026-11-04-vance-postelection-war-critique",
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "suc-2026-11-30-vance-meets-el-sayed-at-capitol",
+              "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
+              "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "vance",
+                "direction": "both",
+                "mechanism": "Trump’s access and Republican campaign contacts can help Vance enter. Vance’s public position on the Iran war gives allies a way to argue for restraint, while exposing them to questions about what he would change.",
+                "event_ids": [
+                  "suc-2025-03-58b7aa",
+                  "suc-2026-08-19-b59801",
+                  "suc-2025-12-18-766631",
+                  "irn-2026-11-04-vance-postelection-war-critique",
+                  "suc-2026-11-20-vance-and-rubio-join-trump-briefing"
+                ],
+                "source_ids": [
+                  "daily-20261121-succ",
+                  "weekly-20261130-atl",
+                  "weekly-20261130-golf",
+                  "weekly-20261130-poll"
+                ]
+              },
+              {
+                "faction_id": "tech-right",
+                "direction": "faction_to_nominee",
+                "mechanism": "Historical patronage supplies access, but continued support and policy agreement must be assessed separately.",
+                "event_ids": [
+                  "suc-2026-09-24-11ac54"
+                ],
+                "source_ids": [
+                  "weekly-20261130-atl",
+                  "weekly-20261130-golf",
+                  "weekly-20261130-poll"
+                ]
+              }
+            ]
+          },
+          "marco_rubio": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Meeks said he hopes to hear from Rubio, and Vance has publicly defended Nvidia’s importance. Earlier CBS reporting attributed private reservations to Rubio. Public testimony could give both candidates questions to answer about their roles.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_2015_debate",
+              "griffin_rubio",
+              "causal_rubio_denial",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "daily-20261121-succ",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "daily-20261120-echelon",
+              "weekly-20261130-atl",
+              "weekly-20261130-poll",
+              "weekly-20261130-reuters",
+              "daily-20261201-intel",
+              "daily-20261202-huang"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run",
+              "suc-2026-11-20-vance-and-rubio-join-trump-briefing",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "ai-2026-11-30-house-intelligence-drops-out-of-huang-interview",
+              "ai-2026-12-01-house-panels-question-nvidia-chief"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "hawks",
+                "direction": "both",
+                "mechanism": "The State Department gives Rubio an opportunity to defend U.S. foreign policy and negotiate changes. Donor interest is conditional on a run and provides no evidence of control over diplomacy.",
+                "event_ids": [
+                  "suc-2025-12-7eb8a2",
+                  "suc-2026-07-30e83e",
+                  "irn-2026-11-04-vance-postelection-war-critique",
+                  "suc-2026-11-20-vance-and-rubio-join-trump-briefing"
+                ],
+                "source_ids": [
+                  "daily-20261121-succ",
+                  "weekly-20261130-atl",
+                  "weekly-20261130-poll",
+                  "weekly-20261130-reuters"
+                ]
+              }
+            ]
+          },
+          "ron_desantis": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Today’s focused review did not establish a change in this candidate’s entry, organization or support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_desantis_campaign",
+              "weekly_ap_entry_recovered",
+              "desantis_donors",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "weekly-20261123-desantis-book",
+              "weekly-20261130-des",
+              "weekly-20261130-reuters",
+              "weekly-20261130-poll",
+              "daily-20261201-scott"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run"
+            ],
+            "faction_links": []
+          },
+          "ted_cruz": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Today’s focused review did not establish a change in this candidate’s entry, organization or support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_2015_debate",
+              "cruz_donor_positioning",
+              "weekly_ap_entry_recovered",
+              "weekly-20261116-reuters",
+              "weekly-20261116-poll",
+              "weekly-20261116-paul",
+              "weekly-20261130-cruz",
+              "weekly-20261130-reuters"
+            ],
+            "event_ids": [
+              "suc-2026-11-16-cruz-prepares-presidential-run"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "hawks",
+                "direction": "both",
+                "mechanism": "Donor-facing positioning distinguishes him from Vance; the same hawkish networks also court Rubio, so factional preference is not an exclusive candidate coalition.",
+                "event_ids": [
+                  "suc-2025-12-47212e"
+                ],
+                "source_ids": [
+                  "cruz_donor_positioning"
+                ]
+              }
+            ]
+          },
+          "john_mcentee": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Today’s focused review did not establish a change in this candidate’s entry, organization or support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_mcentee_interview",
+              "project2025",
+              "mcentee_withdrawal",
+              "weekly_tencent_ld2",
+              "weekly-20261116-mcentee",
+              "weekly-20261116-reuters",
+              "weekly-20261123-mcentee-axios",
+              "weekly-20261130-mce",
+              "weekly-20261130-mcep"
+            ],
+            "event_ids": [],
+            "faction_links": [
+              {
+                "faction_id": "maximalists",
+                "direction": "both",
+                "mechanism": "McEntee’s first-term staffing and later Project 2025 work give him contacts who could recruit for a campaign. An online platform could give those activists a public way to make their case.",
+                "event_ids": [],
+                "source_ids": [
+                  "project2025",
+                  "weekly-20261130-mce",
+                  "weekly-20261130-mcep"
+                ]
+              },
+              {
+                "faction_id": "vance",
+                "direction": "nominee_to_faction",
+                "mechanism": "His actual 2020 withdrawal directive work could contest an exclusive claim to demonstrated restraint; no current endorsement, alliance or bloc of primary votes follows.",
+                "event_ids": [],
+                "source_ids": [
+                  "mcentee_withdrawal",
+                  "weekly-20261130-mce",
+                  "weekly-20261130-mcep"
+                ]
+              }
+            ]
+          },
+          "rand_paul": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Today’s focused review did not establish a change in this candidate’s entry, organization or support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_paul_massie_support",
+              "weekly_2015_debate",
+              "paul_official_positions",
+              "paul_entry_cbs_2026",
+              "weekly-20261116-paul",
+              "weekly-20261116-reuters",
+              "daily-20261120-iran-senate-vote",
+              "weekly-20261130-paul",
+              "weekly-20261130-clerk"
+            ],
+            "event_ids": [
+              "irn-2026-11-19-iran-senate-vote"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "dissenters",
+                "direction": "both",
+                "mechanism": "Existing policy dissent and oversight channels support an analytical campaign argument; inclusion in the forecast does not establish an endorsement, new faction alignment or voter transfer.",
+                "source_ids": [
+                  "paul_official_positions",
+                  "paul_entry_cbs_2026",
+                  "paul_protect_freedom",
+                  "daily-20261120-iran-senate-vote",
+                  "weekly-20261130-paul",
+                  "weekly-20261130-clerk"
+                ],
+                "event_ids": [
+                  "irn-2026-11-19-iran-senate-vote"
+                ]
+              }
+            ]
+          },
+          "brian_kemp": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Today’s focused review did not establish a change in this candidate’s entry, organization or support.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_kemp_debate",
+              "kemp_2026_ajc",
+              "kemp_2026_tax_relief",
+              "weekly-20261116-kemp",
+              "weekly-20261116-poll",
+              "weekly-20261116-reuters",
+              "weekly-20261130-kemp",
+              "weekly-20261130-haley"
+            ],
+            "event_ids": [],
+            "faction_links": []
+          },
+          "thomas_massie": {
+            "delta_pp": 0,
+            "reason": "The November 30 weekly estimate carries forward. Massie can show that he won cooperation across party lines after using a petition to force the vote. His choice of party and ability to attract Republican organizers remain open.",
+            "review_status": "partial",
+            "source_ids": [
+              "weekly_paul_massie_support",
+              "massie_2026_war_powers",
+              "massie_2026_hegseth",
+              "massie_entry_2026",
+              "weekly-20261116-massie",
+              "weekly-20261116-reuters",
+              "daily-20261120-polls-split-on-rubio-and-vance",
+              "massie_2026_funding",
+              "weekly-20261130-mass",
+              "weekly-20261130-pet",
+              "weekly-20261130-petition",
+              "weekly-20261130-ags",
+              "weekly-20261130-paul",
+              "daily-20261201-massie",
+              "daily-20261202-mass"
+            ],
+            "event_ids": [
+              "mid-2026-11-10-hegseth-judiciary-referral",
+              "suc-2026-11-19-polls-split-on-rubio-and-vance",
+              "eps-2026-12-01-house-passes-massie-epstein-records-bill"
+            ],
+            "faction_links": [
+              {
+                "faction_id": "dissenters",
+                "direction": "both",
+                "mechanism": "Existing policy dissent and oversight channels support an analytical campaign argument; inclusion in the forecast does not establish an endorsement, new faction alignment or voter transfer.",
+                "source_ids": [
+                  "massie_entry_2026",
+                  "massie_2026_war_powers",
+                  "massie_2026_hegseth",
+                  "massie_2026_funding",
+                  "weekly-20261130-mass",
+                  "weekly-20261130-pet",
+                  "weekly-20261130-petition",
+                  "weekly-20261130-ags",
+                  "weekly-20261130-paul"
+                ],
+                "event_ids": []
+              }
+            ]
+          }
+        },
+        "gaps": [
+          "No terminal test in the November 30 full review is due today. The speech and House vote are interim observations.",
+          "Voter, donor and organizer responses and private campaign plans received limited coverage. The carried estimates may become stale if public hearings establish candidate responsibility or if new organizers and donors commit."
+        ],
+        "wargame_ref": "2026-11-30-weekly",
+        "monitoring": {
+          "summary": "The November 30 estimates carry forward. JD Vance made affordability central to his response to the midterm losses. Thomas Massie won a broad House vote for his Epstein records bill. Whether either development brings new Republican primary support remains open.",
+          "prediction_updates": [],
+          "developments": [
+            {
+              "finding": "House passes Thomas Massie’s Epstein records bill 419–4.",
+              "implication": "Massie can show that he won cooperation across party lines after using a petition to force the vote. His choice of party and ability to attract Republican organizers remain open.",
+              "weekly_question": "Does the vote bring Republican state organizers or build support confined to a disclosure coalition?",
+              "source_ids": [
+                "daily-20261202-mass"
+              ],
+              "event_ids": [
+                "eps-2026-12-01-house-passes-massie-epstein-records-bill"
+              ]
+            },
+            {
+              "finding": "JD Vance urges Republicans to address economic insecurity after midterm losses.",
+              "implication": "Vance can present himself as responding to post-election economic concerns without directly blaming Trump. The speech establishes a pitch, while voter and organizer uptake remains open.",
+              "weekly_question": "Does the message recruit voters and organizers beyond Vance’s existing coalition, and what proposals would make the economic pitch credible?",
+              "source_ids": [
+                "daily-20261202-vance"
+              ],
+              "event_ids": [
+                "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity"
+              ]
+            },
+            {
+              "finding": "Two House panels question Nvidia chief Jensen Huang about chip exports.",
+              "implication": "Representative Gregory Meeks, the senior Democrat on House Foreign Affairs, said he hopes to hear from Rubio, and Vance has publicly defended Nvidia’s importance. Earlier CBS reporting attributed private reservations to Rubio. Public testimony could give both candidates questions to answer about their roles.",
+              "weekly_question": "Can public records distinguish Rubio’s role in export decisions from Vance’s public defense of Nvidia’s role in competition with China?",
+              "source_ids": [
+                "daily-20261202-huang",
+                "daily-20261201-rubio"
+              ],
+              "event_ids": [
+                "ai-2026-12-01-house-panels-question-nvidia-chief"
+              ]
+            },
+            {
+              "finding": "Senator Tim Scott threatens to compel Howard Lutnick to testify on chip exports.",
+              "implication": "A Republican committee chair is pressing the Commerce secretary for testimony. This opens a route to scrutiny of administration decisions before any change in party control.",
+              "weekly_question": "Would recorded testimony change the credibility of insiders who defended Nvidia or of critics who urged tighter enforcement?",
+              "source_ids": [
+                "daily-20261202-lut"
+              ],
+              "event_ids": [
+                "ai-2026-12-01-scott-threatens-lutnick-subpoena"
+              ]
+            }
+          ]
         }
       }
     ],

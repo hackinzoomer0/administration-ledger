@@ -863,6 +863,30 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The petition reached the signature threshold. The House has yet to vote."
+    },
+    {
+      "id": "eps-2026-12-01-house-passes-massie-epstein-records-bill",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "EPS",
+        "MID",
+        "SUC"
+      ],
+      "kind": "act",
+      "actor": "U.S. House of Representatives",
+      "text": "House passes Thomas Massie’s Epstein records bill 419–4",
+      "context": "The bill would let survivors, state attorneys general and members of Congress sue over records the Justice Department allegedly withheld. Massie used a petition signed by four Republicans and 214 Democrats to force floor action. Speaker Mike Johnson publicly cast the effort as political. The Senate has yet to pass the bill.",
+      "source": "https://clerk.house.gov/evs/2026/roll333",
+      "url": "https://clerk.house.gov/evs/2026/roll333",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The vote gives disclosure supporters a public record of broad House support and leaves Senate scheduling as the next obstacle.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The vote gives disclosure supporters a public record of broad House support and leaves Senate scheduling as the next obstacle."
     }
   ]
 }

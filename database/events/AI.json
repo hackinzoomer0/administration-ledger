@@ -2337,6 +2337,75 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The announcement gives lawmakers a specific company commitment to test against customer compliance and Commerce Department enforcement."
+    },
+    {
+      "id": "ai-2026-12-01-house-panels-question-nvidia-chief",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "AI",
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "House Foreign Affairs Committee and House Select Committee on China",
+      "text": "Two House panels question Nvidia chief Jensen Huang about chip exports",
+      "context": "House Foreign Affairs Chair Brian Mast said Huang portrayed his relationship with Megaspeed’s chief executive as separate from business. Ranking Democrat Gregory Meeks said the questioning was the start of wider oversight and told Roll Call he hopes to hear from Commerce officials and Secretary of State Marco Rubio next year. The interview was closed. Lawmakers’ accounts do not establish that Huang shared secrets or that a specific export broke the law.",
+      "source": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+      "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: Lawmakers can follow the company’s assurances with questions for officials who approved and enforced chip licenses.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Lawmakers can follow the company’s assurances with questions for officials who approved and enforced chip licenses."
+    },
+    {
+      "id": "ai-2026-12-01-scott-threatens-lutnick-subpoena",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "AI",
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "Tim Scott",
+      "text": "Senator Tim Scott threatens to compel Howard Lutnick to testify on chip exports",
+      "context": "Scott said the commerce secretary backed out of his planned Senate Banking appearance. A White House official told Axios that Lutnick would attend a rescheduled hearing and denied that the White House told him to stay away. The new date and actual appearance remain open.",
+      "source": "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify",
+      "url": "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: A Republican chair’s warning makes it harder for Commerce to avoid public questions even before Democrats assume Senate control.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: A Republican chair’s warning makes it harder for Commerce to avoid public questions even before Democrats assume Senate control."
+    },
+    {
+      "id": "ai-2026-12-01-house-sends-permitting-bill-to-trump",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "AI",
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "U.S. House of Representatives",
+      "text": "House sends bipartisan energy permitting bill to President Trump",
+      "context": "The House agreed to the Senate amendment to H.R. 2347 by 249–176. Forty-six Democrats voted yes despite opposition from House Democratic leaders. The bill would change federal environmental reviews and permitting for energy and infrastructure projects. The White House endorsed the bill.",
+      "source": "https://clerk.house.gov/evs/2026/roll332",
+      "url": "https://clerk.house.gov/evs/2026/roll332",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The vote shows Republicans can still assemble a House majority with some Democrats on energy policy. A signature and agency decisions will determine when projects see changes.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The vote shows Republicans can still assemble a House majority with some Democrats on energy policy. A signature and agency decisions will determine when projects see changes."
     }
   ]
 }

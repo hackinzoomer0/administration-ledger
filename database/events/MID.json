@@ -3510,6 +3510,51 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The two requests show that bipartisan agreement on obtaining a briefing is broader than the coalition behind this particular investigation request. Whether the inspectors general open a review remains unknown."
+    },
+    {
+      "id": "mid-2026-12-01-senate-democrats-reelect-schumer",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "MID",
+        "IRN"
+      ],
+      "kind": "act",
+      "actor": "Senate Democratic Caucus",
+      "text": "Senate Democrats choose Chuck Schumer to lead their incoming majority",
+      "context": "Schumer defeated Maryland Senator Chris Van Hollen in a closed caucus vote. Both publicly called for an economic agenda focused on working people. Van Hollen also emphasized ending the war. Public statements identify some Van Hollen supporters, while the full private vote remains unknown.",
+      "source": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-senate-democratic-leadership-election",
+      "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-the-senate-democratic-leadership-election",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: Schumer will have the majority leader’s ability to schedule Senate business when the new Congress convenes. The challenge gives him an incentive to make room for the issues Van Hollen elevated.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Schumer will have the majority leader’s ability to schedule Senate business when the new Congress convenes. The challenge gives him an incentive to make room for the issues Van Hollen elevated."
+    },
+    {
+      "id": "mid-2026-12-01-iowa-health-agency-reports-lead-sampling",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "MID"
+      ],
+      "kind": "act",
+      "actor": "Iowa Department of Health and Human Services",
+      "text": "Iowa health officials report soil and water results after Army detonation",
+      "context": "Iowa’s December 1 advisory said EPA found lead levels within or below Iowa’s background range in 114 soil samples from 57 locations and no lead attributable to the blast in 26 recreational water samples. Senator Tammy Duckworth’s separate request for an inspector general investigation asks when officials were warned.",
+      "source": "https://hhs.iowa.gov/media/19881/download?inline=",
+      "url": "https://hhs.iowa.gov/media/19881/download?inline=",
+      "tier": "documented",
+      "weight": 3,
+      "rationale": "My reading: The samples narrow immediate exposure concerns at the tested locations. Dated notice records are still needed to assess warning and accountability.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: The samples narrow immediate exposure concerns at the tested locations. Dated notice records are still needed to assess warning and accountability."
     }
   ]
 }

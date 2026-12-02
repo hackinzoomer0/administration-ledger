@@ -1092,6 +1092,30 @@
       "by": [],
       "fx": {},
       "fxnote": "No fx: The meeting gives Vance an example of talking to an incoming Democratic senator after Republican losses. It also gives El-Sayed access to the administration. Neither office disclosed an agreement or a joint proposal."
+    },
+    {
+      "id": "suc-2026-12-01-vance-urges-gop-to-address-economic-insecurity",
+      "date": "2026-12-01",
+      "precision": "day",
+      "issues": [
+        "SUC",
+        "MID",
+        "FED"
+      ],
+      "kind": "act",
+      "actor": "JD Vance",
+      "text": "JD Vance urges Republicans to address economic insecurity after midterm losses",
+      "context": "Speaking at Samford University in Alabama, Vice President JD Vance attributed the defeat in part to voters seeing Republicans as indifferent to their struggles. He appealed to the Christian audience to apply its faith to economic concerns and did not directly blame President Trump, who has publicly dismissed affordability criticism.",
+      "source": "https://apnews.com/article/aec4382c0da9dab773de9c4e0b534a5a",
+      "url": "https://apnews.com/article/aec4382c0da9dab773de9c4e0b534a5a",
+      "tier": "reported",
+      "weight": 3,
+      "rationale": "My reading: Vance is trying to show Republicans he heard voters’ concerns while keeping his relationship with Trump. The speech establishes his message. Voter and organizer response remains uncertain.",
+      "origin": "daily shared intake",
+      "added": "2026-12-02",
+      "by": [],
+      "fx": {},
+      "fxnote": "No fx: Vance is trying to show Republicans he heard voters’ concerns while keeping his relationship with Trump. The speech establishes his message. Voter and organizer response remains uncertain."
     }
   ]
 }
